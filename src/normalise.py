@@ -34,3 +34,20 @@ def normalise(text: str) -> str:
 def tokens(email: dict) -> list[str]:
     """The cleaned email as a list of words."""
     return normalise(email_text(email)).split()
+
+
+# Prefixes mail clients add when replying/forwarding (English + Spanish "RV" = reenviado,
+# French "TR", German "AW"/"WG"). The colon is required, so "Re-open" is left alone.
+REPLY_PREFIX = re.compile(r"^\s*(re|fwd?|rv|tr|aw|wg)\s*:\s*", re.IGNORECASE)
+
+
+def subject_key(email: dict) -> str:
+    """Subject without reply/forward prefixes, cleaned like the body.
+
+    Used in the exact-duplicate key: identical bodies with different subjects
+    (e.g. STOP SALES vs RE-OPEN) must not be auto-marked duplicate.
+    """
+    subject = email.get("subject") or ""
+    while REPLY_PREFIX.match(subject):              # strip "RE: Fwd: rv:" one at a time
+        subject = REPLY_PREFIX.sub("", subject, count=1)
+    return normalise(subject)
