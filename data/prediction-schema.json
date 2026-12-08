@@ -1,0 +1,37 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "disposition",
+      "categories"
+    ],
+    "additionalProperties": true,
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "disposition": {
+        "enum": [
+          "tasks",
+          "no_action",
+          "duplicate",
+          "human_review"
+        ]
+      },
+      "categories": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "enum": [
+            "contracts",
+            "contract_queries",
+            "stop_sales",
+            "special_offers"
+          ]
+        }
+      }
+    }
+  }
+}

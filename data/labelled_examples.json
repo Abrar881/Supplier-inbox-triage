@@ -1,0 +1,349 @@
+[
+  {
+    "id": "C001",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Contract is in progress",
+    "rationale": "Check whether availability can be changed while this contract is in progress; do not assume it is live."
+  },
+  {
+    "id": "C002",
+    "disposition": "duplicate",
+    "categories": [],
+    "evidence": "Contract is in progress",
+    "rationale": "Exact repeat of C001."
+  },
+  {
+    "id": "C004",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ],
+    "evidence": "Early Booking discounts apply also on supplements",
+    "rationale": "Amend early-booking discount applicability to supplements; promotion terms take precedence over the generic contract heading."
+  },
+  {
+    "id": "C005",
+    "disposition": "duplicate",
+    "categories": [],
+    "evidence": "Can we amend as below",
+    "rationale": "Exact repeat of C004."
+  },
+  {
+    "id": "C006",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Received and actioned",
+    "rationale": "Latest substantive message confirms completion; do not replay the quoted stop-sale request."
+  },
+  {
+    "id": "C007",
+    "disposition": "duplicate",
+    "categories": [],
+    "evidence": "Received and actioned",
+    "rationale": "Exact repeat of C006, including its completion acknowledgement."
+  },
+  {
+    "id": "C008",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "all of them have been rejected",
+    "rationale": "Investigate rejected virtual cards for the listed individual bookings."
+  },
+  {
+    "id": "C009",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "new room types that need creating",
+    "rationale": "Create the two room types and associated rates. Allocation numbers within this setup are contract parameters, not a separate scored category."
+  },
+  {
+    "id": "C010",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "provide us stop sale attechment",
+    "rationale": "The latest message requests a missing attachment. Do not invent the closure dates."
+  },
+  {
+    "id": "C011",
+    "disposition": "human_review",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "What action needed",
+    "rationale": "The latest sender asks what to do with an unpaid invoice for one booking. Route the booking-specific issue for clarification, not supplier-wide finance."
+  },
+  {
+    "id": "C016",
+    "disposition": "human_review",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "No action taken",
+    "rationale": "The latest stop-sale/channel-manager response conflicts with the attached booking invoice. Clarify the intended action rather than treating the invoice as a duplicate or closing the issue automatically."
+  },
+  {
+    "id": "C017",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer",
+    "rationale": "Offer already loaded; quoted offer details do not create new work."
+  },
+  {
+    "id": "C024",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales",
+      "contract_queries"
+    ],
+    "evidence": "4 reservas",
+    "rationale": "Investigate missed stop sales and affected bookings; exact closure dates and booking details need confirmation."
+  },
+  {
+    "id": "C026",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "FYA",
+    "rationale": "Review the forwarded booking-specific invoice, including both guest rows. Do not change general contract terms."
+  },
+  {
+    "id": "C028",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales",
+      "contracts"
+    ],
+    "evidence": "We Don't have below Room Type",
+    "rationale": "Resolve missing room mappings before applying the quoted stop/open instructions; preserve both directions."
+  },
+  {
+    "id": "C031",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "alargar los contratos",
+    "rationale": "Extend contracts/mappings and load the supplied cancellation policies. Event dates missing from the extract must not be invented."
+  },
+  {
+    "id": "C032",
+    "disposition": "duplicate",
+    "categories": [],
+    "evidence": "alargar los contratos",
+    "rationale": "Same operational request and attachment content as C031, despite a new Message-ID and recipient list. Do not create the same work again."
+  },
+  {
+    "id": "C035",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "minimum 2 nights",
+    "rationale": "Apply hotel-specific minimum-stay rules and retain the Romance room exceptions."
+  },
+  {
+    "id": "C037",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "FYA",
+    "rationale": "Process or reconcile the attached unpaid booking invoice. A single-booking financial request is contract_queries."
+  },
+  {
+    "id": "C040",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "receiving a price of 999.00",
+    "rationale": "Investigate contract rate updates returning 999.00 instead of 96.00; XML evidence is supplied."
+  },
+  {
+    "id": "C046",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "policy amendments and confirm actioned",
+    "rationale": "Apply the latest cancellation terms and add a copyover warning; older quoted terms do not override the update."
+  },
+  {
+    "id": "C048",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "amend rooms Name",
+    "rationale": "Rename the two room types while retaining their occupancy values."
+  },
+  {
+    "id": "C057",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "The Village, Before Summer",
+    "rationale": "General marketing newsletter with no operational change request."
+  },
+  {
+    "id": "C058",
+    "disposition": "duplicate",
+    "categories": [],
+    "evidence": "The Village, Before Summer",
+    "rationale": "Repeat newsletter of C057. Duplicate takes precedence over the earlier no_action disposition."
+  },
+  {
+    "id": "C090",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "FYA",
+    "rationale": "Distinct invoice for booking 4733840A, total 794.26. Its body resembles C091 but its attachment identifies different work."
+  },
+  {
+    "id": "C091",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "FYA",
+    "rationale": "Distinct invoice for booking 4440493A, total 773.92. Do not suppress it as a duplicate of C090."
+  },
+  {
+    "id": "C092",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "new VCC which is not working",
+    "rationale": "Investigate and replace the failed virtual card for the specified booking; keep the amount and stay dates intact."
+  },
+  {
+    "id": "C095",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "unable to access the system",
+    "rationale": "Investigate extranet access affecting all accounts; no individual booking is identified."
+  },
+  {
+    "id": "C097",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "create the new room type",
+    "rationale": "Create JUNIORSUITE for BAR rates, HB/AI, with the specified occupancies before mapping."
+  },
+  {
+    "id": "C104",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "not be changing company details",
+    "rationale": "Maintain or confirm the supplier's company/bank setup as requested. Do not invent a company change or execute a payment."
+  },
+  {
+    "id": "C105",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "below cancelation",
+    "rationale": "Review the cancellation charge for this individual booking against the contract; this is not a request to change the general cancellation policy."
+  },
+  {
+    "id": "C109",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "14/06/2026",
+    "rationale": "Stop all room types on the stated date and prepare the requested rooming list; do not create an unrelated booking amendment."
+  },
+  {
+    "id": "C110",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ],
+    "evidence": "THIS OFFER VOIDS ANY PREVIOUS OFFER",
+    "rationale": "Apply the latest promotional windows and different HB/FB discounts. The older quoted offer is superseded, not a duplicate to discard."
+  },
+  {
+    "id": "C112",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "26.08-2.08",
+    "rationale": "A reversed/ambiguous date range requires clarification. Do not repair it by guessing."
+  },
+  {
+    "id": "C116",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ],
+    "evidence": "10% de EB",
+    "rationale": "Onboard the property/rate contract with the specified minimum stays and separate early-booking promotion. The bank certificate supports setup; no payment action is requested."
+  },
+  {
+    "id": "C119",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Half Board for all room categories",
+    "rationale": "Stop Half Board only through 30/06/2026 inclusive; do not close all boards."
+  },
+  {
+    "id": "C128",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "halt all sales from today until October 4, 2026",
+    "rationale": "Urgent closure must not wait for promised XML. Link dates to this email's date, not today's date."
+  },
+  {
+    "id": "C133",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "reopening of sales",
+    "rationale": "Reopen Petit Loft Maisonette, 15/07/26 to 18/07/26, from the attachment. Other closures remain valid."
+  },
+  {
+    "id": "C139",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "amend the min stay",
+    "rationale": "Change minimum stays by period while respecting existing stop sales."
+  },
+  {
+    "id": "C148",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ],
+    "evidence": "45% discount",
+    "rationale": "Apply differing stay-period discounts, free extra beds and combinability exclusions; meal supplements remain payable."
+  }
+]

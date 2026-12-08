@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# private working notes (not part of the submission)
+CLAUDE.md
+docs/superpowers/
+notes/
+.superpowers/
+
+# python clutter
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# originals supplied by loveholidays (data is copied into data/)
+supplier-inbox-candidate-150-v5*/
+Applied AI Engineer.pdf
