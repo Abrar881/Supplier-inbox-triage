@@ -1,0 +1,107 @@
+{
+  "gold": "data/labelled_examples.json",
+  "ids": "data/split.json:eval",
+  "pred": "outputs/predictions_baseline.json",
+  "validation": {
+    "missing": [],
+    "extra": [],
+    "duplicate_ids": [],
+    "invalid_disposition": [],
+    "invalid_category": [],
+    "categories_on_empty": [],
+    "error_records": [],
+    "malformed": 0,
+    "count": 0,
+    "extra_checked": true
+  },
+  "score": {
+    "n": 20,
+    "disposition_correct": 12,
+    "confusion": {
+      "human_review": {
+        "human_review": 2,
+        "no_action": 2,
+        "tasks": 1
+      },
+      "duplicate": {
+        "duplicate": 3
+      },
+      "tasks": {
+        "tasks": 6,
+        "human_review": 1,
+        "no_action": 4
+      },
+      "no_action": {
+        "no_action": 1
+      }
+    },
+    "actionable_missed": {
+      "count": 6,
+      "of": 16,
+      "ids": [
+        "C011",
+        "C016",
+        "C037",
+        "C090",
+        "C091",
+        "C104"
+      ]
+    },
+    "duplicate": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "human_review": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 3,
+      "precision": 0.6666666666666666,
+      "recall": 0.4
+    },
+    "categories": {
+      "both_tasks_n": 6,
+      "exact_match": 5,
+      "exact_over_all_gold_tasks": {
+        "count": 5,
+        "of": 11
+      },
+      "per_category": {
+        "contract_queries": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "contracts": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "special_offers": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "stop_sales": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

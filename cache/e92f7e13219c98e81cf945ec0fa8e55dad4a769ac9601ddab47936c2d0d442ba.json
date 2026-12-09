@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests to apply new minimum stay requirements for several Catalonia hotels for specified date ranges and asks for confirmation that these have been updated in our system.",
+    "evidence": "After carefully analyzing our occupation, we ask you to please apply the following MINIMUM STAY for: CATALONIA RIVIERA MAYA JUNE 29- JULY 20 minimum 2 nights ... These conditions apply to all new reservations, until a modification is indicated on our part. Please confirm receipt and that it has been updated in your system.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating minimum stay rules for multiple hotels and date ranges, which is a contract-related task. There is no missing or conflicting information, so the disposition is tasks with the contracts category.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1086,
+    "output_tokens": 172
+  },
+  "latency_s": 3.065,
+  "cached": false
+}

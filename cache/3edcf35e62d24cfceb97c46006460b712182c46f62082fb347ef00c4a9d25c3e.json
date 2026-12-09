@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier informs about scheduled maintenance on Monday, 27 April, between 6:00 and 8:00 CET, which may cause temporary service interruptions or performance degradation.",
+    "evidence": "Te informamos de que el próximo *lunes, 27 de abril*, llevaremos a cabo la *actualización programada de uno de nuestros servicios*. La intervención está prevista entre las *6:00 y las 8:00 (CET)*, franja durante la cual los servicios de Dingus podrían experimentar *interrupciones puntuales o una degradación temporal* del rendimiento.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is an informational notice about scheduled maintenance and potential service interruptions, with no request for action or changes from the Supply team. Therefore, no new tasks are required.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1412,
+    "output_tokens": 174
+  },
+  "latency_s": 3.028,
+  "cached": false
+}

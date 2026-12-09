@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "Request to amend the 3rd and 4th reduction to be percentage I/O rate for Pickalbatros Jungle Aqua Park Resort Neverland.",
+    "evidence": "Appreciate your support to amend 3rd and 4th reduction to be percentage I/O rate for Pickalbatros Jungle Aqua Park Resort Neverland",
+    "missing_or_conflicting": [
+      "Clarification needed on what '3rd and 4th reduction' specifically refer to (e.g., contract clauses, discount levels).",
+      "Details on the current terms and the exact percentage values to apply are missing."
+    ],
+    "rationale": "The email requests a contract amendment regarding reductions, which is actionable work for the Supply team under contracts. However, the request lacks specific details about the reductions and the exact changes required, so human review is needed to clarify these points before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1043,
+    "output_tokens": 182
+  },
+  "latency_s": 2.942,
+  "cached": false
+}

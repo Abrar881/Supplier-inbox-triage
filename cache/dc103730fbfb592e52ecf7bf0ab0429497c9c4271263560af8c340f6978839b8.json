@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests the Supply team to extend contracts as needed to enable them to proceed with mapping rates, allotments, and minimum stays for 2026 at Hotel Best Front Maritim, and provides cancellation policies for loading into the system.",
+    "evidence": "Vamos a empezar con la carga de Tarifas para 2026 en el Hotel Best Front Maritim. Por favor, los que debáis alargar los contratos, por favor hacerlo y así nosotros podremos por nuestra parte prolongar mapeos para volcaros tarifas, cupos y estancias mínimas.",
+    "missing_or_conflicting": [
+      "Which specific contracts need to be extended?",
+      "Confirmation of contract extension completion from the Supply team."
+    ],
+    "rationale": "The email clearly requests action to extend contracts to allow the supplier to proceed with mapping rates and related data for 2026, which falls under contract amendments and loading. However, it lacks specifics on which contracts to extend and confirmation of completion, so human review is needed before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1534,
+    "output_tokens": 212
+  },
+  "latency_s": 3.576,
+  "cached": false
+}

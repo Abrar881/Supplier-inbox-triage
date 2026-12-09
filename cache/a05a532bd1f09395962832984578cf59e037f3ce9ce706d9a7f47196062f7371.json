@@ -1,0 +1,23 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests confirmation to activate the sale of Constantinou Bros hotels for Summer 2027 using the same rates and conditions as Summer 2026 with a 5% increase, pending final contract signing.",
+    "evidence": "In order for the above offer to be valid, a confirmation of its activation is required.",
+    "missing_or_conflicting": [
+      "No explicit confirmation from our side is included in the email.",
+      "It is unclear if the 5% increase and terms have been reviewed and accepted internally.",
+      "No final signed contract for Summer 2027 is yet available."
+    ],
+    "rationale": "The email requests a confirmation to activate a provisional contract arrangement for Summer 2027 rates with a 5% increase, which is actionable work related to contract amendments and terms. However, since the final contract is not yet signed and confirmation is requested, this requires human review to verify internal approval and clarify the status before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1583,
+    "output_tokens": 195
+  },
+  "latency_s": 3.164,
+  "cached": false
+}

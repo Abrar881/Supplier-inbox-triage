@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The email reports an error preventing connection to the LoveHolidays channel due to the absence of a valid contract for the property and requests investigation.",
+    "evidence": "Error: We are unable to send updates to this channel for your property because you do not have a valid contract in place on LoveHolidays.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly indicates a connection issue caused by the lack of a valid contract and asks the Supply team to investigate, which involves contract-related work.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1188,
+    "output_tokens": 113
+  },
+  "latency_s": 1.926,
+  "cached": false
+}

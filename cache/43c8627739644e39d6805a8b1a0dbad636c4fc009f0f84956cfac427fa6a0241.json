@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests preparation of the 2027 net tour operator contract based on the attached rates and conditions, including new room types and updated policies.",
+    "evidence": "Please prepare the contract and send it for proofing.",
+    "missing_or_conflicting": [
+      "Confirmation that the attached rates and conditions are final and approved for contract preparation"
+    ],
+    "rationale": "The email clearly requests the Supply team to prepare the contract for 2027 using the provided rates and conditions, which involves contract loading work. However, it is not explicitly stated if these rates are final and approved, so a human review is needed to confirm before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1970,
+    "output_tokens": 137
+  },
+  "latency_s": 2.216,
+  "cached": false
+}

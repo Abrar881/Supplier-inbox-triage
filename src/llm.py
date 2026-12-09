@@ -21,8 +21,11 @@ TIMEOUT_S = 60
 _cache_lock = threading.Lock()   # Windows can't replace a file another thread has open
 
 # USD per 1M (input, output) tokens. ESTIMATE SOURCE: copied by hand from
-# OpenAI's public pricing page (filled in Task 5 for the chosen model).
-PRICES: dict[str, tuple[float, float]] = {}
+# OpenAI's public pricing page on 2026-12-09 (standard tier; ignores the cheaper
+# cached-input rate, so real cost can be LOWER than this estimate).
+PRICES: dict[str, tuple[float, float]] = {
+    "gpt-4.1-mini": (0.40, 1.60),
+}
 
 
 def supports_temperature(model: str) -> bool:

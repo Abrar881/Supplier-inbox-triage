@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier requests to apply a new minimum stay requirement of 1 night for all categories at Catalonia Riviera Maya from May 7 to May 31, 2026, except certain privileged categories which maintain a 4-night minimum stay.",
+    "evidence": "\"After carefully reviewing our occupancy rates, we kindly ask that you apply the following MINIMUM STAY requirement for the following: CATALONIA RIVIERA MAYA ... ALL CATEGORIES MAY 07–31, 2026 1 NIGHTS (Privileged Romance, Privileged Romance Deluxe and Privileged Suite Ocean View & Privileged Swim Up and all Swim Up, maintain 4 nights as minimum stay.\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests an update to the minimum stay rules for a supplier's hotel property, which is a contract-related task involving amendments to booking conditions. There is no missing or conflicting information, so the request can be actioned directly under the contracts category.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1065,
+    "output_tokens": 211
+  },
+  "latency_s": 3.531,
+  "cached": false
+}

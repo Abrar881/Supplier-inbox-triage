@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests urgent contracts and integration information for two new properties, Serenade All Suites and Caribe Club, to include them in the global agreement for Best Hotels in the Dominican Republic.",
+    "evidence": "\"Estoy con Ute en DATE.  Acabo de darme cuenta de que no tenemos contratado el Serenade All Suites asi que necesito contrato urgente - pero tambien aprovecho para contratar Caribe Club que abre en Agosto si es posible\\n\\nPasame info para la integracion de estas dos propiedades ya que vamos bien en Punta Cana y estamos perdiendo ventas a terceros\"",
+    "missing_or_conflicting": [],
+    "rationale": "The sender clearly requests urgent contract work and integration information for two properties to be added to the global agreement, which involves contract loading and technical integration. Therefore, the disposition is tasks with categories contracts.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1685,
+    "output_tokens": 179
+  },
+  "latency_s": 3.131,
+  "cached": false
+}

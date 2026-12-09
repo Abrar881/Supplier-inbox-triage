@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier has sent an updated minimum stay policy for 2026 and requests it to be applied.",
+    "evidence": "Adjuntamos  nueva estancia mínima actualizada ( en azul)",
+    "missing_or_conflicting": [
+      "No contract exists for this supplier as noted in the email"
+    ],
+    "rationale": "The email contains a clear request to update the minimum stay policy, which is a contract-related matter. However, the sender notes there is no contract with this supplier, which is a consequential missing fact that requires human review before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 3085,
+    "output_tokens": 120
+  },
+  "latency_s": 2.003,
+  "cached": false
+}

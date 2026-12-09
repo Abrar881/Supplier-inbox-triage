@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests review and implementation of new cancellation policies for 2026-2027 for their hotels, including updates via connectivity where applicable, and asks for confirmation.",
+    "evidence": "\"I am sharing with you the new cancellation policies for 2026. I kindly ask for your full support in reviewing and implementing them as soon as possible for our hotels. In cases where we operate through connectivity, these policies will be updated accordingly.\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the Supply team to review and implement updated cancellation policies for the supplier's hotels, which is a contract-related task involving amendments to cancellation rules. There is no missing or conflicting information, so the disposition is tasks with the contracts category.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1323,
+    "output_tokens": 161
+  },
+  "latency_s": 2.752,
+  "cached": false
+}

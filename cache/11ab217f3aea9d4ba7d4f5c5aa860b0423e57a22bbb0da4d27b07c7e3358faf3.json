@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier has sent an updated minimum stay policy for 2025 and attached the details for implementation.",
+    "evidence": "Adjuntamos  nueva estancia mínima actualizada ( en azul)",
+    "missing_or_conflicting": [
+      "No contract is referenced or attached, yet minimum stay changes are requested to be applied"
+    ],
+    "rationale": "The email requests updating the minimum stay requirements, which is a contract-related task. However, the supplier states 'No Contract,' which is conflicting because contract changes typically require an existing contract. This missing contract information necessitates human review before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2937,
+    "output_tokens": 127
+  },
+  "latency_s": 2.589,
+  "cached": false
+}

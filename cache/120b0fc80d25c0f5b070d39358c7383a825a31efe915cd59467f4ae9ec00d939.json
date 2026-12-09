@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier is communicating a new promotional special S2026 for TMK FLORA PARK BY TURISMARK with specific discount rates and validity periods for the European market.",
+    "evidence": "\"In order to boost sales on TMK FLORA PARK BY TURISMARK, we are pleased to communicate you our promotional special S2026 as follows:\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the creation or update of a special offer promotion with detailed discount rates and validity periods. There is no missing or conflicting information, so the task is clear and actionable under the special_offers category.",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1282,
+    "output_tokens": 138
+  },
+  "latency_s": 2.769,
+  "cached": false
+}

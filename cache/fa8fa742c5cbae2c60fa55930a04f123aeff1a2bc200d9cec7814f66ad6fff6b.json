@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Riley Foster requests the special offers team to update the cancellation policy for Morocco hotels for 2027 as shared by Sam Morris.",
+    "evidence": "@SVC special offers <inbox.rlykjbrw@example.test> please update",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly asks the special offers team to update the cancellation policy for specific hotels in Morocco for 2027, which is a task related to special offers (promotion terms). There is no missing or conflicting information.",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1740,
+    "output_tokens": 117
+  },
+  "latency_s": 2.305,
+  "cached": false
+}

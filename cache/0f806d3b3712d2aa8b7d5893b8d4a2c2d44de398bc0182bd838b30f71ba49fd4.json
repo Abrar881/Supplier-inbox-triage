@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests a stop sales for all room types on 14/06/2026 and asks for the rooming list for that period.",
+    "evidence": "We would really appreciate if you could proceed with Stop Sales as below:\n\n *   14/06/2026\n\nThis Stop Sales refers to all room types.\n\nWe kindly ask you to check your records and send us the rooming list regarding this period.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the Supply team to implement a stop sales for all room types on a specific date and to provide the rooming list for that period, which is actionable work related to availability management.",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1240,
+    "output_tokens": 154
+  },
+  "latency_s": 2.807,
+  "cached": false
+}

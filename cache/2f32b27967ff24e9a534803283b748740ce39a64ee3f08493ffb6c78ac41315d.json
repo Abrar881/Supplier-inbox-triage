@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests the stop sale attachment for Barceló Illetas Albatros and asks to send existing bookings as soon as possible.",
+    "evidence": "\"Can you please provide us stop sale attechment ?\" and \"Adjunto encontrará listado con los paros de venta para 2022\"",
+    "missing_or_conflicting": [
+      "The actual stop sale attachment is not included in the email."
+    ],
+    "rationale": "The email clearly requests the stop sale attachment and asks for existing bookings to be sent promptly, which involves actionable work related to stop sales. However, the attachment is missing, so human review is needed to obtain the missing document before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1869,
+    "output_tokens": 145
+  },
+  "latency_s": 2.929,
+  "cached": false
+}

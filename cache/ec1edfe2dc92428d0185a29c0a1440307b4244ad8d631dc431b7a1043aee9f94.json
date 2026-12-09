@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests reopening sales for the Petit Loft Maisonette room type at Grecotel Plaza Beach House from 15/07/26 to 18/07/26.",
+    "evidence": "\"You are kindly requested to reopen sales for the below-mentioned date periods and room types for Grecotel Plaza Beach House: ... 5 Petit Loft Maisonette 15/07/26 18/07/26\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests reopening sales for a specific room type and date range, which is actionable work for the Supply team under the stop_sales category.",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1318,
+    "output_tokens": 138
+  },
+  "latency_s": 2.722,
+  "cached": false
+}

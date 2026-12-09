@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests to stop sales for the 2-bedroom type on the night of 17/02/2022 at Hotel Regency Country Club.",
+    "evidence": "Les rogamos proceder a *PARAR VENTAS *como les indicamos a continuación: *TIPO: \"2 DORMITORIOS\": *Noche 17/02/2022",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message clearly requests a stop sales action for a specific room type and date, which is actionable work for the Supply team under the stop_sales category. The follow-up confirmation indicates the request was received and actioned, but the original request is the substantive message.",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1449,
+    "output_tokens": 151
+  },
+  "latency_s": 4.23,
+  "cached": false
+}

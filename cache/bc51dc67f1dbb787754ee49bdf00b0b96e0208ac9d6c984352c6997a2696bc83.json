@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email invites the Supply team to schedule a meeting with Resort Marketing International at ITB Berlin 2026 to discuss business, systems integration, and future growth plans.",
+    "evidence": "\"To confirm a suitable appointment time, please contact Lucy - inbox.cyfsaricn@example.test\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a marketing invitation to arrange a meeting and does not contain any actionable requests related to contracts, bookings, stop sales, or special offers. Therefore, no action is required from the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1182,
+    "output_tokens": 122
+  },
+  "latency_s": 2.136,
+  "cached": false
+}

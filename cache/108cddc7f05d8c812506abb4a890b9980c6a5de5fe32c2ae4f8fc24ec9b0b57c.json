@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests verification if the contract for hotel GHT Sa Riera is loaded in the system, as it could not be found.",
+    "evidence": "we tried to find the hotel with the name as below, but we could not locate this contract loaded in our system. GHT Sa Riera Spain, Tossa de Mar kindly check and advise, if this it not correct and if we do have this contract loaded.",
+    "missing_or_conflicting": [
+      "Confirmation whether the contract for GHT Sa Riera is loaded in the system or not"
+    ],
+    "rationale": "The email asks the Supply team to check and confirm if the contract for GHT Sa Riera is loaded in the system, which is a contract-related task. Since the contract status is unclear and needs verification, this requires human review before any further action can be taken.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 4592,
+    "output_tokens": 181
+  },
+  "latency_s": 3.554,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The email informs about a change in the traveler name for a specific reservation from Avery Griffin to Riley Griffin.",
+    "evidence": "Cambio de viajero de la reserva. Les informamos del cambio en el nombre del viajero para esta reserva. Antes: Avery Griffin Ahora: Riley Griffin",
+    "missing_or_conflicting": [],
+    "rationale": "The email communicates a name change for an existing booking, which is a booking-specific amendment requiring action by the Supply team under contract_queries. There is no missing or conflicting information.",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 948,
+    "output_tokens": 116
+  },
+  "latency_s": 2.231,
+  "cached": false
+}

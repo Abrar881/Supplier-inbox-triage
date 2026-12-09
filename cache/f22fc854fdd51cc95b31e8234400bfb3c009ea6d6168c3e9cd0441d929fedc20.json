@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email informs about the opening of sales for the winter '26/27 season at Suite Hotel Montana Club and specifies the cancellation policies and current closure of non-refundable and EBO/offer rates.",
+    "evidence": "We would like to inform you of the opening of sales through the channel manager for the  winter '26/27 season  at Suite Hotel Montana Club.\n\nThe cancellation policy applicable to this season is as follows:\n\nBAR rate and EBO/offers:\n\n From 01/11/26 to 30/04/27:\n- Cancellation up to 8 days prior to arrival, penalty of 2 nights' stay.\n\nNon-refundable rate:\n\n- Does not allow cancellations or modifications.\n\nPlease note that, for the time being, the non-refundable rate and the \nEBO/offer will remain closed.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is an informational update about the sales opening and cancellation policies for a specific season and property. There is no explicit request for action or changes to contracts, stop sales, or special offers. Therefore, no new action is required from the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1344,
+    "output_tokens": 250
+  },
+  "latency_s": 4.213,
+  "cached": false
+}

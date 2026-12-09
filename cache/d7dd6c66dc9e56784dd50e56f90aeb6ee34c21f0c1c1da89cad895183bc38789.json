@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Apply a stop sale on Half Board supplement for all room categories at Cala San Miguel Ibiza Resort until 30/06/2026.",
+    "evidence": "Please apply stop sale in HB supplement. *All room categories until 30/06/2026*",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a stop sale action on the Half Board supplement for all room categories until the specified date, which is a straightforward stop sales task.",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1117,
+    "output_tokens": 107
+  },
+  "latency_s": 2.051,
+  "cached": false
+}

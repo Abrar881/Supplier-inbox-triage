@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests to implement stop sales for specific apartment types at Coral Compostela Beach for specified date ranges and to provide a list of bookings affected by this stop sale.",
+    "evidence": "Due to a great demand for our property *CORAL COMPOSTELA BEACH* we have to stop sales:\n\n*TWO BEDROOM APARTMENT SEA VIEW: 20/12/24 - 25/12/24 + 30/12/24 - 05/01/25*\n\n*TWO BEDROOM APARTMENT POOL VIEW: 22/12/24 - 25/12/24 + 31/12/24 - 06/01/25*\n\n*ONE BEDROOM APARTMENT SEA VIEW: 28/12/24 - 03/01/25*\n\nPlease send us a list of bookings affected by this stop sale today.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the Supply team to apply stop sales for specified apartment types and dates at Coral Compostela Beach and to provide a list of affected bookings. The contract end date is noted but does not conflict with the stop sales request. Therefore, the disposition is tasks with the category stop_sales.",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1263,
+    "output_tokens": 263
+  },
+  "latency_s": 4.027,
+  "cached": false
+}

@@ -1,0 +1,20 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests extending a special offer (SPO-10%) for Tesoro Hotel until 31/07/26 and reducing the release period to 2 days until the same date.",
+    "evidence": "We would like to extend our SPO-10% offer for Tesoro Hotel until 31/07/26 (included), valid for stays throughout the entire season. Moreover, please be so kind as to reduce our release to 2 days (until 31/07/26).",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly asks to extend a special offer and adjust release terms, which involves creating or changing a promotion and potentially adjusting availability rules. Therefore, it requires action under special_offers and stop_sales categories.",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers",
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1019,
+    "output_tokens": 169
+  },
+  "latency_s": 2.896,
+  "cached": false
+}

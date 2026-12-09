@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests immediate application of stop sales and reopenings for specific dates at Port Vista Oro.",
+    "evidence": "Por favor, aplicad estas acciones con carácter inmediato.",
+    "missing_or_conflicting": [
+      "Contract finishes on 30/4/2026, so no action can be taken beyond that date"
+    ],
+    "rationale": "The supplier requests stop sales and reopenings for specific dates, but the contract ends on 30/4/2026, limiting the ability to act on some dates. This conflict requires human review to clarify which dates can be actioned and how to proceed.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1424,
+    "output_tokens": 132
+  },
+  "latency_s": 3.152,
+  "cached": false
+}

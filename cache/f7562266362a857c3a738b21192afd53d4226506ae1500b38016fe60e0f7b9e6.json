@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The sender requests the deactivation of specific room categories (DST and DSTV) at Corallium Dunamar if they have not already been removed.",
+    "evidence": "\"Could you please check if the following room types have been removed and, if not, proceed with their deactivation? - DST: 2591, 2592, 2595, 2596, 81988, 81989 - DSTV: 74354, 74356, 74355, 74357, 81999, 82000\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly asks the Supply team to verify and deactivate certain room categories, which is a stop sales action to close availability for those rooms. There is no missing or conflicting information.",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2101,
+    "output_tokens": 173
+  },
+  "latency_s": 3.529,
+  "cached": false
+}

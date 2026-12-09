@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests loading the 2027 contract rates for Blue Aegean Hotel & Suites with terms as per the 2026 contract, prioritizing it as priority 2.",
+    "evidence": "Please load as prio 2\n\nTerms as per the S26 contract",
+    "missing_or_conflicting": [
+      "Confirmation that the 2027 contract is finalized and approved for loading",
+      "Clarification if any changes from the 2026 contract terms need special attention despite the note 'Terms as per the S26 contract'"
+    ],
+    "rationale": "The email clearly requests loading the new 2027 contract rates with reference to the previous year's terms, which is actionable work for the Supply team under contracts. However, it is unclear if the 2027 contract is fully finalized and approved for loading, so human review is needed to confirm before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2222,
+    "output_tokens": 183
+  },
+  "latency_s": 2.921,
+  "cached": false
+}

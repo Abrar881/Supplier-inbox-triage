@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "This is an automatic booking confirmation email for a client reservation at Estival Park Apartamentos from 02/04/2026 to 09/04/2026.",
+    "evidence": "IMPORTANTE: NO RESPONDER A ESTE MAIL, ESTA CUENTA ES SOLO PARA ENVÍOS AUTOMÁTICOS Y SU RESPUESTA NO SERÁ LEIDA POR NINGUNO DE NUESTROS AGENTES",
+    "missing_or_conflicting": [],
+    "rationale": "The email is an automated booking confirmation with no new actionable requests or issues for the Supply team to address. It is informational only and explicitly states not to reply.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 994,
+    "output_tokens": 136
+  },
+  "latency_s": 2.372,
+  "cached": false
+}

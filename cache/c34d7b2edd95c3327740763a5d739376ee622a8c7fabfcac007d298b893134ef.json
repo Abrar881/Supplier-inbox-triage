@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier confirms that the 15% special offer for Iberostar Selection Sábila from 01/11/2026 to 20/12/2026 has been loaded and asks to verify if anything is incorrect.",
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf. Please do let us know, if you find anything not correct in the offer.",
+    "missing_or_conflicting": [
+      "Contract status is 'In Progress', not confirmed live"
+    ],
+    "rationale": "The supplier states the special offer has been loaded but the contract is still marked as 'In Progress', so it is unclear if the offer is live. This requires human review to confirm the contract status before proceeding. Provisional category is special_offers as the email concerns a promotion.",
+    "disposition": "human_review",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1351,
+    "output_tokens": 176
+  },
+  "latency_s": 3.249,
+  "cached": false
+}

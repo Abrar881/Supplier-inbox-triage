@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The sender is inviting the recipient to book an appointment to meet at ITB Berlin 2026 to discuss business, systems integration, and future growth opportunities.",
+    "evidence": "\"If you haven’t already done so, we kindly encourage you to book your appointment with us to discuss current business, systems integration, and future growth opportunities across our portfolio of properties in Barbados, the Dominican Republic, and Mexico.\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a marketing invitation to schedule a meeting at a trade show and does not request any actionable work related to contracts, bookings, stop sales, or special offers. Therefore, it requires no action from the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1491,
+    "output_tokens": 149
+  },
+  "latency_s": 2.375,
+  "cached": false
+}

@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email forwards an invoice from HOTEL BEST CAP SALOU for a booking by Robin Hayes, totaling 957.60 Euros, for payment processing or acknowledgment.",
+    "evidence": "Le enviamos su factura",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains an invoice forwarded for the Supply team to note or process. There is no request for contract changes, booking amendments, stop sales, or promotions. It is a routine invoice communication, so no new action is required beyond acknowledgment.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1358,
+    "output_tokens": 111
+  },
+  "latency_s": 2.168,
+  "cached": false
+}

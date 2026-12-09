@@ -1,0 +1,24 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier provides the FIT 2026 rate sheet for Pineda Suites and offers an exclusive 10% early booking discount until 15/07, along with minimum stay requirements, and asks what else is needed to activate the property.",
+    "evidence": "Adjunto tarifario FIT para el nuevo producto Rentalmar Pineda Suites (antiguo Pineda Park), como detalle con LH te ofrecemos en exclusiva un 10% de EB hasta el día 15/07, cuando llegue el 15/07 miramos si lo ampliamos más. La estancia mínima seria de 3 noches durante toda la temporada menos los meses de Julio y Agosto que la estancia mínima seria de 4 noches. Dime que más necesitas para dar de alta el establecimiento y te lo paso lo más rápido posible.",
+    "missing_or_conflicting": [
+      "Confirmation if the provided rates and terms are approved and ready to be loaded",
+      "Clarification on whether the exclusive 10% early booking discount is to be implemented now or requires further approval",
+      "Details on the contract status or any additional contract documents needed to activate the property"
+    ],
+    "rationale": "The email contains a new rate sheet, minimum stay rules, and a special offer for early booking discount, and requests information on what else is needed to activate the property. This constitutes clear actionable work related to contracts and special offers. However, some key details about contract approval and implementation are missing, so human review is needed before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2162,
+    "output_tokens": 310
+  },
+  "latency_s": 4.793,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests the removal of the Balcony/Terrace room types from the Urbansea Holiday Homes property.",
+    "evidence": "Please remove the Balc/Terr from this property room types? Pls confirm once actioned",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly asks for the removal of specific room types (Balcony/Terrace) from the property listing, which is a contract-related update affecting property content. There is no missing or conflicting information, so the request can be processed as a task under the contracts category.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2356,
+    "output_tokens": 123
+  },
+  "latency_s": 2.207,
+  "cached": false
+}

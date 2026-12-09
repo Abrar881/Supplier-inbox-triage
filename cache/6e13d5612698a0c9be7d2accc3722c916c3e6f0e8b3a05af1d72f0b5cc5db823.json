@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email is a marketing message promoting the village of Lesante Cape before summer, inviting recipients to visit and experience the location.",
+    "evidence": "\"The Village, Before Summer\\nBefore summer arrives, the village of Lesante Cape breathes differently... We look forward to welcoming you back or introducing you to our village.\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email is purely promotional with no requests for action or information relevant to the Supply team. It is a marketing communication without any actionable work or queries.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1136,
+    "output_tokens": 118
+  },
+  "latency_s": 2.426,
+  "cached": false
+}

@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier is asking if there were any changes made to the dates of the mapping, contractID of any room, or Hotel Code related to a task that is showing an error in certain hotels.",
+    "evidence": "Did you change the dates of the mapping, the contractID of any room or the Hotel Code of the task?",
+    "missing_or_conflicting": [
+      "Which specific hotels and tasks are affected by the error?",
+      "Details about the nature of the error encountered."
+    ],
+    "rationale": "The email requests clarification about changes that might have caused an error in tasks related to certain hotels, but it lacks specific details about which hotels or tasks are affected and the exact nature of the problem. This missing information is consequential for resolving the issue, so human review is needed before any action can be taken.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 929,
+    "output_tokens": 173
+  },
+  "latency_s": 2.988,
+  "cached": false
+}

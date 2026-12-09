@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests a new Virtual Credit Card (VCC) because the current one is not working for booking reference 4549036.",
+    "evidence": "\"we have a new VCC which is not working so can you please be so kind to forward me a new one, here you have the clients details: Ref. 4549036     31.0326-04.04.26           920,36 €\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a new VCC for a specific booking reference, which is an actionable task related to an individual booking, so it falls under contract_queries.",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1251,
+    "output_tokens": 145
+  },
+  "latency_s": 5.565,
+  "cached": false
+}

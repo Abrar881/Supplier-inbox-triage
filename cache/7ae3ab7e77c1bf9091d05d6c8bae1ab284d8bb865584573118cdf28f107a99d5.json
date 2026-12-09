@@ -1,0 +1,23 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests a re-check and correction of the cancellation charge for booking 4106605A according to their contract cancellation policy.",
+    "evidence": "Regarding for the below cancelation we like to inform you based on the regulations of our contract the cancellation rate is us above, We remind you the below cancelation registered in our email yesterday evening, Please prosed in the re-check and of course in the correction of the cancellation always of course with the regulations of our contract",
+    "missing_or_conflicting": [
+      "The exact cancellation rate or charge to apply is not specified",
+      "Details of the contract cancellation policy referenced are not included",
+      "Clarification on what correction is needed for the cancellation is missing"
+    ],
+    "rationale": "The email clearly requests action to re-check and correct the cancellation charge for a specific booking according to contract terms, which involves contract-related work. However, key details about the cancellation rate and contract terms are missing, so human review is needed before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1376,
+    "output_tokens": 204
+  },
+  "latency_s": 3.422,
+  "cached": false
+}

@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier informs that company details and bank details for Corfu Hellinis Hotel remain unchanged for the 2026 season and provides updated bank details.",
+    "evidence": "We would like to inform you that the Corfu Hellinis Hotel will not be changing company details for the season 2026 ... Kindly find attached our bank details",
+    "missing_or_conflicting": [],
+    "rationale": "The email is an informational update about company and bank details with no request for action or changes to contracts, bookings, stop sales, or special offers. Therefore, no action is required.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1122,
+    "output_tokens": 125
+  },
+  "latency_s": 2.323,
+  "cached": false
+}

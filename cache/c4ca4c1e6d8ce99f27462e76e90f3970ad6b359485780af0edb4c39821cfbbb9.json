@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier confirms that the 10% special offer for Iberostar Waves Club Cala Barca has been loaded and asks to verify if anything is incorrect in the offer.",
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf. Please do let us know, if you find anything not correct in the offer.",
+    "missing_or_conflicting": [
+      "The contract status is 'In Progress', so it is unclear if the offer is live or still pending approval."
+    ],
+    "rationale": "The email confirms loading a special offer but the contract is marked as 'In Progress', creating uncertainty about whether the offer is active. This requires human review to confirm the offer's live status before further action.",
+    "disposition": "human_review",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1337,
+    "output_tokens": 159
+  },
+  "latency_s": 2.735,
+  "cached": false
+}

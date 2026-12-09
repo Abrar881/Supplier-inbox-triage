@@ -1,0 +1,23 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests confirmation to start sales for S2027 with an 8% rate increase on top of S2026 rates for specified hotels, with provisional opening and closing dates and unchanged meal supplement rates.",
+    "evidence": "\"In order to be able to start already from now with your Sales for S2027 with estimated rates, we would like to inform you that you may proceed with the % increase as per attached list (and for the hotels mentioned).\"",
+    "missing_or_conflicting": [
+      "Confirmation from our side to proceed with the sales start and rate increase",
+      "Clarification if the provisional opening and closing dates are acceptable as is",
+      "Final S2027 Rates & Conditions are not yet finalized"
+    ],
+    "rationale": "The email requests confirmation to proceed with sales start for S2027 using estimated rates with an 8% increase on S2026 rates for multiple hotels, which involves contract terms and rate amendments. Since the opening and closing dates are provisional and final rates and conditions are pending, confirmation and clarification are needed before proceeding, so human review is appropriate.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1714,
+    "output_tokens": 227
+  },
+  "latency_s": 3.674,
+  "cached": false
+}

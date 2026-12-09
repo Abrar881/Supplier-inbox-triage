@@ -1,0 +1,23 @@
+{
+  "output": {
+    "latest_request_summary": "Emerson Parker requests the Contracts team to check and amend the contract details regarding the minimum stay and release period for Sun Beach Resort, as there is a discrepancy about the minimum stay being 3 days versus 7 days.",
+    "evidence": "Contracts team, can we check and amend?",
+    "missing_or_conflicting": [
+      "Current contract status is 'In Progress' and not confirmed live",
+      "Discrepancy between supplier stating minimum stay is 3 days and internal system showing 7 days minimum stay"
+    ],
+    "rationale": "The email requests the Contracts team to verify and amend contract details due to conflicting information about minimum stay requirements. Since the contract is still 'In Progress' and there is a discrepancy in terms, human review is needed before any amendments can be made. The categories involved relate to contracts and special offers because the issue concerns contract terms and a special offer's conditions.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2097,
+    "output_tokens": 193
+  },
+  "latency_s": 3.373,
+  "cached": false
+}

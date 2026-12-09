@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "The email discusses whether the supplier will fix the mapping issue by adding the 1st child rate header or if the company should fix their end by removing it, and requests advice on how to proceed with the rate amendment and data push.",
+    "evidence": "Please advise if you are going to fix the mapping by adding the 1st child rate header (ID number 66) or if you want us to fix our end as per Cara by just removing it so that the child uses the per person rate same as the adult rate in order to match your screen shot?",
+    "missing_or_conflicting": [
+      "Confirmation from supplier on whether the mapping fix will be done on their side or if the company should proceed with removing the header",
+      "Clarification on timing and responsibility for sending a new full push after amendment"
+    ],
+    "rationale": "The email contains a clear request for decision and action regarding contract mapping and rate headers, which affects contract data and pricing. However, the supplier states they will not fix it and will contact Cara, leaving uncertainty about who will perform the fix and when. This missing information requires human review before proceeding with contract amendments or data pushes.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 3886,
+    "output_tokens": 244
+  },
+  "latency_s": 4.319,
+  "cached": false
+}

@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests to stop sale for specified dates for 1 and 2 bedroom apartments at Ramada Residences Costa Adeje and asks for confirmation of the stop sales application.",
+    "evidence": "*Please Stop sale for 2 bedroom apartment:* ... *Please Stop sale for 1 bedroom apartment:* ... *“Please confirm the application of the stop sales in your systems by replying to this email”*",
+    "missing_or_conflicting": [
+      "Contract start date is mentioned as 1st May 2023 but stop sales requested for dates before contract start date, causing a conflict."
+    ],
+    "rationale": "The email clearly requests actionable work to stop sales for specific dates and apartment types, which falls under stop_sales category. However, the contract start date is after the requested stop sale dates, creating a conflict that requires human review before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1497,
+    "output_tokens": 182
+  },
+  "latency_s": 3.966,
+  "cached": false
+}

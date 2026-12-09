@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests stop sales for the room types 'SUITE SELECT Flåm - Planta 9' and 'Deluxe Suite' on 25-12-2024, and to open sales for 'Double Suite' from 26-01-2025 to 27-01-2025 at Marina Suites.",
+    "evidence": "*Action: *STOP SALES\n\n   - *Room Types: :* SUITE SELECT Flåm - Planta 9\n   - *Dates: *\n   From: 25-12-2024 To: 25-12-2024 (both included)\n\n   - *Boards: *ALL\n\n\n------------------------------\n\n   - *Room Types: :* Deluxe Suite\n   - *Dates: *\n   From: 25-12-2024 To: 25-12-2024 (both included)\n\n   - *Boards: *ALL\n\n\n------------------------------\n\n*Action: *OPEN SALES\n\n   - *Room Types: :* Double Suite\n   - *Dates: *\n   From: 26-01-2025 To: 27-01-2025 (both included)\n\n   - *Boards: *ALL",
+    "missing_or_conflicting": [
+      "Room types 'SUITE SELECT Flåm - Planta' and 'Deluxe SuiteDouble Suite' mentioned as not existing in the system, but stop sales/open sales actions requested for 'SUITE SELECT Flåm - Planta 9', 'Deluxe Suite', and 'Double Suite'. Clarification needed on exact room types and their existence in the system."
+    ],
+    "rationale": "The email clearly requests stop sales and open sales actions for specific room types and dates, which is actionable work for the Supply team under stop_sales. However, there is a conflict because the sender states that some room types do not exist in their system, which requires clarification before proceeding. Therefore, human_review is appropriate with provisional category stop_sales.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2073,
+    "output_tokens": 428
+  },
+  "latency_s": 5.632,
+  "cached": false
+}

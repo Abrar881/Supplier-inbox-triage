@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email provides an invoice for a booking at Grecotel Daphnila Bay from 18/05/26 to 21/05/26 for 2 guests, with no new action requested.",
+    "evidence": "ΤΙΜΟΛΟΓΙΟ ΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΩΝ Ι INVOICE  Α/Α: 11653 ΑΘΕΩΡΗΤΑ ΒΑΣΕΙΣ ΤΗΣ Α.Υ.Ο.ΠΟΛ. 1083 / 2003",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains an invoice related to a booking but does not request any action or raise any issues requiring intervention. It is a routine invoice communication, so no action is needed.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2112,
+    "output_tokens": 170
+  },
+  "latency_s": 2.931,
+  "cached": false
+}

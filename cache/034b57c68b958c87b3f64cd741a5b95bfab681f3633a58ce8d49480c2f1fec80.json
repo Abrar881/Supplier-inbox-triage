@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests to stop sales for the One Bedroom apart. Pool View at CORAL COMPOSTELA BEACH from 13/04/24 to 26/04/24 and asks for a list of bookings affected by this stop sale.",
+    "evidence": "Due to a great demand for our property *CORAL COMPOSTELA BEACH *, we have to stop sales: ** One** Bedroom apart. Pool View: *13/04/24 - 26/04/24 Please send us a list of bookings affected by this stop sale today.",
+    "missing_or_conflicting": [
+      "Contract start date is 1 May 2024 but stop sales requested for dates before contract start (13/04/24 - 26/04/24)"
+    ],
+    "rationale": "The email clearly requests a stop sales action for specific dates and room type, which is actionable work for the Supply team under stop_sales. However, the contract start date is 1 May 2024, which conflicts with the requested stop sales dates in April, so human review is needed to clarify this discrepancy before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1153,
+    "output_tokens": 233
+  },
+  "latency_s": 4.205,
+  "cached": false
+}

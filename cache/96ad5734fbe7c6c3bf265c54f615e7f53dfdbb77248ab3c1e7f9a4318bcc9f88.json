@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests copying over contract conditions for Aulus Chania and Rhodes into 2027, specifically applying the same rollover rate rule as for other Domes Resorts.",
+    "evidence": "\"Can we please copy over as below?\" and \"Same rule applies to all Domes Resorts: for S27 Roll over rate : s26 +5% & 1st ebd – Thanks Taylor\"",
+    "missing_or_conflicting": [
+      "Exact contract details or confirmation that the rollover rate rule applies specifically to Aulus Chania and Rhodes",
+      "Clarification on whether any other contract terms need updating besides the rollover rate"
+    ],
+    "rationale": "The email clearly requests action to copy over contract terms for specific properties into the next year with specified rollover rate conditions, which is contract-related work. However, some details about the full contract terms to be copied are missing, so human review is needed before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1464,
+    "output_tokens": 192
+  },
+  "latency_s": 3.009,
+  "cached": false
+}

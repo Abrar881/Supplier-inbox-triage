@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "Confirmation that the special offer for Alia Beach has been loaded as requested, with a request to verify correctness.",
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf . Please do let us know, if you find anything not correct in the offer.",
+    "missing_or_conflicting": [
+      "The offer details in the attachment show a 20% discount, whereas the original request was for a 15% discount.",
+      "The offer applies to all room types in the attachment, but the original request specified certain room types only."
+    ],
+    "rationale": "The email confirms loading the special offer but the attached offer details conflict with the original request in discount percentage and room types. This discrepancy requires human review before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1210,
+    "output_tokens": 164
+  },
+  "latency_s": 5.841,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests to apply a new minimum stay requirement of 4 nights for all categories at Catalonia Grand Costa Mujeres starting May 21, 2026, for all new reservations.",
+    "evidence": "\"After carefully reviewing our occupancy rates, we kindly ask that you apply the following MINIMUM STAY requirement for the following: CATALONIA GRAND COSTA MUJERES ... ALL CATEGORIES MAY 21, 2026 4 NIGHTS\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests an update to the minimum stay policy for a specific hotel and date, which is a contract-related task involving amendments to booking conditions. There is no missing or conflicting information, so the request can be actioned directly.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1069,
+    "output_tokens": 164
+  },
+  "latency_s": 3.29,
+  "cached": false
+}

@@ -1,0 +1,23 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests assistance in identifying which bookings are Non Refundable Rates, specifically mentioning Booking Ref 4619455, and also asks if anything can be done to promote their hotel due to flat sales.",
+    "evidence": "The main reason I am contacting you is regarding the Non Refundable Rates. The bookings we have received do not mention they are Non Refundable and it is only when I am entering them in my booking system that I realise they are. Is there a way I can understand which ones are Non Refundable? For example Booking Ref 4619455 seems to be Non Refundable Rates (with EBD and SPO).",
+    "missing_or_conflicting": [
+      "Clarification on how to identify Non Refundable Rates in bookings",
+      "Details on what promotional support is expected or possible"
+    ],
+    "rationale": "The email contains a clear request for help identifying Non Refundable Rates for specific bookings, which is a contract_queries issue, and a general request for promotional support, which relates to special_offers. However, the promotional request lacks detail, so it is included provisionally. No conflicting information is present, but some clarification would be helpful, so human_review is appropriate.",
+    "disposition": "human_review",
+    "categories": [
+      "contract_queries",
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1218,
+    "output_tokens": 253
+  },
+  "latency_s": 4.963,
+  "cached": false
+}

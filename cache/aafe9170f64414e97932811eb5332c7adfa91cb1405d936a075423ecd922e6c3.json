@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests to stop sales for all room types and boards at the Florida hotel on 24-06-2026 and to open sales on 28-02-2026.",
+    "evidence": "*Action: *STOP SALES\n\n   - *Room Types: *ALL\n   - *Boards: *ALL\n   - *Dates: *\n   From: 24-06-2026 To: 24-06-2026 (both included)",
+    "missing_or_conflicting": [
+      "Contract start date is 1/04/2026, but stop sales request is for 24-06-2026 which is after contract start date, so unclear why action cannot be taken"
+    ],
+    "rationale": "The supplier requests stop sales and open sales actions for specific dates, which is clear actionable work for the Supply team under stop_sales category. However, the supplier states their contract starts from 1/04/2026 and they cannot take action on the email below, which conflicts with the requested stop sales date of 24-06-2026 that is after the contract start date. This conflicting information requires human review before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1578,
+    "output_tokens": 249
+  },
+  "latency_s": 4.105,
+  "cached": false
+}

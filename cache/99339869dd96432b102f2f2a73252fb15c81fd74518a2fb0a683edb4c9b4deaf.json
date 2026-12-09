@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier requests clarification on the exact stop sale dates for the DOUBLE SUPERIOR/SUPERIOR POOL VIEW room type due to confusing date formatting.",
+    "evidence": "*DOUBLE SUPERIOR/SUPERIOR POOL VIEW                26.08-2.08*",
+    "missing_or_conflicting": [
+      "The stop sale date range '26.08-2.08' is ambiguous and likely incorrect or reversed, needing clarification."
+    ],
+    "rationale": "The supplier email asks for clarification on the stop sale dates for a specific room type because the dates provided appear confusing or possibly incorrect. This requires human review to confirm the correct dates before any stop sales action can be taken.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1207,
+    "output_tokens": 149
+  },
+  "latency_s": 4.168,
+  "cached": false
+}

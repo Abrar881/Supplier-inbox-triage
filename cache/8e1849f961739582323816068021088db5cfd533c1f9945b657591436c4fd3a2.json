@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests to modify the Minimum Stay to 2 days for all Mar-Bella Collection hotels for the period 13/08 to 15/09/2026, subject to stop sales.",
+    "evidence": "\"we have to modify our Minimum Stay for our Free Sale Allotment contracts in all Mar-Bella Collection hotels within the following dates: 13/08-15/09/2026 (subject to stop sales) New Minimum Stay :02 days\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a change to the Minimum Stay terms for multiple contracts, which is a contract amendment task. The mention of 'subject to stop sales' indicates potential availability changes but does not explicitly request stop sales actions, so only contracts category applies.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1083,
+    "output_tokens": 170
+  },
+  "latency_s": 2.805,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to ensure that the hotel Steigenberger Alcazar - DE is live on the system.",
+    "evidence": "Please make sure the below hotel is Live; Steigenberger Alcazar - DE",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the Supply team to make the specified hotel live, which is an actionable task related to contracts (likely contract loading or activation). There is no missing or conflicting information.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1011,
+    "output_tokens": 100
+  },
+  "latency_s": 4.391,
+  "cached": false
+}

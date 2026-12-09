@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier confirms that the special offer with a 5% discount for Mitsis Bali Paradise has been loaded and asks to verify if the offer details are correct.",
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf. Please do let us know, if you find anything not correct in the offer.",
+    "missing_or_conflicting": [],
+    "rationale": "The email confirms that the special offer has been loaded and requests confirmation if the details are correct, which is actionable work related to creating or changing a promotion.",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1654,
+    "output_tokens": 126
+  },
+  "latency_s": 2.002,
+  "cached": false
+}

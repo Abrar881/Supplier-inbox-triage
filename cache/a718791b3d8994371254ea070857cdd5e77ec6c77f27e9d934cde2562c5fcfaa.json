@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Quinn Warren is requesting to be informed when the S23 rates are loaded and asks Carlos to send details about the new Junior Suite room type.",
+    "evidence": "Let us know when S23 rates loaded\nCarlos please send details of the Junior Suite new type of rooms",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains clear actionable requests related to contract loading (S23 rates) and property content (details of new room type). Therefore, it requires tasks disposition with categories contracts.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1416,
+    "output_tokens": 113
+  },
+  "latency_s": 2.916,
+  "cached": false
+}

@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier corrected the contract estimated rates date to be until 18/03/27 instead of 19/03/27 and provided updated estimated rate information.",
+    "evidence": "Please note the date is *until 18/03/27 *(not 19/03/27)\nAttached the estimated info with the correct date.",
+    "missing_or_conflicting": [
+      "The updated estimated rates attachment is referenced but not included in the email content provided."
+    ],
+    "rationale": "The email contains a correction to the contract estimated rates date and provides updated estimated rate information, which is relevant to contract loading or amendments. However, the actual updated estimated rates attachment is missing, which is consequential for processing the update. Therefore, human review is needed to verify and act on the corrected contract information.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1603,
+    "output_tokens": 170
+  },
+  "latency_s": 2.857,
+  "cached": false
+}

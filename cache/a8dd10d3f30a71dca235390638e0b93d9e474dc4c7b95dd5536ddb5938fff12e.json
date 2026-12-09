@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier confirms that the special offer for Pilot Beach Resort has been loaded as per the previous email and asks to verify if anything is incorrect in the offer.",
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf. Please do let us know, if you find anything not correct in the offer.",
+    "missing_or_conflicting": [
+      "The contract status is 'In Progress', so it is unclear if the offer is live or still pending approval."
+    ],
+    "rationale": "The email confirms loading a special offer but the attached contract is marked 'In Progress', creating uncertainty about whether the offer is active. This requires human review to confirm the offer's live status before further action.",
+    "disposition": "human_review",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1500,
+    "output_tokens": 158
+  },
+  "latency_s": 2.754,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests loading the contract for Hotel Festa Brava and clarification on cancellation charges.",
+    "evidence": "As per our last conversation please let me know better canx charges @LH Contracts Please load",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly asks the Supply team to load the contract for Hotel Festa Brava and to provide detailed cancellation charges, which is actionable work related to contracts.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 3406,
+    "output_tokens": 94
+  },
+  "latency_s": 2.245,
+  "cached": false
+}

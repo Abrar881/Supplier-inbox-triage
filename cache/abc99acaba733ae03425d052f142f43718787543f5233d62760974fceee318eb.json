@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests to extend and increase the current special offer for Thalia hotel to 13%, with a booking window from today until 23/4.",
+    "evidence": "\"Can we please increase the current offer for Thalia to 13%, booking window today until 23/4\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly asks to extend and increase a special offer, which is actionable work related to promotions. There is no missing or conflicting information, so the disposition is tasks with the special_offers category.",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1259,
+    "output_tokens": 125
+  },
+  "latency_s": 2.194,
+  "cached": false
+}

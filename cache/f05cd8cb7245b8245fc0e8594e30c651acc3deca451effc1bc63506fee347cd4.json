@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier requests to stop sale rooms at The Blue Sea Hotel for specific dates in September.",
+    "evidence": "Please stop sale rooms at The Blue Sea Hotel, St George, Corfu for the following dates: 17/09 18/09 19/09 20/09 21/09",
+    "missing_or_conflicting": [
+      "Contract is in progress, unclear if it is live or approved for stop sales"
+    ],
+    "rationale": "The supplier requests a stop sale for specific dates, which is actionable work under stop_sales. However, the contract is noted as 'in progress,' so it is unclear if the stop sale can be applied yet, requiring human review before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 923,
+    "output_tokens": 151
+  },
+  "latency_s": 4.362,
+  "cached": false
+}

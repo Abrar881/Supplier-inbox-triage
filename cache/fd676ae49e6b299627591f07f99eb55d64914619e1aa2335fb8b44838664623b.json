@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The email provides the final cancellation policies for various locations and periods for 2026-2027 and requests confirmation for the remaining areas.",
+    "evidence": "The final policies to be implemented are as follows: ... The remaining areas are: ... We are awaiting confirmation.",
+    "missing_or_conflicting": [
+      "Confirmation details for the remaining areas are missing"
+    ],
+    "rationale": "The email clearly states the final cancellation policies to be implemented for specific locations and periods, which is actionable work related to contract amendments. However, it also mentions that confirmation is awaited for the remaining areas, which is missing information that needs to be clarified before full implementation. Therefore, human review is required to resolve this missing information before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1728,
+    "output_tokens": 153
+  },
+  "latency_s": 2.643,
+  "cached": false
+}

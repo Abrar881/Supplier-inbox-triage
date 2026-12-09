@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests our invoicing details in writing to verify them against their system and ensure correct invoice issuance.",
+    "evidence": "Kindly provide your invoicing details in writing so that we may verify them against our system.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests invoicing details, which relates to supplier-wide finance and contract information, thus falling under contracts. The request is clear and actionable, so the disposition is tasks with the contracts category.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 905,
+    "output_tokens": 106
+  },
+  "latency_s": 2.135,
+  "cached": false
+}

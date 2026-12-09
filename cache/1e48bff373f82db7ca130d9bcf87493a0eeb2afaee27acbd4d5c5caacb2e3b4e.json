@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier requests the link and login credentials for the Love Holidays extranet to review reservations and update availability for Koulouris Beach Hotel.",
+    "evidence": "We urgently require the link to access the Love Holidays extranet, along with our login credentials, as we need to review reservations and update availability.",
+    "missing_or_conflicting": [
+      "Supplier identity verification or confirmation that they are authorized to receive extranet access details"
+    ],
+    "rationale": "The email requests access credentials to the extranet, which is a security-sensitive task requiring verification before action. Due to missing verification details, human review is needed to ensure proper authorization before providing access.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 853,
+    "output_tokens": 139
+  },
+  "latency_s": 2.573,
+  "cached": false
+}

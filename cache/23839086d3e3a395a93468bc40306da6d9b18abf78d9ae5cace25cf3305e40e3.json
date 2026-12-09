@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests checking if the Double Sea View room's long stay rate with all inclusive is working correctly, as there is an error reported by Prestige.",
+    "evidence": "\"Prestige returns the following error for the long stay rate, all inclusive: ... <Exception>No Inventory Date found for Contract/ContractRoomType</Exception>\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly reports a technical issue with room availability related to contract or inventory data for a specific room type and rate, which requires investigation and resolution by the Supply team. This falls under contracts category as it involves contract room type and inventory data errors.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1161,
+    "output_tokens": 141
+  },
+  "latency_s": 2.799,
+  "cached": false
+}

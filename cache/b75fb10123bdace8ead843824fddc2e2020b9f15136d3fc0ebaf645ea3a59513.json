@@ -1,0 +1,23 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests updating the meal plan for specified hotels to 'Ultra all Inclusive' without changing the rates, maintaining the same concept.",
+    "evidence": "Please we need to update the below hotels to be Ultra all Inclusive\n\nAll rates not changing Just we need change Mael Plan to be Ultra all Inclusive with the same concept",
+    "missing_or_conflicting": [
+      "Exact hotel identifiers or codes for the update are not clearly specified beyond the name 'SRNTY Sea Reef (X Serenity Alpha Beach) - UK & DE'",
+      "Clarification on whether this applies to all room types or specific ones is missing",
+      "No effective date or date range for the meal plan change is provided"
+    ],
+    "rationale": "The email requests a change to the meal plan for certain hotels, which involves contract amendments related to property content and meal plan details. However, key details such as exact hotel identifiers, applicable room types, and effective dates are missing, so human review is needed before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1109,
+    "output_tokens": 207
+  },
+  "latency_s": 3.644,
+  "cached": false
+}

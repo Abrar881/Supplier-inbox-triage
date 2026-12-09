@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier confirms that the summer promotion for Barceló Illetas Albatros has been loaded as per the previous email and asks to verify if anything is incorrect in the offer.",
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf. Please do let us know, if you find anything not correct in the offer.",
+    "missing_or_conflicting": [
+      "The contract status is 'In Progress', so it is unclear if the offer is live or still pending approval."
+    ],
+    "rationale": "The supplier confirms loading a special offer promotion with specific booking and travel windows and discount details. However, the contract is marked as 'In Progress', which creates uncertainty about whether the offer is live. This requires human review to confirm the contract status before proceeding with the promotion.",
+    "disposition": "human_review",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1725,
+    "output_tokens": 175
+  },
+  "latency_s": 2.99,
+  "cached": false
+}

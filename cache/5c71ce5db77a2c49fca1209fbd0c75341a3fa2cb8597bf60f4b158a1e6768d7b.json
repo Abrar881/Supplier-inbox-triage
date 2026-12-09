@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests that we review our inventory settings and distribution connections to ensure Arina Beach is not being resold on unauthorized third-party platforms, in compliance with their distribution policies.",
+    "evidence": "We strongly encourage you to review your inventory settings and distribution connections to ensure Arina Beach is not being resold in breach of our agreement.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests a review and adjustment of distribution settings to comply with contract terms regarding authorized channels, which is actionable work related to contract compliance and distribution control.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1147,
+    "output_tokens": 121
+  },
+  "latency_s": 2.512,
+  "cached": false
+}

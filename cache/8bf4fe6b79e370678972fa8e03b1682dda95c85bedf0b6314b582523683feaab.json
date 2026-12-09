@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier confirms that the special offer with 10% discount has been loaded and asks to confirm if anything is incorrect in the offer.",
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf . Please do let us know, if you find anything not correct in the offer.",
+    "missing_or_conflicting": [
+      "The contract status is 'In Progress', so it is unclear if the offer is live or still pending approval."
+    ],
+    "rationale": "The supplier indicates that the special offer has been loaded but the contract is marked as 'In Progress', which creates uncertainty about whether the offer is active. This requires human review to confirm the contract status before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1329,
+    "output_tokens": 155
+  },
+  "latency_s": 2.596,
+  "cached": false
+}

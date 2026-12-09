@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests the recipient to review and sign the agreement titled 'S27 Panoramica'.",
+    "evidence": "Sam Foster requests your signature on S27 Panoramica Review and sign Revisa y firma el acuerdo.",
+    "missing_or_conflicting": [
+      "No details about the content or nature of the agreement 'S27 Panoramica' are provided, so it is unclear if this relates to contracts or another category."
+    ],
+    "rationale": "The email clearly requests signing an agreement, which implies contract-related work. However, the lack of details about the agreement's content or context means a human must review to confirm the appropriate action and category.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 937,
+    "output_tokens": 142
+  },
+  "latency_s": 3.019,
+  "cached": false
+}

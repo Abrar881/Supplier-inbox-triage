@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The sender requests Supplier Info to start connecting a prioritized list of Blue Sea hotels.",
+    "evidence": "Please send Supplier Info so @LH Contracts <inbox.ckwsypjos@example.test> can start connecting",
+    "missing_or_conflicting": [
+      "Supplier Info details are missing; the attachment is a blank worksheet requiring completion"
+    ],
+    "rationale": "The email clearly requests the Supply team to provide Supplier Info for a list of hotels to enable connection. However, the attached worksheet for Supplier Info is empty, so the necessary details to proceed are missing, requiring human review before action can be taken.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1282,
+    "output_tokens": 130
+  },
+  "latency_s": 2.375,
+  "cached": false
+}

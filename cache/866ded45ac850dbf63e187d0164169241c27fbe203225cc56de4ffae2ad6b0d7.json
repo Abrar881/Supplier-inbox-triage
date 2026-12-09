@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Request to add new room types 'Junior Suites' and 'Deluxe One Bedroom Apartments' with specified allocations and rates for Lord Complex.",
+    "evidence": "\"Regarding Lord Complex please see the below new room types that need creating: JUNIOR SUITES (Max 3 pax) – Allocation 2 DELUXE ONE BEDROOM APARTMENTS (Max 3 pax) – Allocation 2\"",
+    "missing_or_conflicting": [
+      "Clarification if a fresh contract needs to be created or if these room types should be added to an existing contract"
+    ],
+    "rationale": "The email clearly requests adding new room types with allocations and rates, which is actionable work related to contracts. However, there is uncertainty whether a fresh contract needs to be created or if these should be added to an existing contract, so human review is needed to clarify this before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1199,
+    "output_tokens": 184
+  },
+  "latency_s": 3.407,
+  "cached": false
+}

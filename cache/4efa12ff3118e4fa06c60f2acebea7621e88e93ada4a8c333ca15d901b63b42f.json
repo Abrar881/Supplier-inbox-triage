@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email forwards an invoice from HOTEL BEST CAP SALOU for a booking by Jordan Foster from 29/3/26 to 5/4/26, with a total amount of 773.92 Euros.",
+    "evidence": "Le enviamos su factura",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a straightforward forwarding of an invoice related to a specific booking. There is no request for action or clarification, just a notification of the invoice being sent. Therefore, no new action is required from the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1362,
+    "output_tokens": 120
+  },
+  "latency_s": 5.3,
+  "cached": false
+}

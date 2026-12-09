@@ -1,0 +1,20 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests the creation of a new PROMO rate in the system to map and distribute promotional campaigns exclusively through this rate, with other rates closed during the campaign period.",
+    "evidence": "\"Para ello, necesitemos que creéis la tarifa PROMO en vuestro sistema y poder así mapearla para cada uno de nuestros establecimientos.\" / \"To make this, we need you to create the PROMO rate in your system so we can map it to each of our properties.\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the Supply team to create a new promotional rate in their system for mapping and distribution purposes, which is actionable work related to contract amendments and promotional terms.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1636,
+    "output_tokens": 159
+  },
+  "latency_s": 2.528,
+  "cached": false
+}

@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email forwards an invoice from HOTEL BEST CAP SALOU for a booking by Casey Brooks from 29/3/26 to 5/4/26, with a total amount of 794.26 Euros.",
+    "evidence": "Le enviamos su factura",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a forwarded message containing an invoice for a booking. There is no request for action or query about the booking or contract terms, just a routine invoice sent for payment. Therefore, no new action is required.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1392,
+    "output_tokens": 119
+  },
+  "latency_s": 2.231,
+  "cached": false
+}

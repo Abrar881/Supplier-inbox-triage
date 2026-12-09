@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email announces the opening of a new 5-star beachfront hotel, Iberostar Selection Montenegro, and promotes an opening offer with up to 30% savings.",
+    "evidence": "Introducing the new Iberostar Selection Montenegro *****... Opening offer: save up to 30% on your stay",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a marketing announcement about a new hotel and its opening offer, with no clear actionable requests for the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2921,
+    "output_tokens": 105
+  },
+  "latency_s": 2.055,
+  "cached": false
+}
