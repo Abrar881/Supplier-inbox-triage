@@ -32,9 +32,56 @@ def test_pipeline_order_exact_duplicates_and_fuzzy_hints(monkeypatch):
     assert sorted(calls) == ["C1", "C2", "C4"]
 
 
-def test_stage2_not_available_yet():
-    with pytest.raises(NotImplementedError):
-        run.run_pipeline([mail("C1", BODY)], "baseline", "m", True, stage2=True, workers=1, fewshot_block=None)
+VMETA = {"usage": {"input_tokens": 7, "output_tokens": 1}, "latency_s": 0.5, "cached": False}
+
+
+def stage2_setup(monkeypatch, verdicts):
+    """C2 has two fuzzy candidates (C1 scored higher). verdicts: earlier id -> verify result."""
+    calls, verified = [], []
+    monkeypatch.setattr(run, "classify_email", fake_classify(calls))
+    monkeypatch.setattr(run, "find_candidates", lambda emails: {
+        "C0": {"exact_of": None, "candidates": []},
+        "C1": {"exact_of": None, "candidates": []},
+        "C2": {"exact_of": None, "candidates": [("C1", 0.9), ("C0", 0.7)]}})
+
+    def fake_verify(new, old, model, use_cache=True, client=None):
+        verified.append((new["id"], old["id"]))
+        return {**verdicts[old["id"]], "_meta": VMETA}
+    monkeypatch.setattr(run, "verify_duplicate", fake_verify)
+    emails = [mail("C0", "a"), mail("C1", "b"), mail("C2", "c")]
+    recs = run.run_pipeline(emails, "baseline", "m", True, stage2=True, workers=2, fewshot_block=None)
+    return recs, calls, verified
+
+
+NO = {"is_duplicate": False, "reason": "different booking", "differences": ["ref"], "error": None}
+YES = {"is_duplicate": True, "reason": "same invoice", "differences": [], "error": None}
+
+
+def test_pipeline_stage2_marks_verified_duplicate(monkeypatch):
+    recs, calls, verified = stage2_setup(monkeypatch, {"C1": YES, "C0": NO})
+    r = recs[2]
+    assert r["disposition"] == "duplicate" and r["categories"] == [] and r["duplicate_of"] == "C1"
+    assert r["duplicate_reason"] == "same invoice"
+    assert verified == [("C2", "C1")]                  # stops at the first match, best score first
+    assert "C2" not in calls                           # no classification for a verified duplicate
+
+
+def test_pipeline_stage2_not_duplicate_is_classified(monkeypatch):
+    err = {**NO, "error": "timeout"}
+    recs, calls, verified = stage2_setup(monkeypatch, {"C1": NO, "C0": err})
+    r = recs[2]
+    assert r["disposition"] == "tasks" and "C2" in calls
+    assert verified == [("C2", "C1"), ("C2", "C0")]
+    assert r["verified_not_duplicate_of"] == ["C1"]    # C0 errored: not verified either way
+    assert r["verifier_error"] == ["C0: timeout"]
+    assert "possible_duplicate_of" not in r            # hint replaced by a verified answer
+
+
+def test_summary_counts_verifier_calls(monkeypatch):
+    recs, _, _ = stage2_setup(monkeypatch, {"C1": NO, "C0": NO})
+    s = run.summarise(recs, "m", wall_s=1.0)
+    assert s["llm_calls"] == 3 + 2                     # 3 classifications + 2 verifications
+    assert s["verifier_calls"] == 2 and s["verifier_errors"] == 0
 
 
 def rec(disp, cached=None, inp=0, out=0, lat=0.0, **extra):
@@ -65,3 +112,10 @@ def test_summary_separates_live_from_replayed():
 def test_summary_all_cached_has_no_live_p95():
     s = run.summarise([rec("tasks", cached=True, inp=5, out=1, lat=1.0)], "m", wall_s=0.1)
     assert s["live"]["latency_p95_s"] is None and s["live_calls"] == 0
+
+
+def test_summary_path_follows_predictions_name():
+    import os
+    assert run.summary_path_for("outputs/predictions_baseline.json") == os.path.join("outputs", "run_summary_baseline.json")
+    assert run.summary_path_for("outputs/predictions_fewshot_stage2.json") == os.path.join("outputs", "run_summary_fewshot_stage2.json")
+    assert run.summary_path_for("x.json") == os.path.join(".", "run_summary_x.json")

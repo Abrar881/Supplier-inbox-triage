@@ -1,0 +1,18 @@
+{
+  "output": {
+    "differences": [
+      "Different date ranges and minimum stay nights for Catalonia Riviera Maya: earlier email has May 07-31, 2026 with 1 night minimum stay; new email has June 22 - Jul 16 with 2 nights and July 17 - Aug 8 with 3 nights.",
+      "New email includes additional hotels not mentioned in earlier email: Catalonia Yucatan Beach, Catalonia Grand Costa Mujeres, Catalonia Playa Maroma with their respective date ranges and minimum stays.",
+      "Different attachment content as indicated by different CID references and different content in the body regarding minimum stay requirements and hotels covered."
+    ],
+    "reason": "The new email contains updated and expanded minimum stay requirements for multiple hotels and different date ranges compared to the earlier email. This represents new operational content requiring different work by the Supply team.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1195,
+    "output_tokens": 168
+  },
+  "latency_s": 4.476,
+  "cached": false
+}

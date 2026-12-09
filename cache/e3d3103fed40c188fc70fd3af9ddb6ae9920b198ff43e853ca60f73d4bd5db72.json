@@ -1,0 +1,21 @@
+{
+  "output": {
+    "differences": [
+      "The NEW email provides a summarized cancellation policy for 2027 for hotels in Morocco (Be Live Marrakech Experience, Be Live Collection Marrakech, and Be Live Saidia) with specific high and low season dates and cancellation terms (100% charge 7-0 days before arrival for high season, 48h-0 days before arrival for low season).",
+      "The EARLIER email provides detailed cancellation policies for Collection Marrakech, Experience Marrakech, and Saïdia with more extensive date ranges including late 2026 and detailed season splits (temporada alta and baja) with different date ranges for each hotel.",
+      "The NEW email's cancellation policy dates for high season are 28/05/2027-07/06/2027 and 17/07/2027 - 23/10/2027, low season dates are 01/05/2027 - 27/05/2027, 08/06/2027-16/07/2027, and 24/10/2027-31/10/2027.",
+      "The EARLIER email includes additional dates in late 2026 and early 2027 not mentioned in the NEW email, and some date ranges differ (e.g., Experience Marrakech high season includes 2/7/2027-21/8/2027, which is not in the NEW email).",
+      "The cancellation terms in the NEW email specify 100% charge 7-0 days before arrival for high season and 48h-0 days before arrival for low season, while the EARLIER email does not explicitly state cancellation charges but implies policies are finalized.",
+      "The NEW email is a brief update or confirmation, while the EARLIER email is a detailed merged final policy with more comprehensive date ranges and hotel-specific details."
+    ],
+    "reason": "The NEW email contains updated or summarized cancellation policies for 2027 for the same hotels but with fewer date ranges and slightly different season definitions compared to the EARLIER email. The content is not a mere repeat but a different version or update of the cancellation policies, which would require the Supply team to review and possibly adjust their work accordingly.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2332,
+    "output_tokens": 441
+  },
+  "latency_s": 7.043,
+  "cached": false
+}

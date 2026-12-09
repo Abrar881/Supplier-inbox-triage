@@ -1,0 +1,21 @@
+{
+  "output": {
+    "differences": [
+      "Different guest names: NEW has FOSTER, JORDAN; EARLIER has BROOKS, CASEY",
+      "Different booking references: NEW has 4440493A; EARLIER has 4733840A",
+      "Different invoice numbers: NEW has 25026276; EARLIER has 25033363",
+      "Different amounts: NEW total 773,92 Euros; EARLIER total 794,26 Euros",
+      "Different stay details: NEW Estancia de 29/3/26 a 5/4/26 with 7 2 7 110,56 Eu 773,92ALOJAMIENTO/ PENSION; EARLIER has 7 4 7 113,47 Eu 794,26ALOJAMIENTO/ PENSION",
+      "Different guest composition: NEW has 2 adults TI; EARLIER has 2 children HD and 2 adults HD"
+    ],
+    "reason": "The two emails contain different booking references, guest names, invoice numbers, amounts, and stay details, indicating different operational content and work required.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1618,
+    "output_tokens": 223
+  },
+  "latency_s": 4.826,
+  "cached": false
+}

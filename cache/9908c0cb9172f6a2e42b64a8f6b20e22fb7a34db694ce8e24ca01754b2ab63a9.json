@@ -1,0 +1,18 @@
+{
+  "output": {
+    "differences": [
+      "Different hotel: NEW email is for CATALONIA GRAND COSTA MUJERES, EARLIER email is for CATALONIA RIVIERA MAYA",
+      "Different date ranges: NEW email specifies JANUARY 25, 2027 with 9 nights minimum stay, EARLIER email specifies MAY 07–31, 2026 with 1 night minimum stay",
+      "Different minimum stay nights: 9 nights in NEW email vs 1 night in EARLIER email"
+    ],
+    "reason": "The two emails specify different hotels, different date ranges, and different minimum stay requirements, indicating different operational content and instructions for the Supply team.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 992,
+    "output_tokens": 141
+  },
+  "latency_s": 2.568,
+  "cached": false
+}

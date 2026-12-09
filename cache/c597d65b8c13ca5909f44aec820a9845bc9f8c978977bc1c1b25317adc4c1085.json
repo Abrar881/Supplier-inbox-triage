@@ -1,0 +1,18 @@
+{
+  "output": {
+    "differences": [
+      "Dates of emails differ: new email dated 20 Dec 2025, earlier email dated 11 Mar 2025",
+      "Attachment content differs: new email attachment is 'MIN. ESTANCIA AGENCIES 2026' with minimum stay data for 2026, earlier email attachment is 'MIN. ESTANCIA AGENCIES 2025' with minimum stay data for 2025",
+      "Sender sign-off names differ: new email signed by Finley, earlier email signed by Avery"
+    ],
+    "reason": "The new email contains updated minimum stay information for the year 2026, whereas the earlier email contains data for 2025. The attachment contents differ in the year and the minimum stay details, indicating new operational content. Therefore, this is not a duplicate.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 4886,
+    "output_tokens": 166
+  },
+  "latency_s": 4.223,
+  "cached": false
+}

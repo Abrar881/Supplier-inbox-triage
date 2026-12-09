@@ -1,0 +1,18 @@
+{
+  "output": {
+    "differences": [
+      "Different date ranges and minimum stay nights for multiple hotels: NEW email includes Catalonia Yucatan Beach, Catalonia Riviera Maya, Catalonia Grand Costa Mujeres, and Catalonia Playa Maroma with various date ranges from June to September 2026 and minimum stays from 1 to 4 nights; EARLIER email only includes Catalonia Grand Costa Mujeres for May 21, 2026 with a 4-night minimum stay.",
+      "NEW email has multiple hotels and date ranges, EARLIER email only one hotel and one date.",
+      "Attachment content differs as indicated by different CID references and presumably different images or documents attached."
+    ],
+    "reason": "The NEW email contains updated and expanded minimum stay requirements for multiple hotels and date ranges that differ significantly from the EARLIER email, which only covers one hotel and one date range. The operational content is different and would require different actions from the Supply team.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1199,
+    "output_tokens": 187
+  },
+  "latency_s": 3.302,
+  "cached": false
+}

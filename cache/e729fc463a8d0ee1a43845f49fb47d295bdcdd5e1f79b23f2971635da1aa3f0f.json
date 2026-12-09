@@ -1,0 +1,22 @@
+{
+  "output": {
+    "differences": [
+      "NEW email includes a polite reminder to disregard if a response has already been sent regarding ITB 2026.",
+      "NEW email adds a brief introductory greeting 'I hope you're well.'",
+      "NEW email encourages booking an appointment to discuss current business, systems integration, and future growth opportunities across the portfolio.",
+      "NEW email includes a closing line expressing looking forward to connecting in Berlin.",
+      "NEW email includes a phone number and website link in the signature, similar to EARLIER email but formatted slightly differently.",
+      "NEW email includes an embedded image reference [cid:3d6a5bed-9449-4f3c-a18b-6c5d6b5ec799] instead of [cid:a84d4dba-f53f-4843-b9f0-71d9f1b207ed].",
+      "The main operational content about attending ITB Berlin 03-05 March 2026, the portfolio of properties, and contact details for appointments are the same in both emails."
+    ],
+    "reason": "The NEW email is essentially a polite follow-up or reminder of the earlier meeting request email with no changes to the operational content such as dates, properties, or contact details. It does not introduce any new booking references, invoice numbers, or different hotels. The core message and action requested (to book an appointment) remain the same. Differences are only in phrasing, greetings, and a reminder note, which do not constitute new work for the Supply team.",
+    "is_duplicate": true
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1537,
+    "output_tokens": 303
+  },
+  "latency_s": 5.896,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "differences": [
+      "Booking period differs: NEW email is for Winter 26-27 (01.11.26-19.03.27), EARLIER email is for Summer 27 (dates in 2027 but different months).",
+      "Hotel coverage differs: NEW email only mentions Iberostar Waves Royal Andalus, EARLIER email mentions Iberostar Waves Royal Andalus plus Iberostar Waves Málaga Playa and Iberostar Selection Lagos Algarve.",
+      "Estimated rates period and contract allotment differ: NEW email max 50% allotment of contract A winter 25-26, EARLIER email max 50% allotment of contract A summer 2026.",
+      "Attachment content differs: NEW email attachment lists estimated rates for Winter 26-27 with specific dates and conditions; EARLIER email attachment lists estimated rates for Summer 27 with different hotels and dates."
+    ],
+    "reason": "The two emails cover different seasonal periods (Winter 26-27 vs Summer 27), different hotel properties, and different contract allotments. The attachment contents also differ accordingly, indicating different operational content and work required.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1615,
+    "output_tokens": 224
+  },
+  "latency_s": 5.166,
+  "cached": false
+}

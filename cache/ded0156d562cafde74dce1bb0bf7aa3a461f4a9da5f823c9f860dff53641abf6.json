@@ -1,0 +1,14 @@
+{
+  "output": {
+    "differences": [],
+    "reason": "The NEW email and the EARLIER email contain the same operational content, including identical booking dates, stay dates, discount percentages, room types, hotel name, and attachment content. The only differences are in the email timestamps and minor formatting, which do not affect the operational content.",
+    "is_duplicate": true
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1598,
+    "output_tokens": 68
+  },
+  "latency_s": 2.5,
+  "cached": false
+}

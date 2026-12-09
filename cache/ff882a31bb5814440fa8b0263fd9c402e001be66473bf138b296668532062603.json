@@ -1,0 +1,24 @@
+{
+  "output": {
+    "differences": [
+      "Different hotel names: 'HOTEL BEST CAP SALOU ***' vs 'HOTEL BEST MEDITERRANEO ***'",
+      "Different hotel registration numbers: HT-517 vs HT-660",
+      "Different guest names: 'HAYES, ROBIN' vs 'BENNETT, JAMIE'",
+      "Different stay dates: 5/8/25 to 10/8/25 vs 29/4/23 to 6/5/23",
+      "Different invoice numbers: 251733001 vs 230038201",
+      "Different booking references: 4298778A vs 2713949A",
+      "Different total amounts: 957,60 Euros vs 282,70 Euros",
+      "Different addresses and contact details for hotels",
+      "Different tax and invoice details"
+    ],
+    "reason": "The two emails contain invoices for different hotels, guests, booking references, dates, and amounts. The operational content is different and would require different processing by the Supply team.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1607,
+    "output_tokens": 199
+  },
+  "latency_s": 4.733,
+  "cached": false
+}

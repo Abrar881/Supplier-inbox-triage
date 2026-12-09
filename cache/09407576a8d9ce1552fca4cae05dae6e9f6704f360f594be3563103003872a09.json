@@ -1,0 +1,16 @@
+{
+  "output": {
+    "differences": [
+      "Date range for minimum stay changed from MAY 15–17, 2026 to MAY 21, 2026"
+    ],
+    "reason": "The new email updates the minimum stay date range from May 15-17, 2026 to a single date May 21, 2026, which is a consequential change in the operational content.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1004,
+    "output_tokens": 78
+  },
+  "latency_s": 1.965,
+  "cached": false
+}

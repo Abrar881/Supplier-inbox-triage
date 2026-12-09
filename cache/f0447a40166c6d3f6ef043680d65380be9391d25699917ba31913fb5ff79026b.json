@@ -1,0 +1,23 @@
+{
+  "output": {
+    "differences": [
+      "Different client names: Charlie Sullivan vs Quinn Cooper",
+      "Different hotels: OHTELS LA HACIENDA vs ESTIVAL PARK APARTAMENTOS",
+      "Different booking references: 2602GBY7X4AE vs 4766216",
+      "Different stay dates: 03/05/2026 to 07/05/2026 vs 02/04/2026 to 09/04/2026",
+      "Different room types: Room Standard vs Apartamento 2 Dormitorios",
+      "Different meal plans: TI (all inclusive) vs MP (half board)",
+      "Different prices: 351.75 Euros vs 962.64 Euros",
+      "Different number and ages of guests: (1+1) with child age 9 vs (3+2) with children ages 10 and 11"
+    ],
+    "reason": "The new email differs in multiple key operational details including client name, hotel, booking reference, dates, room type, meal plan, price, and guest details, indicating it is a distinct booking and not a duplicate.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 851,
+    "output_tokens": 216
+  },
+  "latency_s": 4.263,
+  "cached": false
+}

@@ -1,0 +1,20 @@
+{
+  "output": {
+    "differences": [
+      "Different hotel: NEW email is Iberostar Selection Sábila, EARLIER email is Iberostar Waves Club Cala Barca",
+      "Different offer value: NEW email 15%, EARLIER email 10%",
+      "Different date of stay: NEW email 01/11/2026 - 20/12/2026, EARLIER email 30/09/2026 - 10/10/2026",
+      "Different booking window: both 01/09/2026 - 30/09/2026 but different stay dates",
+      "Different attachment content: contract details, offer references, and notes differ"
+    ],
+    "reason": "The NEW email and EARLIER email differ in hotel, offer percentage, stay dates, and attachment content, indicating different operational content and work for the Supply team.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1552,
+    "output_tokens": 169
+  },
+  "latency_s": 3.235,
+  "cached": false
+}

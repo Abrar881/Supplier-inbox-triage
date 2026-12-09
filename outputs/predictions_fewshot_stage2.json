@@ -1,0 +1,1708 @@
+[
+  {
+    "id": "C001",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Contract is in progress",
+    "latest_request_summary": "Supplier requests to stop sale rooms at The Blue Sea Hotel for specific dates in September 2018, but the contract is still in progress.",
+    "missing_or_conflicting": [
+      "Contract status is 'in progress', unclear if stop sale can be applied yet"
+    ],
+    "rationale": "The supplier requests a stop sale for specific dates, which is actionable work under stop_sales. However, the contract is still in progress, so it is unclear if the stop sale can be applied. This requires human review to clarify contract status before proceeding."
+  },
+  {
+    "id": "C002",
+    "disposition": "duplicate",
+    "categories": [],
+    "duplicate_of": "C001"
+  },
+  {
+    "id": "C003",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "·         Moon Palace Cancun: Please update the dates of the cancellation policy, Easter 2019 (April 14th  to April 21st  2019)\n\n·         Moon Palace Jamaica: Please update the dates of the cancellation policy, Easter 2019 (April 14th  to April 21st  2019)\n\nIn the contract is missing the rates of the Deluxe Ocean View category",
+    "latest_request_summary": "Update cancellation policy dates for Easter 2019 for Moon Palace Cancun and Moon Palace Jamaica, and add missing rates for the Deluxe Ocean View category in the contract.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests updates to contract terms including cancellation policy dates and missing rate details, which falls under contract amendments and content updates. Therefore, this requires tasks disposition with the contracts category."
+  },
+  {
+    "id": "C004",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ],
+    "evidence": "Early Booking discounts apply also on supplements\n\nIt seems that we didi not add this in contract\n\nPlease check and revert",
+    "latest_request_summary": "Request to amend the contract to include Early Booking discounts applying also to supplements.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message clearly requests an amendment to the contract terms to include Early Booking discounts on supplements, which falls under contract amendments and promotion terms."
+  },
+  {
+    "id": "C005",
+    "disposition": "duplicate",
+    "categories": [],
+    "duplicate_of": "C004"
+  },
+  {
+    "id": "C006",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Good morning, Received and actioned",
+    "latest_request_summary": "Confirmation that the stop sales request for the 2-bedroom type on 17/02/2022 at Hotel Regency Country Club has been received and actioned.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest substantive message confirms that the stop sales request has been received and actioned, so no further action is required."
+  },
+  {
+    "id": "C007",
+    "disposition": "duplicate",
+    "categories": [],
+    "duplicate_of": "C006"
+  },
+  {
+    "id": "C008",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "\"we have tried to pass some VCC today and all of them have been rejected, can you please tell me something about it? The references are amount are the following:\"",
+    "latest_request_summary": "The sender reports that multiple virtual credit cards (VCCs) have been rejected and requests investigation and explanation.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests investigation into rejected virtual cards for specific bookings, which is actionable work related to individual booking payment issues, categorized under contract_queries."
+  },
+  {
+    "id": "C009",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Regarding Lord Complex please see the below new room types that need creating: JUNIOR SUITES (Max 3 pax) – Allocation 2 DELUXE ONE BEDROOM APARTMENTS (Max 3 pax) – Allocation 2",
+    "latest_request_summary": "Request to add two new room types, JUNIOR SUITES and DELUXE ONE BEDROOM APARTMENTS, with specified allocations and rates for Lord Complex.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests creation of new room types and loading of rates, which falls under contract management tasks."
+  },
+  {
+    "id": "C010",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Hi ,\n\nCan you please provide us stop sale attechment ?\n\nPlease advise,",
+    "latest_request_summary": "The sender requests the stop sale attachment for Barceló Illetas Albatros to be provided.",
+    "missing_or_conflicting": [
+      "Stop sale attachment is missing"
+    ],
+    "rationale": "The latest message is a clear request for the missing stop sale attachment. Without the attachment, the stop sale cannot be processed. Therefore, human review is needed to obtain the missing attachment before any action can be taken."
+  },
+  {
+    "id": "C011",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Hi\n\nWhat action needed?\n\nPlease advice\n\nThanks\nMorgan",
+    "latest_request_summary": "Morgan from stopsales is asking what action is needed regarding the attached invoice from Hotel Best Benalmadena.",
+    "missing_or_conflicting": [
+      "No clear instruction or request from the supplier regarding the invoice or any action to be taken"
+    ],
+    "rationale": "The latest message is a query asking what action is required regarding the attached invoice. There is no clear actionable request or instruction from the supplier in the forwarded message. Therefore, this requires human review to determine the appropriate next steps."
+  },
+  {
+    "id": "C012",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Let us know when S23 rates loaded\nCarlos please send details of the Junior Suite new type of rooms",
+    "latest_request_summary": "Request for confirmation on when S23 rates will be loaded and for details about the new Junior Suite room type.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests actionable work to load the S23 rates and to provide details about the new Junior Suite room type, which falls under contract-related tasks."
+  },
+  {
+    "id": "C013",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "*Please Stop sale for 2 bedroom apartment:*\n\n26/12/2023 \t6/01/2024 (NEW)\n\n*Please Stop sale for 1 bedroom apartment:*\n\n26/12/2023 \t6/01/2024 (NEW)",
+    "latest_request_summary": "Request to apply stop sales for specified dates and room types at Ramada Residences Costa Adeje, including dates beyond the contract end date.",
+    "missing_or_conflicting": [
+      "Stop sale dates include 26/12/2023 - 04/01/2024 which is after the contract end date of 31st October 2023"
+    ],
+    "rationale": "The email requests stop sales for specific dates and room types, which is clear actionable work for the Supply team under stop_sales. However, the contract end date is stated as 31 October 2023, but the stop sales include dates in late December 2023 and early January 2024, which is beyond the contract period. This conflict requires human review before proceeding."
+  },
+  {
+    "id": "C014",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "*Please Stop sale for 2 bedroom apartment:* 20/01/2023 – 21/01/2023 ... *Please Stop sale for 1 bedroom apartment:* 12/01/2023 -  15/01/2023 ... *“Please confirm the application of the stop sales in your systems by replying to this email”*",
+    "latest_request_summary": "Request to apply stop sales for specified dates for 1 and 2 bedroom apartments at Ramada Residences Costa Adeje and confirmation of application.",
+    "missing_or_conflicting": [
+      "Contract start date is 1 May 2023 but stop sales requested for dates before contract start"
+    ],
+    "rationale": "The email requests stop sales for dates before the contract start date of 1 May 2023, which is conflicting information. This requires human review to clarify whether the stop sales should be applied despite the contract start date or if there is an error.",
+    "verified_not_duplicate_of": [
+      "C013"
+    ]
+  },
+  {
+    "id": "C015",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ],
+    "evidence": "Can we please increase the current offer for Thalia to 13%, booking window today until 23/4",
+    "latest_request_summary": "Request to increase the current special offer for Thalia Hotel to 13% discount with booking window until 23/4.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message clearly requests an increase in the discount percentage for a special offer, which is actionable work related to promotions. Therefore, the disposition is tasks with the special_offers category."
+  },
+  {
+    "id": "C016",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "No action taken. This is a channel manager contract.\n\nPlease ensure stop sales are sent via integration.",
+    "latest_request_summary": "The email forwards an invoice from Best Mediterraneo Hotel and states no action is needed as stop sales must be sent via integration due to a channel manager contract.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message explicitly states no action is required and clarifies that stop sales should be handled via integration due to the channel manager contract. The forwarded invoice does not request any new action."
+  },
+  {
+    "id": "C017",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf .",
+    "latest_request_summary": "Confirmation that the special offer for Blue Sea Hotel has been loaded as requested.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded and provides an attachment for verification. There is no new request or issue raised, so no further action is needed."
+  },
+  {
+    "id": "C018",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf . Please do let us know, if you find anything not correct in the offer.",
+    "latest_request_summary": "Confirmation that the special offer with 10% discount on room and half board rates for all rooms at The Blue Sea Hotel has been loaded and to check if anything is incorrect.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded and asks for confirmation if anything is incorrect, indicating no new actionable work is requested."
+  },
+  {
+    "id": "C019",
+    "disposition": "duplicate",
+    "categories": [],
+    "duplicate_of": "C018",
+    "duplicate_reason": "The NEW email and the EARLIER email contain the same operational content, including identical booking dates, stay dates, discount percentages, room types, hotel name, and attachment content. The only differences are in the email timestamps and minor formatting, which do not affect the operational content."
+  },
+  {
+    "id": "C020",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Due to a great demand for our property *CORAL COMPOSTELA BEACH * we have to stop sales:\n\n*TWO BEDROOM APARTMENT SEA VIEW: 20/12/24 - 25/12/24 + 30/12/24 - 05/01/25*\n\n*TWO BEDROOM APARTMENT POOL VIEW: 22/12/24 - 25/12/24 + 31/12/24 - 06/01/25*\n\n*ONE BEDROOM APARTMENT SEA VIEW: 28/12/24 - 03/01/25*\n\nPlease send us a list of bookings affected by this stop sale today.",
+    "latest_request_summary": "The supplier requests to apply stop sales for specific room types and date ranges at Coral Compostela Beach and to provide a list of bookings affected by this stop sale.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest substantive message clearly requests the Supply team to apply stop sales for specified room types and dates and to provide a list of bookings affected. This is actionable work categorized under stop_sales."
+  },
+  {
+    "id": "C021",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Due to a great demand for our property *CORAL COMPOSTELA BEACH *, we have to stop sales:\\n\\n** One** Bedroom apart. Pool View: *13/04/24 - 26/04/24\\n\\nPlease send us a list of bookings affected by this stop sale today.",
+    "latest_request_summary": "Stop sales for One Bedroom Apartment Pool View from 13/04/24 to 26/04/24 and provide a list of bookings affected by this stop sale.",
+    "missing_or_conflicting": [
+      "Contract start date is 1 May 2024, but stop sales requested for dates before contract start (13/04/24 - 26/04/24)"
+    ],
+    "rationale": "The email requests a stop sale for specific room types and dates before the contract start date, which is conflicting information. The team needs to clarify whether the stop sale should be applied despite the contract start date or if there is an error. Therefore, human review is required, with provisional category stop_sales.",
+    "verified_not_duplicate_of": [
+      "C020"
+    ]
+  },
+  {
+    "id": "C022",
+    "disposition": "human_review",
+    "categories": [
+      "special_offers"
+    ],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf .",
+    "latest_request_summary": "Confirmation that the special offer for Alia Beach has been loaded as requested.",
+    "missing_or_conflicting": [
+      "The offer loaded is 20% discount on all room types, but the original request was for 15% discount on specific room types only."
+    ],
+    "rationale": "The latest message confirms the offer has been loaded but the attached offer details show a 20% discount on all room types, which conflicts with the original request for a 15% discount on specific room types. This discrepancy requires human review before proceeding."
+  },
+  {
+    "id": "C023",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf . Please do let us know, if you find anything not correct in the offer.",
+    "latest_request_summary": "Confirmation that the special offer for Pilot Beach Resort has been loaded as per the provided details and a request to verify correctness.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded and requests confirmation if anything is incorrect. There is no new actionable request beyond verification, so no further action is required."
+  },
+  {
+    "id": "C024",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "It's urgent that you stop sales as notified by the hotel 2 weeks ago. Keep in mind that the hotel opens starting from May 17th.",
+    "latest_request_summary": "The email requests to stop sales for the hotel as previously notified, with the hotel reopening from May 17th.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message clearly instructs to stop sales for the hotel until it reopens on May 17th, which is a stop sales request. There is no conflicting or missing information preventing action."
+  },
+  {
+    "id": "C025",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please find new contracts and revert.\n\nFLORA HOTEL APARTMENTS W24/25\n\nCYNTHIANA SUMMER 25",
+    "latest_request_summary": "Supplier requests review and feedback on new contracts for Flora Hotel Apartments W24/25 and Cynthiana Summer 25.",
+    "missing_or_conflicting": [
+      "No contract documents or details attached or included for review"
+    ],
+    "rationale": "The email requests action on new contracts but does not include the actual contract details or documents needed to proceed. Therefore, human review is required to obtain the missing contract information before any contracting work can be done."
+  },
+  {
+    "id": "C026",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Le enviamos su factura",
+    "latest_request_summary": "Supplier sent an invoice for stays from 12/9/24 to 19/9/24 for review or processing.",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains a supplier invoice with detailed booking and payment information but does not request any new action or changes. It is a routine invoice transmission for the Supply team to note or process as usual, so no new action is required."
+  },
+  {
+    "id": "C027",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Hi Riley, Not for now, thanks",
+    "latest_request_summary": "Emerson Parker declines the creation or approval of new hotel products at this time.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message clearly declines the request to create or approve new products, indicating no new action is required."
+  },
+  {
+    "id": "C028",
+    "disposition": "human_review",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ],
+    "evidence": "We Don't have below Room Type in our system?\n\n*SUITE SELECT Flåm - Planta *\n\n*Deluxe SuiteDouble Suite*",
+    "latest_request_summary": "The email requests stop sales for two room types on 25-12-2024 and reopening sales for another room type on 26-01-2025, but notes that some room types are missing from the system.",
+    "missing_or_conflicting": [
+      "Missing room types 'SUITE SELECT Flåm - Planta' and 'Deluxe SuiteDouble Suite' in system, preventing direct application of stop/open sales actions."
+    ],
+    "rationale": "The email contains a stop sales and reopen sales request for specific room types and dates, but the sender indicates that some room types are not present in the system. This missing information prevents immediate action and requires clarification or resolution before proceeding. Therefore, human review is needed to resolve the missing room types before applying the stop/open sales instructions."
+  },
+  {
+    "id": "C029",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf.",
+    "latest_request_summary": "Confirm that the new 5% special offer for Mitsis Bali Paradise has been loaded as requested.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded as requested, with no indication of errors or further action needed. Therefore, no new tasks are required."
+  },
+  {
+    "id": "C030",
+    "disposition": "human_review",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ],
+    "evidence": "Our contract end of 31 oct 2025 and start of 1 may 2026\n\nWe can't apply stop sale in nov\n\n*2 bedroom apartment for the requested days below: (S11)*\n\n   - 05/11/2025 NEW",
+    "latest_request_summary": "The email requests not to apply a stop sale for the 2 bedroom apartment on 05/11/2025 because the contract is not valid in November.",
+    "missing_or_conflicting": [
+      "The stop sale request includes 05/11/2025 which is outside the contract period ending 31 Oct 2025",
+      "Clarification needed on whether to apply stop sale for dates close to contract end such as 25/10/2025 – 01/11/2025"
+    ],
+    "rationale": "The email indicates that the contract ends on 31 Oct 2025 and restarts on 1 May 2026, so the stop sale requested for 05/11/2025 is outside the contract period and should not be applied. However, the forwarded message includes stop sales overlapping contract end dates, which may cause confusion and requires human review before actioning."
+  },
+  {
+    "id": "C031",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Vamos a empezar con la carga de Tarifas para 2026 en el Hotel Best Front Maritim.\n\nPor favor, los que debáis alargar los contratos, por favor hacerlo y así nosotros podremos por nuestra parte prolongar mapeos para volcaros tarifas, cupos y estancias mínimas.\n\nOs adjuntamos las políticas de cancelación para que la podáis cargar en vuestro sistema.",
+    "latest_request_summary": "The supplier requests contract extensions to enable tariff uploads for 2026 at Hotel Best Front Maritim and provides cancellation policies to be loaded into the system.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests contract extensions and loading of cancellation policies, which are contract-related tasks. There is no conflicting or missing information, and the request is clear and actionable for the Supply team."
+  },
+  {
+    "id": "C032",
+    "disposition": "duplicate",
+    "categories": [],
+    "duplicate_of": "C031"
+  },
+  {
+    "id": "C033",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Buenos días, Adjuntamos  nueva estancia mínima actualizada ( en azul)",
+    "latest_request_summary": "Apply the updated minimum stay requirements as attached for the property, despite the note 'No Contract'.",
+    "missing_or_conflicting": [
+      "No contract reference provided for the minimum stay update"
+    ],
+    "rationale": "The email requests updating minimum stay rules with an attached detailed schedule, which is actionable contract-related work. However, the sender notes 'No Contract', which is missing critical information to identify the contract to update, requiring human review before proceeding."
+  },
+  {
+    "id": "C034",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We strongly encourage you to review your inventory settings and distribution connections to ensure Arina Beach is not being resold in breach of our agreement.",
+    "latest_request_summary": "Arina Beach requests partners to ensure compliance with distribution policies by not reselling the hotel on unauthorized third-party platforms and to review inventory settings accordingly.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a general reminder about distribution policy compliance and does not contain any new actionable requests or specific tasks for the Supply team. It is informational and advisory in nature, so no action is required."
+  },
+  {
+    "id": "C035",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "After carefully analyzing our occupation, we ask you to please apply the following MINIMUM STAY for: CATALONIA RIVIERA MAYA JUNE 29- JULY 20 minimum 2 nights ... (Romance y Romance Deluxe, keep 4 nights)",
+    "latest_request_summary": "Apply minimum stay restrictions of 2 nights for specified date ranges at four Catalonia hotels, while keeping 4 nights minimum for Romance and Romance Deluxe room types.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests updating contract terms to apply new minimum stay rules for multiple hotels and specific date ranges, with an exception for certain room types. This is a contract amendment task."
+  },
+  {
+    "id": "C036",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf.",
+    "latest_request_summary": "Confirmation that the special offer for Pilot Beach Resort with 20% discount for bookings made between 08/07 and 15/07 for stays from 24/08 to 31/08 has been loaded.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded as requested, with no indication of errors or further action needed. Therefore, no new action is required."
+  },
+  {
+    "id": "C037",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Le enviamos su factura",
+    "latest_request_summary": "The supplier has sent an invoice for a booking at Hotel Best Cap Salou and is forwarding it for the team's information.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a routine invoice sent by the supplier with no new requests or issues raised. It is informational and does not require any action from the Supply team.",
+    "verified_not_duplicate_of": [
+      "C016"
+    ]
+  },
+  {
+    "id": "C038",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please make sure the below hotel is Live; Steigenberger Alcazar - DE",
+    "latest_request_summary": "Request to ensure that the hotel Steigenberger Alcazar - DE is live in the system.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests to make the hotel live, which is a contract-related action involving contract loading or activation. There is no missing or conflicting information."
+  },
+  {
+    "id": "C039",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please find attached the increases and conditions for Iberoster Andalucia & Algarve. Estimated S27.",
+    "latest_request_summary": "Please action the estimated rate increases and conditions for Iberostar Andalucia & Algarve for Summer 2027.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests action on estimated rates and conditions for the Iberostar properties for Summer 2027, which relates to contract terms and pricing. This is substantive work for the Supply team under contracts category."
+  },
+  {
+    "id": "C040",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"We are sending prices but on your response, we are receiving a price of 999.00 and the price won't update on the extranet.\"",
+    "latest_request_summary": "The email requests investigation into a pricing discrepancy where the extranet shows a rate of 999.00 instead of the submitted 96.00 for contract ID 16941 at property Astoria Playa.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly reports a contract-related issue with rate updates not reflecting correctly on the extranet, supported by XML request and response data. This requires action to resolve the contract pricing update problem."
+  },
+  {
+    "id": "C041",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please find the increases and conditions attached for Iberostar Waves Royal Andalus, Estimated W2627.\n- Estimated rates are without EBD.\n- Final invoices will be adjusted as per final signed rates not per these estimated rates.\n- Max 50% of allotment of contract A winter 25-26",
+    "latest_request_summary": "Review and note the estimated rates and conditions for Iberostar Waves Royal Andalus for Winter 26-27, including allotment limits and invoice adjustments.",
+    "missing_or_conflicting": [
+      "Attachment details not fully visible to confirm all conditions"
+    ],
+    "rationale": "The email provides estimated rates and conditions for a future winter season, which involves contract-related parameters such as allotment limits and invoicing adjustments. This requires action to update or note contract terms accordingly.",
+    "verified_not_duplicate_of": [
+      "C039"
+    ]
+  },
+  {
+    "id": "C042",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "*In order for the above offer to be valid, a confirmation of its activation is required.*",
+    "latest_request_summary": "Supplier requests confirmation to activate Summer 2027 contract rates for Constantinou Bros hotels with a 5% increase over Summer 2026 rates, pending final contract signing.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the Supply team to confirm activation of the Summer 2027 contract rates with specified terms before the final contracts are signed, which is actionable work related to contracts."
+  },
+  {
+    "id": "C043",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Please note the date is *until 18/03/27 *(not 19/03/27)\nAttached the estimated info with the correct date.",
+    "latest_request_summary": "The supplier corrected the estimated rates date to end on 18/03/27 instead of 19/03/27 and provided updated estimated rate information.",
+    "missing_or_conflicting": [],
+    "rationale": "The email provides corrected estimated rates with a date adjustment and clarifies that final invoices will be based on signed rates, not these estimates. There is no explicit request for action to load or amend contracts or rates, only an update and clarification. Therefore, no new action is required."
+  },
+  {
+    "id": "C044",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"In order to be able to start already from now with your Sales for S2027 with estimated rates, we would like to inform you that you may proceed with the % increase as per attached list (and for the hotels mentioned).\"",
+    "latest_request_summary": "The supplier requests confirmation to open sales for S2027 with an 8% estimated rate increase on top of S2026 rates for specified hotels, keeping meal supplement rates and contract terms the same as S2026, with provisional opening and closing dates.",
+    "missing_or_conflicting": [
+      "Opening and closing dates are provisional and not finalized",
+      "Confirmation from the Supply team to proceed with opening sales is requested"
+    ],
+    "rationale": "The email requests the Supply team to confirm opening sales for S2027 with estimated rate increases and provisional contract terms. This involves contract amendments and rate updates, so it requires action under contracts. The provisional nature of dates and the need for confirmation mean the team must review and respond accordingly."
+  },
+  {
+    "id": "C045",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Appreciate you support to amend Gala Dinner as follow: Parrotel Lagoon; Christmas Gala Dinner 24 Dec 2025: Optional. New Year Gala Dinner 31 Dec 2025: $100 P.P.P.N. 50% will be applied for Youth ages",
+    "latest_request_summary": "Request to amend the Gala Dinner terms for Parrotel Lagoon, specifying optional Christmas dinner, a $100 New Year dinner per person per night, and a 50% youth discount.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests changes to contract terms related to Gala Dinner pricing and conditions, which falls under contract amendments. There is clear actionable work for the Supply team to update these contract details."
+  },
+  {
+    "id": "C046",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Atttn Contracts please action canx policy amendments and confirm actioned\nTks\nFinley\nPD Pls can you add a note to existing contracts to ensure that when copying over we do not copy over the wrong canx policy",
+    "latest_request_summary": "Apply updated cancellation policies for all Albufeira resorts immediately and add a note to existing contracts to prevent copying incorrect cancellation policies.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message clearly requests the Supply team to update cancellation policies as specified and to add a note to contracts to avoid errors in copying cancellation policies. This is contract-related work, so the disposition is tasks with the contracts category."
+  },
+  {
+    "id": "C047",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Adjuntamos  nueva estancia mínima actualizada ( en azul)",
+    "latest_request_summary": "The supplier requests to apply a new updated minimum stay policy for Neptuno hotel as per the attached document.",
+    "missing_or_conflicting": [
+      "No contract reference provided for Neptuno hotel"
+    ],
+    "rationale": "The email requests updating the minimum stay rules for Neptuno hotel but does not specify a contract reference, which is necessary to correctly apply the changes. Therefore, human review is needed to clarify the contract before proceeding.",
+    "verified_not_duplicate_of": [
+      "C033"
+    ]
+  },
+  {
+    "id": "C048",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Appreciate your support to amend rooms Name as a below for (AMC Royal Hotel); Room No. 6: Family Room Balcony/Terrace Pool View to Family Room Garden View; Room No. 7: Family Adjoining Rooms Balcony/Terrace to Family connected Garden View.",
+    "latest_request_summary": "Request to amend the names of two room types at AMC Royal Hotel, specifying old and new names along with occupancy details.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests renaming two room types with specified occupancy details, which is a contract-related task involving property content updates."
+  },
+  {
+    "id": "C049",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "In order to push our WE Bookings, we do appreciate to split our contracts for the below hotels. below to be valid for all west Europe business in Euro under the same conditions on our current contracts. * Serry Beach - Current live contracts in USD now restricted to UK, IE markets - new contracts in EURO and restricted to DE, AU, NL",
+    "latest_request_summary": "Request to split contracts for Serry Beach hotel by currency and market restrictions, creating new contracts in Euro for DE, AU, NL markets while current USD contracts remain for UK, IE markets.",
+    "missing_or_conflicting": [
+      "Confirmation if new contracts in Euro are already drafted or need creation",
+      "Clarification on whether the new contracts should exactly mirror current contract terms or require amendments"
+    ],
+    "rationale": "The email requests splitting contracts by currency and market restrictions, which involves contract amendments or new contract creation. However, it lacks clarity on whether new contracts exist or need to be created and if terms remain identical. Therefore, human review is needed before proceeding with contract work."
+  },
+  {
+    "id": "C050",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "I am sharing with you the new cancellation policies for 2026. I kindly ask for your full support in reviewing and implementing them as soon as possible for our hotels.",
+    "latest_request_summary": "The supplier requests review and implementation of new cancellation policies for Sandos Resorts for 2026-2027.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating the cancellation policies for multiple date ranges and confirms the penalty terms. This is a contract amendment task related to cancellation rules, so it falls under contracts category."
+  },
+  {
+    "id": "C051",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "\"To confirm a suitable appointment time, please contact Lucy - inbox.cyfsaricn@example.test\"",
+    "latest_request_summary": "The email is an invitation to schedule a meeting at ITB Berlin 2026 to discuss business and growth plans for Resort Marketing International's portfolio of properties.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a general marketing and meeting invitation with no actionable requests for the Supply team. It does not require any contract, booking, stop sales, or special offer actions."
+  },
+  {
+    "id": "C052",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"necesitemos que creéis la tarifa PROMO en vuestro sistema y poder así mapearla para cada uno de nuestros establecimientos.\" / \"we need you to create the PROMO rate in your system so we can map it to each of our properties.\"",
+    "latest_request_summary": "The supplier requests creation of a new PROMO rate in our system to map it for their properties, as all other rates will be closed during the campaign period.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the creation of a new rate called PROMO for mapping and distribution of offers, which is a contract-related task involving rate setup and mapping. There is no conflicting or missing information."
+  },
+  {
+    "id": "C053",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Appreciate your support to amend 3rd and 4th reduction to be percentage I/O rate for Pickalbatros Jungle Aqua Park Resort Neverland",
+    "latest_request_summary": "Request to amend the 3rd and 4th guest reductions to be percentage-based instead of rate-based for Pickalbatros Jungle Aqua Park Resort Neverland.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a contract amendment regarding the discount structure for the 3rd and 4th guest reductions, which falls under contract amendments.",
+    "verified_not_duplicate_of": [
+      "C038"
+    ]
+  },
+  {
+    "id": "C054",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "After carefully analyzing our occupancy, we kindly request you to apply the following MINIMUM STAY for the following:... (Privileged Romance, Privileged Romance Deluxe and Privileged Suite Ocean View & Privileged Swim Up and all Swim Up, maintain 4 nights as minimum stay.",
+    "latest_request_summary": "Apply specified minimum stay rules for multiple Catalonia Hotels properties for various date ranges, with exceptions for certain room types maintaining a 4-night minimum stay.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating minimum stay rules for multiple hotels and date ranges, including exceptions for specific room types. This is a contract-related update requiring action by the Supply team."
+  },
+  {
+    "id": "C055",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Can we please activate all Grecotel S27 copy overs as below.",
+    "latest_request_summary": "Activate all Grecotel S27 copy over contracts for sales start with estimated rates as confirmed by the supplier.",
+    "missing_or_conflicting": [
+      "Confirmation status of Cape Sounio draft contract for S26 is pending and not included in activation request"
+    ],
+    "rationale": "The latest message clearly requests activation of all S27 copy over contracts for Grecotel hotels, which is actionable work related to contract management. However, there is a pending draft contract for Cape Sounio S26 that is not yet finalized, which may affect completeness but does not prevent proceeding with the activation of the other contracts. Therefore, the disposition is tasks with category contracts."
+  },
+  {
+    "id": "C056",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "I will be signing these properties via Siteminder\nI have requested Supplier Templates and Integration details",
+    "latest_request_summary": "Finley Lawson informs about upcoming direct contracting with Beach Mate, Oasis Lanz, and Flamingo via Siteminder and requests supplier templates and integration details.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly indicates actionable work for the Supply team to prepare for direct contracting by providing supplier templates and integration details for the mentioned properties. This involves contract setup and channel/extranet technical integration, fitting the 'contracts' category."
+  },
+  {
+    "id": "C057",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "You are receiving this email because you opted in at our website",
+    "latest_request_summary": "The email is a marketing message promoting Lesante Cape before summer, with no request for action.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a general marketing communication with no actionable requests or instructions for the Supply team."
+  },
+  {
+    "id": "C058",
+    "disposition": "duplicate",
+    "categories": [],
+    "duplicate_of": "C057"
+  },
+  {
+    "id": "C059",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please send Supplier Info so @LH Contracts <inbox.ckwsypjos@example.test> can start connecting",
+    "latest_request_summary": "Request to send supplier information for prioritized Moon Dreams hotels to enable connection by the contracts team.",
+    "missing_or_conflicting": [
+      "Supplier information details are missing or incomplete in the attachment"
+    ],
+    "rationale": "The email requests actionable work to provide supplier information for a list of hotels to enable connection by the contracts team. However, the attached worksheet for supplier information is incomplete or missing mandatory details, which are necessary to proceed. Therefore, human review is needed to obtain the missing supplier information before connection can start."
+  },
+  {
+    "id": "C060",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "URBANSEA HOLIDAY HOMES Please remove the Balc/Terr from this property room types? Pls confirm once actioned",
+    "latest_request_summary": "Request to remove the Balcony/Terrace room types from the Urbansea Holiday Homes property and confirmation once actioned.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests removal of specific room types from the property, which is a contract amendment task related to property content. There is no missing or conflicting information."
+  },
+  {
+    "id": "C061",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "@LH Contracts <inbox.ckwsypjos@example.test> Please load\nThanks",
+    "latest_request_summary": "Request to load contract details for Hotel Festa Brava including cancellation charges and market restrictions.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests loading the contract details for Hotel Festa Brava, including specific cancellation policies and market restrictions (only young market). This is a contract-related task involving contract loading and cancellation rules."
+  },
+  {
+    "id": "C062",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Introducing the new Iberostar Selection Montenegro *****\n\nOn 1 May, we open Iberostar Selection Montenegro, a new 5* beachfront resort that invites you to enjoy exceptional holidays with top facilities and varied, flavour-filled gastronomy, all in an privilaged location on Montenegro's stunning coast.",
+    "latest_request_summary": "Announcement of the opening of a new 5-star beachfront hotel, Iberostar Selection Montenegro, with promotional details and booking links.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a marketing announcement about a new hotel opening and promotional offers without any clear actionable request for the Supply team. Therefore, no action is required."
+  },
+  {
+    "id": "C063",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "\"We would like to inform you of the opening of sales through the channel manager for the  winter '26/27 season  at Suite Hotel Montana Club.\" and \"Please note that, for the time being, the non-refundable rate and the EBO/offer will remain closed.\"",
+    "latest_request_summary": "Inform about the opening of sales for winter 26/27 season at Suite Hotel Montana Club with specified cancellation policies and note that non-refundable rate and EBO/offer remain closed.",
+    "missing_or_conflicting": [],
+    "rationale": "The email provides information about the opening of sales and cancellation policies for the winter season, and specifies that certain rates remain closed. There is no explicit request for action such as contract amendments or stop sales. Therefore, this is informational with no new action required."
+  },
+  {
+    "id": "C064",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please proceed with completely removing the following hidden room type from your extranet: Luxury Maisonette with Independent Pool Balcony/Terrace (NEMAD8)",
+    "latest_request_summary": "Request to completely remove the hidden room type 'Luxury Maisonette with Independent Pool Balcony/Terrace (NEMAD8)' from the extranet.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests removal of a specific room type from the extranet, which is a contract-related action involving room types. There is no missing or conflicting information."
+  },
+  {
+    "id": "C065",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "We urgently require the link to access the Love Holidays extranet, along with our login credentials, as we need to review reservations and update availability.",
+    "latest_request_summary": "Morgan Foster requests the Love Holidays extranet access link and login credentials for Koulouris Beach Hotel to review reservations and update availability.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests access credentials and link to the extranet, which is a contract-related technical issue requiring action by the Supply team to provide or resolve access."
+  },
+  {
+    "id": "C066",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "I am following up on our email below regarding ITB and would like to ask whether you will be attending this year. Both Mrs. Chaniotaki and I will be attending, and we would be very pleased to arrange a meeting with you.",
+    "latest_request_summary": "The supplier is asking if we will be attending the ITB event this year and proposing to arrange a meeting during the event.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a meeting request and does not contain any actionable work related to contracts, bookings, stop sales, or special offers. It is a general communication and does not require any action from the Supply team."
+  },
+  {
+    "id": "C067",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ],
+    "evidence": "We kindly ask you to apply the following actions: HOTEL GRAND PALLADIUM VALLARTA ACTION DATES ROOM CATEGORY RE-OPEN February 17 till 19, 2026 DELUXE GARDEN VIEW February 17 till 19, 2026 CONNECTING SUITE June 08 till 09, 2026 DELUXE GARDEN VIEW June 08 till 09, 2026 CONNECTING SUITE In case you cannot change the minimum stays, please apply stop sales for the dates and categories indicated.",
+    "latest_request_summary": "Request to reopen sales for specified room categories on certain dates and apply minimum stay requirements or stop sales if minimum stays cannot be applied.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests reopening sales for specific room categories on given dates with a conditional instruction to apply minimum stay rules or stop sales if minimum stays cannot be applied. This involves availability management and minimum stay contract terms, so the disposition is tasks with categories stop_sales and contracts."
+  },
+  {
+    "id": "C068",
+    "disposition": "duplicate",
+    "categories": [],
+    "duplicate_of": "C051",
+    "duplicate_reason": "The NEW email is essentially a polite follow-up or reminder of the earlier meeting request email with no changes to the operational content such as dates, properties, or contact details. It does not introduce any new booking references, invoice numbers, or different hotels. The core message and action requested (to book an appointment) remain the same. Differences are only in phrasing, greetings, and a reminder note, which do not constitute new work for the Supply team."
+  },
+  {
+    "id": "C069",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"Can we please copy over as below?\" and \"Same rule applies to all Domes Resorts: for S27 Roll over rate : s26 +5% & 1st ebd – Thanks Taylor\"",
+    "latest_request_summary": "Request to copy over the contract terms for Aulus Hotels into 2027 with the same rollover rate rule as other Domes Resorts.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests copying over contract terms for Aulus Hotels into the next season with specified rollover rate conditions, which is contract-related work."
+  },
+  {
+    "id": "C070",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Please note that our contract starts from  1*1/04/2026*  only, so we could not take any action on email below.",
+    "latest_request_summary": "The supplier requests stop sales for all room types and boards on 24-06-2026 and to open sales on 28-02-2026 for the Florida hotel, but the contract starts only from 01/04/2026, so no action can be taken for the stop sales date.",
+    "missing_or_conflicting": [
+      "Contract start date is 01/04/2026 but stop sales requested for 24/06/2026 which is after contract start date, yet the message says no action can be taken"
+    ],
+    "rationale": "The supplier indicates the contract starts from 01/04/2026, but the stop sales request is for 24/06/2026, which is after the contract start date. This is conflicting because the stop sales request is valid within the contract period, yet the supplier refuses action. This discrepancy requires human review to clarify whether the stop sales should be applied or not.",
+    "verified_not_duplicate_of": [
+      "C028"
+    ]
+  },
+  {
+    "id": "C071",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please can you confirm if we have a contract for unrenovated rooms only?",
+    "latest_request_summary": "Confirm whether the contract for The Manhattan at Times Square Hotel covers only unrenovated rooms.",
+    "missing_or_conflicting": [
+      "Current contract details for The Manhattan at Times Square Hotel regarding room renovation status"
+    ],
+    "rationale": "The email requests confirmation about the contract scope concerning room renovation status, which is a contract-related query requiring verification of contract details before further action."
+  },
+  {
+    "id": "C072",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"the room type “Creta Palace 8 Bedroom Mansion” is permanently discontinued and will no longer be available.\"",
+    "latest_request_summary": "Remove the permanently discontinued room type 'Creta Palace 8 Bedroom Mansion' from the reservation system, content, and sales channels for Grecotel Creta Palace.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests removal of a specific room type due to permanent discontinuation, which is a contract amendment matter. No conflicting information or missing details are present."
+  },
+  {
+    "id": "C073",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Lamentamos informar que la apertura del Spa se retrasará por un imprevisto, y la nueva fecha prevista de apertura es el 16 de marzo de 2026.",
+    "latest_request_summary": "Inform about the delay in the SPA reopening at Iberostar Waves Gaviotas Park until March 16, 2026, and provide alternative spa services during the refurbishment period.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is an informational update about the SPA reopening delay and alternative services offered during refurbishment. There is no request for action or changes to contracts, stop sales, or special offers. Therefore, no action is required from the Supply team."
+  },
+  {
+    "id": "C074",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"Http LoveHolidays:<RoomAvailabilityUpdateResponse><CurrencyCode>EUR</CurrencyCode><PropertyID>21730</PropertyID><PropertyRoomTypeID>73163</PropertyRoomTypeID><DateFrom>2026-07-03</DateFrom><DateTo>2026-07-03</DateTo><StayDate><StayDates><Date>2026-07-03</Date><Exception>No Inventory Date found for Contract/ContractRoomType</Exception><Response>Failure</Response></StayDates></StayDate></RoomAvailabilityUpdateResponse>\"",
+    "latest_request_summary": "Check and resolve the error related to the long stay rate for the Double Sea View room type at Iberostar Selection Lagos Algarve.",
+    "missing_or_conflicting": [],
+    "rationale": "The email reports a specific error indicating no inventory date found for the contract or contract room type for a particular date and rate. This is a clear actionable issue related to contract or channel/extranet technical problems that the Supply team needs to investigate and resolve."
+  },
+  {
+    "id": "C075",
+    "disposition": "human_review",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ],
+    "evidence": "we tried to find the hotel with the name as below, but we could not locate this contract loaded in our system.",
+    "latest_request_summary": "The email requests confirmation whether the contract for hotel 'GHT Sa Riera' is loaded in the system, as the sender could not locate it.",
+    "missing_or_conflicting": [
+      "Confirmation if the contract for GHT Sa Riera is loaded or not"
+    ],
+    "rationale": "The latest message asks for verification of contract existence for the specified hotel before any stop sales or minimum stay updates can be applied. This is a consequential missing fact that must be clarified before proceeding, so human review is required."
+  },
+  {
+    "id": "C076",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "We have a problem with acredit card again.\n\nBooking reference is 4548730 Alex Campbell Arrival date 25/02/2026\n\nCould you please look into it?",
+    "latest_request_summary": "The supplier reports a problem with a credit card for booking reference 4548730 and requests investigation.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests investigation of a credit card issue related to a specific booking, which is a contract query task."
+  },
+  {
+    "id": "C077",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "IMPORTANTE: NO RESPONDER A ESTE MAIL, ESTA CUENTA ES SOLO PARA ENVÍOS AUTOMÁTICOS Y SU RESPUESTA NO SERÁ LEIDA POR NINGUNO DE NUESTROS AGENTES",
+    "latest_request_summary": "This is an automatic booking confirmation for a client reservation at Estival Park Apartamentos with no new action requested.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is an automated booking confirmation with no request for action or changes. It is informational only and does not require any work from the Supply team."
+  },
+  {
+    "id": "C078",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "IMPORTANTE: NO RESPONDER A ESTE MAIL, ESTA CUENTA ES SOLO PARA ENVÍOS AUTOMÁTICOS Y SU RESPUESTA NO SERÁ LEIDA POR NINGUNO DE NUESTROS AGENTES",
+    "latest_request_summary": "This is an automatic booking confirmation for a client reservation at OHTELS LA HACIENDA with no new action requested.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is an automated booking confirmation with no request for action or changes. It is routine and informational only, so no action is required.",
+    "verified_not_duplicate_of": [
+      "C077"
+    ]
+  },
+  {
+    "id": "C079",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "IMPORTANTE: NO RESPONDER A ESTE MAIL, ESTA CUENTA ES SOLO PARA ENVÍOS AUTOMÁTICOS Y SU RESPUESTA NO SERÁ LEIDA POR NINGUNO DE NUESTROS AGENTES",
+    "latest_request_summary": "This is an automatic booking confirmation for a client reservation at OHTELS LA HACIENDA with no new action requested.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is an automated booking confirmation with no request for action or changes. It is informational only and does not require any work from the Supply team.",
+    "verified_not_duplicate_of": [
+      "C078",
+      "C077"
+    ]
+  },
+  {
+    "id": "C080",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Sorry its our mistake to missed stop sales, now we updated stop sales in our system",
+    "latest_request_summary": "The supplier confirms they have now updated the stop sales in their system after previously missing it.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the stop sales have been updated in the supplier's system, indicating no new action is required from the Supply team."
+  },
+  {
+    "id": "C081",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "The main reason I am contacting you is regarding the Non Refundable Rates. The bookings we have received do not mention they are Non Refundable and it is only when I am entering them in my booking system that I realise they are. Is there a way I can understand which ones are Non Refundable? For example Booking Ref 4619455 seems to be Non Refundable Rates (with EBD and SPO).",
+    "latest_request_summary": "The supplier requests assistance to identify which bookings are Non Refundable Rates, citing an example booking reference 4619455, and asks if there is a way to understand which bookings are Non Refundable.",
+    "missing_or_conflicting": [
+      "Clarification on how to identify Non Refundable bookings in the system",
+      "Details on whether this is a technical issue or a process clarification"
+    ],
+    "rationale": "The email requests investigation and clarification on identifying Non Refundable bookings, which is actionable work for the Supply team under contract_queries since it concerns individual bookings and their rate types. However, the exact method or system details are missing, so human review is not required but the task is clear."
+  },
+  {
+    "id": "C082",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Following Chicho's instructions in the attached document, you will find the new rates for S.26 & the fact Sheet of Tao Morro",
+    "latest_request_summary": "Supplier provides new FIT net rates and fact sheet for Tao Morro for Summer 2026, including cancellation policies and discounts, for contract update.",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains new contract rate details and property information for Tao Morro, including cancellation policies and discounts, which require updating the contract data. There is no conflicting or missing information preventing action."
+  },
+  {
+    "id": "C083",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "\"les informamos de que *mantendremos la aplicación de nuestras políticas de cancelación vigentes*, tal y como se detalla en nuestros acuerdos contractuales.\"",
+    "latest_request_summary": "The supplier confirms that cancellation policies will remain as per existing contracts without exceptions due to the current international situation and requests acknowledgment of this policy stance.",
+    "missing_or_conflicting": [],
+    "rationale": "The email provides a general statement reaffirming existing cancellation policies without requesting any changes or specific actions. It serves as an informational update rather than a request for new work."
+  },
+  {
+    "id": "C084",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "*our existing cancellation policies will remain in full effect*, as outlined and agreed upon in our current contracts.",
+    "latest_request_summary": "The supplier confirms that existing cancellation policies remain unchanged and will be enforced as per current contracts, with no exceptions.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a general update reaffirming existing cancellation policies without requesting any changes or actions. It serves as a reminder and does not require any new work from the Supply team."
+  },
+  {
+    "id": "C085",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"Para que los auditores puedan finalizar su trabajo en el plazo que nosotros deseamos, nos es imprescindible su contestación a la mayor brevedad posible.\"",
+    "latest_request_summary": "The supplier requests confirmation or discrepancies regarding the account statement as of 31 December 2025 for audit purposes, asking for a prompt reply to their auditors.",
+    "missing_or_conflicting": [
+      "No account statement details are included in the email body or attachment preview to verify the balance or sales volume."
+    ],
+    "rationale": "The email requests a formal confirmation or comments on the account statement for audit purposes, which is a finance-related task involving supplier-wide account balances. However, the actual account statement details are missing or not visible, so human review is needed to ensure accurate response and compliance."
+  },
+  {
+    "id": "C086",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries",
+      "stop_sales"
+    ],
+    "evidence": "sorry ,Below is our mistake to load stop sales in 2026 but stop sales is for 2027\n\nPlease send us the cancellation booking\n\nThe booking is rejected",
+    "latest_request_summary": "Correct the stop sales dates from 2026 to 2027 and cancel the booking 4813512A due to the stop sales applied for 2027 dates.",
+    "missing_or_conflicting": [],
+    "rationale": "The supplier acknowledges a mistake in applying stop sales for 2026 instead of 2027 and confirms updating the stop sales correctly. They request cancellation of booking 4813512A due to the stop sales for the correct 2027 dates. This requires action to update stop sales and process the cancellation for the specific booking, involving both stop sales and contract_queries categories."
+  },
+  {
+    "id": "C087",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Kindly provide your invoicing details in writing so that we may verify them against our system.",
+    "latest_request_summary": "The supplier requests our invoicing details in writing to verify against their system and ensure correct invoice issuance.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests invoicing details for verification, which is a routine information provision and does not require substantive action or contract changes. This is a general request without new actionable work for the Supply team."
+  },
+  {
+    "id": "C088",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "We have the following task in error in the following hotels: Did you change the dates of the mapping, the contractID of any room or the Hotel Code of the task?",
+    "latest_request_summary": "Supplier reports errors with synchronization tasks for certain hotels and asks if any mapping dates, contract IDs, or hotel codes were changed.",
+    "missing_or_conflicting": [
+      "Specific hotels or tasks affected are not listed",
+      "Details of the error or error messages are not provided"
+    ],
+    "rationale": "The email requests investigation into synchronization errors related to contract or mapping data but lacks specific details about which hotels or tasks are affected, requiring human review to clarify before action can be taken."
+  },
+  {
+    "id": "C089",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf.",
+    "latest_request_summary": "Confirmation that the special offer with a 10% discount for bookings from 01 to 30 April 2026 and travel from 01 May to 10 October 2026 has been loaded as requested.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded as requested, with no indication of errors or further action needed. Therefore, no new action is required."
+  },
+  {
+    "id": "C090",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Le enviamos su factura",
+    "latest_request_summary": "The email forwards an invoice from Hotel Best Cap Salou for a guest stay from 29/3/26 to 5/4/26, with no explicit request for action.",
+    "missing_or_conflicting": [],
+    "rationale": "The email only forwards an invoice without any request for action or clarification. This is a routine invoice notification and does not require any new work from the Supply team.",
+    "verified_not_duplicate_of": [
+      "C037",
+      "C016"
+    ]
+  },
+  {
+    "id": "C091",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Le enviamos su factura",
+    "latest_request_summary": "The supplier has sent an invoice for a booking at Hotel Best Cap Salou for the stay from 29/3/26 to 5/4/26, with a total amount of 773.92 Euros.",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains a supplier invoice with no new requests or issues raised. It is a routine invoice transmission and does not require further action beyond acknowledgment.",
+    "verified_not_duplicate_of": [
+      "C090",
+      "C037",
+      "C016"
+    ]
+  },
+  {
+    "id": "C092",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "we have a new VCC which is not working so can you please be so kind to forward me a new one, here you have the clients details: Ref. 4549036     31.0326-04.04.26           920,36 €",
+    "latest_request_summary": "Request to issue and forward a new virtual credit card (VCC) for a specific booking reference due to the current one not working.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests action to replace a non-working virtual credit card for an individual booking, which falls under contract_queries as it concerns a specific reservation.",
+    "verified_not_duplicate_of": [
+      "C008"
+    ]
+  },
+  {
+    "id": "C093",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please advise if you are going to fix the mapping by adding the 1st child rate header (ID number 66) or if you want us to fix our end as per Cara by just removing it so that the child uses the per person rate same as the adult rate in order to match your screen shot?",
+    "latest_request_summary": "Finley Lawson asks whether the supplier will fix the mapping by adding the 1st child rate header or if the Supply team should fix their end by removing it, requiring a new full rate push.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message requests a decision on how to resolve a rate mapping issue involving the 1st child rate header, which requires action to either update the mapping or adjust the rates and receive a new full push. This is a contract-related technical issue."
+  },
+  {
+    "id": "C094",
+    "disposition": "human_review",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ],
+    "evidence": "we tried to find the hotel with the name as below, but we could not locate this contract loaded in our system.\nGHT Sa RieraSpain, Tossa de Mar\nkindly check and advise, if this it not correct and if we do have this contract loaded.",
+    "latest_request_summary": "The email requests confirmation whether the contract for hotel GHT Sa Riera is loaded in the system, as it could not be found, and asks for advice if the contract name or details are incorrect.",
+    "missing_or_conflicting": [
+      "Confirmation whether the contract for GHT Sa Riera is loaded in the system",
+      "Clarification if the contract name or details are incorrect"
+    ],
+    "rationale": "The email contains a request to verify the existence and correctness of a contract in the system but lacks confirmation or clear details. This missing information is consequential for further action, so human review is required before proceeding.",
+    "verified_not_duplicate_of": [
+      "C075"
+    ]
+  },
+  {
+    "id": "C095",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "We are currently experiencing an issue when trying to log in to the *LoveHolidays extranet* across _all our accounts_. The following error message appears: *“Sorry, your details could not be recognized or you do not have any current contracts.”*",
+    "latest_request_summary": "The supplier reports that all their accounts cannot log in to the LoveHolidays extranet, receiving an error about unrecognized details or no current contracts, and requests urgent investigation.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests investigation of a system-wide extranet login issue affecting all accounts, which is a contract-related technical problem. There is no conflicting or missing information preventing action."
+  },
+  {
+    "id": "C096",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"After carefully reviewing our occupancy rates, we kindly ask that you apply the following MINIMUM STAY requirement for the following:\\n\\nCATALONIA GRAND COSTA MUJERES\\n\\n**** NEW****\\n\\nDATE & CATEGORY\\n\\nALL CATEGORIES\\n\\nMAY 15\t617, 2026\t64 NIGHTS\\n\\n(Privileged Romance, Privileged Romance Deluxe and Privileged Suite Ocean View & Privileged Swim  Up and all Swim Up, maintain 4 nights as minimum stay.\"",
+    "latest_request_summary": "Apply a 4-night minimum stay for all categories at Catalonia Grand Costa Mujeres from May 15 to 17, 2026, with specific room types maintaining a 4-night minimum stay.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating the minimum stay rules for a specific hotel and dates, including exceptions for certain room categories. This is a contract-related update requiring action by the Supply team."
+  },
+  {
+    "id": "C097",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "we would like to add another one room type, only for bar rates for AELIUS HOTEL & SPA. NAME : JUNIORSUITE (1+0, 2+0, 2+1, 2+2,3+0)  for HB and AI.",
+    "latest_request_summary": "Request to create a new room type 'JUNIORSUITE' for AELIUS HOTEL & SPA with specified occupancies for HB and AI rates, to enable mapping with primalres.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests creation of a new room type with specific occupancies and rate plans, which is a contract-related task."
+  },
+  {
+    "id": "C098",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Please note that our contract finishes on   *30/4/2026*  , so we could not take any action on email below.",
+    "latest_request_summary": "Supplier requests to apply stop sales on specified dates in April and November and reopen sales on specified dates in April, July, and August for Port Vista Oro.",
+    "missing_or_conflicting": [
+      "Contract end date is 30/4/2026 but stop sales requested for November dates",
+      "No guidance on handling reopening sales after contract end date"
+    ],
+    "rationale": "The supplier states the contract ends on 30/4/2026, so they cannot act on the requested stop sales for November dates, which are outside the contract period. This creates conflicting information about which dates to apply stop sales or reopen sales. Clarification is needed on how to handle the November stop sales and reopening sales after contract expiry before proceeding."
+  },
+  {
+    "id": "C099",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Since 9 Feb all bkgs are arriving as longstay when PK is cheaper. Can you chk why. Is PK live and working correctly?",
+    "latest_request_summary": "Investigate why all bookings since 9 Feb are arriving as longstay when the package rate is cheaper, and confirm if the package rate is live and working correctly.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests investigation into a pricing and rate availability issue affecting bookings, which is actionable work for the Supply team under contracts category as it concerns rate setup and functionality."
+  },
+  {
+    "id": "C100",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "\"el próximo *lunes, 27 de abril*, llevaremos a cabo la *actualización programada de uno de nuestros servicios*. La intervención está prevista entre las *6:00 y las 8:00 (CET)*, franja durante la cual los servicios de Dingus podrían experimentar *interrupciones puntuales o una degradación temporal* del rendimiento.\"",
+    "latest_request_summary": "Notification of scheduled maintenance on 27 April from 6:00 to 8:00 CET that may cause service interruptions or performance degradation.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is an informational notice about scheduled maintenance causing possible service interruptions. There is no request for action or change from the Supply team, so no action is required."
+  },
+  {
+    "id": "C101",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Te paso la distribución que nos debéis crear para *SERENADE ALL SUITES*:\n\n*Habitaciones & ocupaciones:*\n\nJunior Suite Garden View: 1 Adulto\nJunior Suite Garden View: 2 Adultos\nJunior Suite Garden View: 3 Adultos\n\nJunior Suite Pool View: 1 Adulto\nJunior Suite Pool View: 2 Adultos\nJunior Suite Pool View: 3 Adultos\n\nJunior Suite Swim Out Garden View: 1 Adulto\nJunior Suite Swim Out Garden View: 2 Adultos\nJunior Suite Swim Out Garden View: 3 Adultos\n\nJunior Suite Swim Out Pool View: 1 Adulto\nJunior Suite Swim Out Pool View: 2 Adultos\nJunior Suite Swim Out Pool View: 3 Adultos\n\n*Tarifas*\n\nRACK\n\nRACK PKG\n\nRegímen: TI",
+    "latest_request_summary": "Create the specified room types and occupancies for Serenade All Suites and prepare integration info for Serenade Caribe Club.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message clearly requests creation of multiple room types with specific occupancies and rates for Serenade All Suites, which is contract-related work. It also mentions integration for a new property, indicating contract setup tasks. There is no missing or conflicting information."
+  },
+  {
+    "id": "C102",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"Acabo de darme cuenta de que no tenemos contratado el Serenade All Suites asi que necesito contrato urgente - pero tambien aprovecho para contratar Caribe Club que abre en Agosto si es posible\\n\\nPasame info para la integracion de estas dos propiedades ya que vamos bien en Punta Cana y estamos perdiendo ventas a terceros\"",
+    "latest_request_summary": "Request to urgently contract Serenade All Suites and Caribe Club properties for inclusion in the global agreement and to provide integration information for these two properties.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests urgent contracting of two new properties and integration details, which involves contract loading and technical setup. Therefore, it requires tasks disposition with the contracts category."
+  },
+  {
+    "id": "C103",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "After carefully reviewing our occupancy rates, we kindly ask that you apply the following MINIMUM STAY requirement for the following: CATALONIA GRAND COSTA MUJERES **** NEW**** DATE & CATEGORY ALL CATEGORIES MAY 21, 2026    4 NIGHTS (Privileged Romance, Privileged Romance Deluxe and Privileged Suite Ocean View & Privileged Swim  Up and all Swim Up, maintain 4 nights as minimum stay.",
+    "latest_request_summary": "Apply a new minimum stay of 4 nights for all categories at Catalonia Grand Costa Mujeres starting May 21, 2026, with specific room types maintaining the same minimum stay.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating the minimum stay rules for a specific hotel and date, including exceptions for certain room categories. This is a contract-related update requiring action by the Supply team.",
+    "verified_not_duplicate_of": [
+      "C096"
+    ]
+  },
+  {
+    "id": "C104",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "We would like to inform you that the Corfu Hellinis Hotel will not be changing company details for the season 2026 ... Kindly find attached our bank details",
+    "latest_request_summary": "Supplier confirms no change to company details for 2026 and provides updated bank details.",
+    "missing_or_conflicting": [],
+    "rationale": "The email provides updated bank details but states no change to company details for 2026. This is a supplier-wide finance update relevant to contracts, so it requires action to update bank details in the system."
+  },
+  {
+    "id": "C105",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "Please prosed in the re-check and of course in the correction of the cancellation always of course with the regulations of our contract",
+    "latest_request_summary": "The supplier requests a re-check and correction of the cancellation charge for booking reference 4106605A according to the contract regulations.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests a review and correction of the cancellation charge for a specific booking based on contract terms, which is work concerning an individual booking and thus falls under contract_queries."
+  },
+  {
+    "id": "C106",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"ALL CATEGORIES\\n\\nMAY 07–31, 2026    1 NIGHTS\\n\\n(Privileged Romance, Privileged Romance Deluxe and Privileged Suite Ocean View & Privileged Swim Up and all Swim Up, maintain 4 nights as minimum stay.\"",
+    "latest_request_summary": "Apply a new minimum stay of 1 night for all categories at Catalonia Riviera Maya from May 7 to 31, 2026, except for specified privileged room types which maintain a 4-night minimum stay.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating the minimum stay rules for a specific hotel and date range, with exceptions for certain room categories. This is a contract-related update requiring action by the Supply team.",
+    "verified_not_duplicate_of": [
+      "C096",
+      "C103"
+    ]
+  },
+  {
+    "id": "C107",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please we need to update the below hotels to be Ultra all Inclusive\n\nAll rates not changing Just we need change Mael Plan to be Ultra all Inclusive with the same concept\n\nSRNTY Sea Reef (X Serenity Alpha Beach)  - UK & DE",
+    "latest_request_summary": "Request to update the meal plan for SRNTY Sea Reef hotel to Ultra All Inclusive without changing rates, maintaining the same concept.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests a change to the meal plan for a specific hotel contract without altering rates, which is a contract amendment task related to meal plans."
+  },
+  {
+    "id": "C108",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Can I ask you to make these changes for all resorts please?",
+    "latest_request_summary": "Request to update the static content for departure transfer information for all resorts with revised wording including adding '-S' after the reference number and changing weekend office hours.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating static content wording for departure transfers across all resorts, which is a contract-related content update task."
+  },
+  {
+    "id": "C109",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "We would really appreciate if you could proceed with Stop Sales as below:\n\n *   14/06/2026\n\nThis Stop Sales refers to all room types.\n\nWe kindly ask you to check your records and send us the rooming list regarding this period.",
+    "latest_request_summary": "Request to apply a stop sale for all room types on 14/06/2026 and to send the rooming list for that period.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a stop sale for all room types on a specific date and also requests the rooming list for that period, which is actionable work for the Supply team. Therefore, the disposition is tasks with the category stop_sales."
+  },
+  {
+    "id": "C110",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ],
+    "evidence": "-10% discount for HB from S26 contract rates.\n-15% discount for FB from S26 contract rates.\n\n- NOT CUMULATIVE WITH OTHER OFFERS OR PROMOTIONS\n- THIS OFFER VOIDS ANY PREVIOUS OFFER IN FORCE\n- SUBJECT TO CANCELLATION AT ANY TIME.\n- REST OF CONDITIONS ACCORDING TO THE CONTRACT.",
+    "latest_request_summary": "The supplier requests to apply a new special offer for TMK FLORA PARK with specified discount rates for HB and FB meal plans across different booking and travel windows, superseding previous offers.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests loading a new special offer with detailed discount percentages and validity periods, which falls under the special_offers category. There is no conflicting or missing information, so the disposition is tasks."
+  },
+  {
+    "id": "C111",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "ΤΙΜΟΛΟΓΙΟ ΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΩΝ Ι INVOICE  Α/Α: 11653 ... Αρ. Κράτησης Ι Conf. No :  4659695A ... Master Card Alpha Ba  Virtual card -870,00",
+    "latest_request_summary": "Supplier sent an invoice for booking 4659695A at Grecotel Daphnila Bay with virtual card payment details.",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains an invoice and payment confirmation for a specific booking, which is routine financial documentation and does not require further action from the Supply team."
+  },
+  {
+    "id": "C112",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "*DOUBLE SUPERIOR/SUPERIOR POOL VIEW                26.08-2.08*",
+    "latest_request_summary": "Clarify the exact stop sale dates for the room type DOUBLE SUPERIOR/SUPERIOR POOL VIEW, as the dates given appear confusing or incorrect.",
+    "missing_or_conflicting": [
+      "Stop sale dates for DOUBLE SUPERIOR/SUPERIOR POOL VIEW are inconsistent or unclear (26.08-2.08 is not a valid date range)."
+    ],
+    "rationale": "The latest message explicitly requests clarification on the stop sale dates for a specific room type due to confusing or conflicting date information. This prevents immediate action and requires human review to resolve the ambiguity before proceeding with stop sales."
+  },
+  {
+    "id": "C113",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "After carefully reviewing our occupancy rates, we kindly ask that you apply the following MINIMUM STAY requirement for the following:\n\nCATALONIA GRAND COSTA MUJERES\n\n**** NEW****\n\nDATE & CATEGORY\n\nALL CATEGORIES\n\nJANUARY 25, 2027    9 NIGHTS\n\n(Privileged Romance, Privileged Romance Deluxe and Privileged Suite Ocean View & Privileged Swim Up and all Swim Up, maintain 4 nights as minimum stay.",
+    "latest_request_summary": "Apply a new minimum stay of 9 nights for all categories at Catalonia Grand Costa Mujeres on January 25, 2027, except for specified room types which maintain a 4-night minimum stay.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests a clear update to the minimum stay rules for a specific hotel and date, including exceptions for certain room categories. This is a contract-related update requiring action by the Supply team.",
+    "verified_not_duplicate_of": [
+      "C096",
+      "C103",
+      "C106"
+    ]
+  },
+  {
+    "id": "C114",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Sam Foster requests your signature on S27 Panoramica",
+    "latest_request_summary": "Sam Foster requests signature on the agreement titled 'S27 Panoramica'.",
+    "missing_or_conflicting": [
+      "No details about the content or nature of the agreement 'S27 Panoramica' are provided"
+    ],
+    "rationale": "The email requests signing an agreement but does not specify the contract details or what action the Supply team should take beyond signing. Without further context or contract details, this requires human review to determine the appropriate next steps."
+  },
+  {
+    "id": "C115",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Contracts will request ss before making anything live",
+    "latest_request_summary": "Confirmation that stop sales will be requested before making the 2027 Hyatt Longhaul contracts live.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message is a reassurance that stop sales checks will be done before activating the contracts, indicating no new action is required from the Supply team at this time."
+  },
+  {
+    "id": "C116",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ],
+    "evidence": "Adjunto tarifario FIT para el nuevo producto Rentalmar Pineda Suites (antiguo Pineda Park), como detalle con LH te ofrecemos en exclusiva un 10% de EB hasta el día 15/07, cuando llegue el 15/07 miramos si lo ampliamos más. La estancia mínima seria de 3 noches durante toda la temporada menos los meses de Julio y Agosto que la estancia mínima seria de 4 noches.",
+    "latest_request_summary": "Request to onboard the new property Rentalmar Pineda Suites with specified FIT rates, minimum stay rules, and an exclusive 10% early booking discount until 15/07.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests loading a new property contract with FIT rates, minimum stay conditions, and an early booking special offer. The bank certificate supports contract setup. Therefore, tasks are needed for both contracts and special offers categories."
+  },
+  {
+    "id": "C117",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"I would like to inform you that we will exceptionally accept to load same policies for BAR for 2027 like for NET... Kindly confirm.\" and \"Yes please\"",
+    "latest_request_summary": "Confirm and implement the cancellation policies for 2026 and 2027 as agreed, applying the same policies for BAR as for NET.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message is a clear confirmation to proceed with loading the same cancellation policies for BAR as for NET for 2027 and also to confirm the policies for 2026. This is a contract amendment task concerning cancellation rules."
+  },
+  {
+    "id": "C118",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"After carefully reviewing our occupancy rates, we kindly ask that you apply the following MINIMUM STAY requirement for the following:\" and the detailed date and minimum night requirements listed for each hotel.",
+    "latest_request_summary": "Apply detailed minimum stay requirements for multiple Catalonia hotels in Mexico for various date ranges and room categories, with specific exceptions for privileged room types.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the Supply team to update the minimum stay rules for multiple hotels and date ranges, including exceptions for certain room types. This is a contract-related update requiring action to apply these new minimum stay conditions."
+  },
+  {
+    "id": "C119",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Please apply stop sale in HB supplement.\n*All room categories until 30/06/2026*",
+    "latest_request_summary": "Apply a stop sale on Half Board supplement for all room categories until 30/06/2026 at Cala San Miguel Ibiza Resort.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message clearly requests a stop sale on the Half Board supplement for all room categories until the specified date. This is a straightforward stop sales action with no missing information."
+  },
+  {
+    "id": "C120",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please prepare the contract and send it for proofing.",
+    "latest_request_summary": "Supplier requests preparation of the 2027 net tour operator contract including new room type SUPSVJ and updated conditions such as adults-only policy and family room allotment reduction.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the Supply team to prepare a new contract with specified rates, conditions, and a new room type for 2027. This is actionable work related to contract loading and amendments."
+  },
+  {
+    "id": "C121",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "After carefully reviewing our occupancy rates, we kindly ask that you apply the following MINIMUM STAY requirement for the following:",
+    "latest_request_summary": "Apply new minimum stay requirements for multiple Catalonia Hotels properties in Mexico with specific date ranges and exceptions for privileged room categories.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the application of minimum stay rules for several hotels with detailed date ranges and exceptions, which is a contract-related task.",
+    "verified_not_duplicate_of": [
+      "C106",
+      "C096",
+      "C103"
+    ]
+  },
+  {
+    "id": "C122",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Priority 1 pls\nPls load S27 copy overs as below\nCopyovers will not be checked or signed by Barcelo therefore double\nchecking required our end!  Final rates will be available August\nPls confirm back once loaded and live\nEstimates are on whole contract including supps, and EBDS can be copied over",
+    "latest_request_summary": "Finley Lawson requests to load S27 copyovers including supplements and early booking discounts, with double checking required as Barcelo will not sign off on them, and asks for confirmation once loaded and live.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests loading of S27 copyovers for the whole contract including supplements and early booking discounts, which is contract-related work. There is no missing or conflicting information, so the disposition is tasks with the contracts category."
+  },
+  {
+    "id": "C123",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "Please can you update the live copyover contract for sani beach with the rates attached. Only the rates please starting from the 29.04.27 ( ignore the first dateband)",
+    "latest_request_summary": "Request to update the live copyover contract for Sani Beach with new rates starting from 29.04.27, excluding the first date band.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms completion of the requested contract rate update for Sani Beach starting from the specified date, so no further action is needed."
+  },
+  {
+    "id": "C124",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please can you advise if these are completed?",
+    "latest_request_summary": "Taylor Turner is asking for confirmation on whether the update of live copyover contract rates for Sani Beach starting from 29.04.27 has been completed for all the Ikos properties attached.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message requests confirmation on the completion of a previously requested update to contract rates. This is a clear actionable request for the Supply team to verify and respond about the status of contract rate updates, which falls under contract work."
+  },
+  {
+    "id": "C125",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ],
+    "evidence": "We would like to extend our SPO-10% offer for Tesoro Hotel until 31/07/26 (included), valid for stays throughout the entire season.\nMoreover, please be so kind as to reduce our release to 2 days (until 31/07/26).",
+    "latest_request_summary": "Extend the 10% special offer for Tesoro Hotel until 31/07/26 and reduce the release period to 2 days until the same date.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests an extension of a special offer and a change to the release period, both of which are actionable tasks related to special offers and contract terms."
+  },
+  {
+    "id": "C126",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ],
+    "evidence": "Please check below our offer given to you 15/06/2026 and attached your Offer details.\n\nYou make a mistake; we always give minimum stay 3 days & Release period 0 days.\n\nWhere is our mistake, your Team should pass it to your system.",
+    "latest_request_summary": "Emerson Parker requests to amend the minimum stay from 7 days to 3 days and release period to 0 days for the Sun Beach Resort special offer to avoid losing bookings to OTS.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests amending the contract terms for minimum stay and release period to match the supplier's stated conditions. This is a contract amendment task related to special offers, as the minimum stay and release period are part of the offer conditions."
+  },
+  {
+    "id": "C127",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Find attached the updated setup for Vincci EverEden hotel. Let us know when it is ready for mapping.",
+    "latest_request_summary": "The supplier has sent an updated setup for Vincci EverEden hotel and requests confirmation when it is ready for mapping.",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains a clear request to load or update the hotel setup details, which is contract-related work. The supplier expects confirmation when the setup is ready for mapping, indicating actionable work for the Supply team under contracts."
+  },
+  {
+    "id": "C128",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Love Holidays must urgently halt all sales from today until October 4, 2026, inclusive, to prevent us from receiving bookings for dates when we have no availability.",
+    "latest_request_summary": "The supplier requests an urgent stop sales for Hotel Oasis Park Splash from today until October 4, 2026, inclusive, for the entire season.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a stop sales action for the specified hotel and dates to prevent bookings due to no availability. There is no missing or conflicting information, so the request can be processed as a stop sales task."
+  },
+  {
+    "id": "C129",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"After carefully reviewing our occupancy rates, we kindly ask that you apply the following MINIMUM STAY requirement for the following:\" and the detailed date and category list.",
+    "latest_request_summary": "Apply new minimum stay requirements for multiple Catalonia Hotels properties in Mexico for specified date ranges, with exceptions for certain room categories.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating minimum stay rules for several hotels and date ranges, including exceptions for specific room categories. This is a contract-related update requiring action by the Supply team.",
+    "verified_not_duplicate_of": [
+      "C106",
+      "C096",
+      "C103"
+    ]
+  },
+  {
+    "id": "C130",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"As per your request, please contact the LoveHolidays channel and ask them to investigate the error.\" and \"Below is the error XML\"",
+    "latest_request_summary": "The email requests the Supply team to investigate an error in the LoveHolidays connection related to Grup Coll - Hotel Bon Repòs, as indicated by an error XML from SiteMinder.",
+    "missing_or_conflicting": [
+      "Specific details about the error cause or affected bookings are missing"
+    ],
+    "rationale": "The email clearly asks the Supply team to investigate a connection error indicated by an error XML from SiteMinder. This is a technical issue related to the contract or channel connection, so it falls under contracts category."
+  },
+  {
+    "id": "C131",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "<Error Code=\"448\" Type=\"1\">Request Cannot Be Found</Error>",
+    "latest_request_summary": "Investigate and resolve the error code 448 \"Request Cannot Be Found\" reported by SiteMinder for the Hotel Oasis Park Splash connection with LoveHolidays.",
+    "missing_or_conflicting": [],
+    "rationale": "The email reports a specific error from SiteMinder regarding the LoveHolidays connection for a hotel, requesting investigation of the error. This is a technical issue related to the channel/extranet connection, which falls under contracts category work.",
+    "verified_not_duplicate_of": [
+      "C130"
+    ]
+  },
+  {
+    "id": "C132",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "\"Could you please check if the following room types have been removed and, if not, proceed with their deactivation?\\n\\n- DST: 2591, 2592, 2595, 2596, 81988, 81989\\n- DSTV: 74354, 74356, 74355, 74357, 81999, 82000\"",
+    "latest_request_summary": "Request to check if specified room types at Corallium Dunamar have been removed and to deactivate them if not.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests action to verify and deactivate specific room types, which is a contract-related task involving room category management."
+  },
+  {
+    "id": "C133",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "You are kindly requested to reopen sales for the below-mentioned date periods and room types for Grecotel Plaza Beach House: Room type Number * ROOM TYPE NAME FROM TO 5 Petit Loft Maisonette 15/07/26 18/07/26",
+    "latest_request_summary": "Request to reopen sales for the room type 'Petit Loft Maisonette' at Grecotel Plaza Beach House from 15/07/26 to 18/07/26.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests reopening sales for a specific room type and date range, which is actionable work for the Supply team under stop_sales category. The attachment provides the necessary details for the reopening. Other existing stop sales remain valid, so only the specified reopening is to be processed."
+  },
+  {
+    "id": "C134",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ],
+    "evidence": "Cambio de viajero de la reserva. Les informamos del cambio en el nombre del viajero para esta reserva. Antes: Avery Griffin Ahora: Riley Griffin",
+    "latest_request_summary": "The email informs about a name change for a specific booking at Olimpia Mediterraneo from Avery Griffin to Riley Griffin.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests a change in the traveler name for an individual booking, which is a booking-specific amendment and falls under contract_queries. The request is clear and actionable."
+  },
+  {
+    "id": "C135",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ],
+    "evidence": "*Minimum Stay Reduction* The minimum stay requirement for July and August 2026 has been reduced to 3 nights.\n\n*Added Values* For bookings in the Collection Suites and Villas only, we are pleased to offer: - 15% discount on Wellness (KEPOS Spa) - 15% discount on RIB experiences (Golden Hour excursion), subject to availability",
+    "latest_request_summary": "Apply a minimum stay reduction to 3 nights for July and August 2026 and add special discounts for Wellness and RIB experiences for Collection Suites and Villas at Daios Cove.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests changes to minimum stay rules and the addition of special discounts for specific room categories, which falls under contract amendments and special offers respectively. Both categories apply as the minimum stay is a contract term and the discounts are promotional offers."
+  },
+  {
+    "id": "C136",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "\"HOTEL\\nGRAND PALLADIUM LADY HAMILTON\\nACTION\\nDATE\\nROOM CATEGORY\\nSTOP SALES\\nNovember 22 till 25, 2026\\nALL\"",
+    "latest_request_summary": "Apply stop sales for all room categories at Grand Palladium Lady Hamilton from November 22 to 25, 2026, if minimum stay changes cannot be made.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a stop sales action for specified dates and all room categories at the hotel, with a fallback if minimum stay changes cannot be applied. This is a clear actionable request for the Supply team under the stop_sales category.",
+    "verified_not_duplicate_of": [
+      "C067"
+    ]
+  },
+  {
+    "id": "C137",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Error: We are unable to send updates to this channel for your property because you do not have a valid contract in place on LoveHolidays.",
+    "latest_request_summary": "Investigate and resolve the connection error indicating no valid contract for Grup Coll - Hotel Bon Repòs on LoveHolidays.",
+    "missing_or_conflicting": [
+      "Confirmation whether a valid contract exists for Grup Coll - Hotel Bon Repòs on LoveHolidays",
+      "Details on contract status or expiry affecting channel connectivity"
+    ],
+    "rationale": "The email reports a connection error due to the absence of a valid contract, which is a contract-related issue requiring investigation and resolution to restore channel connectivity."
+  },
+  {
+    "id": "C138",
+    "disposition": "human_review",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ],
+    "evidence": "*Stop Sale for Singls Rooms*\\n*Stay **from :** 16 July **Till** 31 october 2026*",
+    "latest_request_summary": "The email asks whether to apply a long stop sale for single rooms at Royal Jinene Beach & Spa from 16 July to 31 October 2026, along with a minimum stay of 5 nights for July and August.",
+    "missing_or_conflicting": [
+      "Clarification needed on exact dates for minimum stay applicability (July-August only or entire period)",
+      "Confirmation if the stop sale applies only to single rooms or other room types as well"
+    ],
+    "rationale": "The latest message requests confirmation to apply a stop sale for single rooms over a specified period and a minimum stay rule. These are contract-related actions involving availability and booking rules, so the disposition is tasks with categories contracts and stop_sales. However, some details about the minimum stay period and stop sale scope are ambiguous, so human review is needed to clarify before proceeding."
+  },
+  {
+    "id": "C139",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "please amend the min stay as follow:\n\n   \t* Del 20.07 al 31.07: 2 nights\n   \t* Del 01.08 al 31.08: 3 nights\n\nalways respecting the stop sales",
+    "latest_request_summary": "Request to amend the minimum stay for Globales Panamá to 2 nights from 20 July to 31 July and 3 nights from 1 August to 31 August, respecting existing stop sales.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating the minimum stay rules for specified date ranges while maintaining existing stop sales. This is a contract-related amendment, so it requires action under contracts category."
+  },
+  {
+    "id": "C140",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ],
+    "evidence": "Please stop sale apply in supplement.\n*All inclusive*\n\n*July: 24, 28, 29, 30 and 31*\n\n*August: 04, 05, 11, 12, 13, 14, 15 and 16*\n\n*September: 08, 09 and 12*",
+    "latest_request_summary": "Request to stop sales for the All Inclusive board supplement on specified dates in July, August, and September 2026 at Barceló Hamilton Menorca.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a stop sale action for the All Inclusive board supplement on specific dates. This is a stop sales request related to availability management for a specific board type, so it falls under the stop_sales category."
+  },
+  {
+    "id": "C141",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "They have requested the full XML of the push, with both request and response, they are unable to replicate and investigate without them.",
+    "latest_request_summary": "SiteMinder Support requests the full XML logs (request and response) related to the push that triggered the error about a missing or inactive contract, to continue investigation.",
+    "missing_or_conflicting": [
+      "Full XML request and response logs related to the error are missing"
+    ],
+    "rationale": "The email thread shows ongoing investigation into a connection issue caused by a reported missing or inactive contract, but the technical logs needed to diagnose the problem are not yet provided. The Supply team needs to review these logs to proceed, so human review is required to ensure the correct data is obtained before further action."
+  },
+  {
+    "id": "C142",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "The final policies to be implemented are as follows: Collection Marrakech Temporada alta 24/12/2026 - 31/12/2026 ... The remaining areas are: We are awaiting confirmation.",
+    "latest_request_summary": "The email provides final cancellation policies for Collection Marrakech, Experience Marrakech, and Saïdia for various date ranges and requests confirmation for the remaining areas.",
+    "missing_or_conflicting": [
+      "Cancellation policy details for the remaining areas are missing"
+    ],
+    "rationale": "The email clearly states the cancellation policies for specific properties and date ranges but indicates that confirmation is still awaited for other areas. Since the cancellation policies are not fully confirmed for all areas, human review is needed before acting to ensure completeness and accuracy."
+  },
+  {
+    "id": "C143",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Herewith, we would like to inform you that we have to modify our Minimum Stay for our Free Sale Allotment contracts in all Mar-Bella Collection hotels within the following dates: 13/08-15/09/2026 (subject to stop sales) New Minimum Stay :02 days",
+    "latest_request_summary": "Request to modify the minimum stay to 2 days for all Mar-Bella Collection hotels for the period 13/08 to 15/09/2026, subject to stop sales.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests an update to the minimum stay rules for multiple contracts covering the Mar-Bella Collection hotels for a specified date range. This is a contract-level change affecting allotments, so it is categorized under contracts and requires action by the Supply team."
+  },
+  {
+    "id": "C144",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "Please load as prio 2\n\nTerms as per the S26 contract",
+    "latest_request_summary": "Load the 2027 contract rates for Blue Aegean Hotel & Suites as priority 2, applying terms as per the 2026 contract with specified rate changes and conditions.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests loading the new 2027 contract with specified rate changes and conditions, referencing the previous year's contract terms. This is actionable work related to contract loading and amendments."
+  },
+  {
+    "id": "C145",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf.",
+    "latest_request_summary": "Confirm that the 10% special offer for Iberostar Waves Club Cala Barca from 30/09/2026 to 10/10/2026 has been loaded as requested.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded as requested, with no indication of errors or further action needed. Therefore, no new action is required."
+  },
+  {
+    "id": "C146",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf.",
+    "latest_request_summary": "Confirmation that the 15% special offer for Iberostar Selection Sábila from 01/11/2026 to 20/12/2026 has been loaded as requested.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded as requested, with no indication of errors or further action needed. Therefore, no new action is required.",
+    "verified_not_duplicate_of": [
+      "C145"
+    ]
+  },
+  {
+    "id": "C147",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf.",
+    "latest_request_summary": "Confirmation that the special offer for Radisson Blu Zaffron Resort has been loaded as requested.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded as requested, with no indication of errors or further action needed. Therefore, no new tasks are required."
+  },
+  {
+    "id": "C148",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ],
+    "evidence": "45% discount on our contracted NET rates for the period of stay: 08/09 - 30/09incl.  for All Room Types\n40% discount on our contracted NET rates for the period of stay:  01/10 - 09/10incl. for All Room Types\n\nThe above discounts are not valid to BB & HB Supplement.\n\nAdditionally, for all bookings ,in all room types on ROOM ONLY / SELF CATERING  : 2 extra persons will be FREE OF CHARGE .*MEAL SUPPLEMENT IS NOT FREE ,  ONLY THE BED*\n\nThe above offer is not cumulative with any Early Booking Discount or any other Special Offer.\nNo other Special Offer is valid for the above BW(This means that \"the Entire Previous Offer is Cancelled\"). Offer is not valid for groups.",
+    "latest_request_summary": "The supplier requests to apply a special offer with varying discounts for different stay periods, free extra beds for room-only bookings, and specific combinability and validity conditions.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the creation or update of a special offer with detailed discount rates, conditions on supplements, free extra beds, and combinability rules. This fits the special_offers category and requires action by the Supply team."
+  },
+  {
+    "id": "C149",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ],
+    "evidence": "@SVC special offers <inbox.rlykjbrw@example.test> please update",
+    "latest_request_summary": "Update the cancellation policy for specified Morocco hotels for 2027 as per the provided details.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message clearly requests the special offers team to update the cancellation policy for the Morocco hotels for 2027, which is a contract-related amendment to cancellation rules, thus categorized under contracts.",
+    "verified_not_duplicate_of": [
+      "C142"
+    ]
+  },
+  {
+    "id": "C150",
+    "disposition": "no_action",
+    "categories": [],
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf.",
+    "latest_request_summary": "Confirmation that the special offer for Alia Beach has been loaded as requested.",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded as requested, with no indication of errors or further action needed. Therefore, no new action is required."
+  }
+]

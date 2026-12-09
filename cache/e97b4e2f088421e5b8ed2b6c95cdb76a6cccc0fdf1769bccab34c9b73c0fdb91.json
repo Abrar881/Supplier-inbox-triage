@@ -1,0 +1,21 @@
+{
+  "output": {
+    "differences": [
+      "Booking reference: NEW email has 4007 BROOKS, CASEY; EARLIER email has 3048 HAYES, ROBIN",
+      "Stay dates: NEW email 29/3/26 to 5/4/26; EARLIER email 5/8/25 to 10/8/25",
+      "Invoice number: NEW email 4733840A; EARLIER email 4298778A",
+      "Total amount: NEW email 794,26 Euros; EARLIER email 957,60 Euros",
+      "Guest name: NEW email BROOKS, CASEY; EARLIER email HAYES, ROBIN",
+      "Invoice date: NEW email 31/03/2026; EARLIER email 07/08/2025"
+    ],
+    "reason": "The two emails refer to different bookings with different guests, dates, invoice numbers, and amounts. Therefore, they are not duplicates.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1614,
+    "output_tokens": 196
+  },
+  "latency_s": 3.91,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "differences": [
+      "Contract start date changed from 'End of 31st October 2023' to 'start of 1st May 2023'.",
+      "Stop sale dates for 2 bedroom apartment differ: NEW email includes additional stop sale dates 22/01/2023, 25/01/2023, 01/02/2023-02/02/2023 (NEW), 03/02/2023-04/02/2023, 06/02/2023-07/02/2023 (NEW), 16/02/2023-17/02/2023 (NEW), 18/02/2023, 19/02/2023-20/02/2023 not present in EARLIER email; EARLIER email includes 24/12/2022-05/01/2023 which is not in NEW email.",
+      "Stop sale dates for 1 bedroom apartment differ: NEW email includes 02/02/2023-04/02/2023 (NEW) and lacks 26/12/2022-31/12/2022, 01/01/2023, 03/01/2023-04/01/2023, 05/01/2023, 18/01/2023-19/01/2023 present in EARLIER email.",
+      "The NEW email has a contract start date while the EARLIER email has a contract end date, indicating different contract periods."
+    ],
+    "reason": "The NEW email contains different contract dates and different stop sale date ranges for both 1 bedroom and 2 bedroom apartments compared to the EARLIER email. These differences represent new operational content requiring different actions.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1803,
+    "output_tokens": 361
+  },
+  "latency_s": 8.46,
+  "cached": false
+}

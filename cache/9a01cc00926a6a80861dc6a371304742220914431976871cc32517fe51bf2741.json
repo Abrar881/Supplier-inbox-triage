@@ -1,0 +1,22 @@
+{
+  "output": {
+    "differences": [
+      "Booking reference: NEW has 4440493A, EARLIER has 4298778A",
+      "Guest name: NEW has FOSTER, JORDAN, EARLIER has HAYES, ROBIN",
+      "Stay dates: NEW is 29/3/26 to 5/4/26, EARLIER is 5/8/25 to 10/8/25",
+      "Total amount: NEW is 773,92 Euros, EARLIER is 957,60 Euros",
+      "Invoice date: NEW is 31/03/2026, EARLIER is 07/08/2025",
+      "Invoice number: NEW has 260072501, EARLIER has 251733001",
+      "Different attachment content: guest name, dates, amounts, booking references differ"
+    ],
+    "reason": "The new email contains a different booking reference, guest name, stay dates, invoice number, invoice date, and total amount compared to the earlier email. The attachment content also differs accordingly. These differences indicate a different booking and invoice, not a duplicate.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1584,
+    "output_tokens": 224
+  },
+  "latency_s": 4.768,
+  "cached": false
+}

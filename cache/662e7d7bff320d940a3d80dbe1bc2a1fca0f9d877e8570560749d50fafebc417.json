@@ -1,0 +1,20 @@
+{
+  "output": {
+    "differences": [
+      "Different hotel: NEW email is for GRAND PALLADIUM LADY HAMILTON, EARLIER email is for GRAND PALLADIUM VALLARTA",
+      "Different action: NEW email requests STOP SALES, EARLIER email requests RE-OPEN",
+      "Different dates: NEW email stop sales from November 22 till 25, 2026; EARLIER email re-open dates February 17 till 19, 2026 and June 08 till 09, 2026",
+      "Different room categories: NEW email applies to ALL rooms; EARLIER email applies to DELUXE GARDEN VIEW and CONNECTING SUITE",
+      "Different reservation contact emails: NEW email inbox.ekbaaltpe@example.test, EARLIER email inbox.cidxoqhdc@example.test"
+    ],
+    "reason": "The two emails concern different hotels, different actions (stop sales vs re-open), different dates, different room categories, and different reservation contacts, indicating different operational content and work required.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1560,
+    "output_tokens": 206
+  },
+  "latency_s": 3.675,
+  "cached": false
+}

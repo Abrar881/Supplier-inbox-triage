@@ -1,0 +1,17 @@
+{
+  "output": {
+    "differences": [
+      "Different minimum stay dates: NEW email specifies January 25, 2027 with 9 nights minimum stay, EARLIER email specifies May 21, 2026 with 4 nights minimum stay.",
+      "Different minimum stay durations: 9 nights in NEW email vs 4 nights in EARLIER email."
+    ],
+    "reason": "The minimum stay dates and durations differ between the two emails, indicating different operational content and requirements.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 996,
+    "output_tokens": 93
+  },
+  "latency_s": 2.063,
+  "cached": false
+}

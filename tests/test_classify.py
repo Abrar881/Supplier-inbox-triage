@@ -62,3 +62,19 @@ def test_fewshot_uses_tune_only_and_skips_duplicates():
     from run import load_fewshot_examples
     examples = load_fewshot_examples({"tune": ["T1", "T2"], "eval": ["V1"]}, LABELS)
     assert [e["id"] for e in examples] == ["T1"]
+
+
+# --- Task 7: Stage 2 duplicate verifier --------------------------------------------------
+
+def test_verify_error_means_not_duplicate(monkeypatch):
+    monkeypatch.setattr(classify, "call_structured", fake(error="timeout"))
+    v = classify.verify_duplicate(E, {**E, "id": "C0"}, "m")
+    assert v["is_duplicate"] is False and v["error"] == "timeout"
+    assert "_meta" in v
+
+
+def test_verify_success_passes_verdict_through(monkeypatch):
+    out = {"is_duplicate": True, "reason": "same invoice", "differences": []}
+    monkeypatch.setattr(classify, "call_structured", fake(out))
+    v = classify.verify_duplicate(E, {**E, "id": "C0"}, "m")
+    assert v["is_duplicate"] is True and v["reason"] == "same invoice" and v["error"] is None

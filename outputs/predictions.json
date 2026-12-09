@@ -145,7 +145,7 @@
       "Contract start date is 1 May 2023 but stop sales requested for dates before contract start"
     ],
     "rationale": "The email requests stop sales for dates before the contract start date of 1 May 2023, which is conflicting information. This requires human review to clarify whether the stop sales should be applied despite the contract start date or if there is an error.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C013"
     ]
   },
@@ -189,15 +189,10 @@
   },
   {
     "id": "C019",
-    "disposition": "no_action",
+    "disposition": "duplicate",
     "categories": [],
-    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf .",
-    "latest_request_summary": "Confirmation that the special offer for The Blue Sea Hotel has been loaded as requested.",
-    "missing_or_conflicting": [],
-    "rationale": "The latest message confirms that the special offer has been loaded and asks for confirmation if anything is incorrect, indicating no new action is required.",
-    "possible_duplicate_of": [
-      "C018"
-    ]
+    "duplicate_of": "C018",
+    "duplicate_reason": "The NEW email and the EARLIER email contain the same operational content, including identical booking dates, stay dates, discount percentages, room types, hotel name, and attachment content. The only differences are in the email timestamps and minor formatting, which do not affect the operational content."
   },
   {
     "id": "C020",
@@ -222,7 +217,7 @@
       "Contract start date is 1 May 2024, but stop sales requested for dates before contract start (13/04/24 - 26/04/24)"
     ],
     "rationale": "The email requests a stop sale for specific room types and dates before the contract start date, which is conflicting information. The team needs to clarify whether the stop sale should be applied despite the contract start date or if there is an error. Therefore, human review is required, with provisional category stop_sales.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C020"
     ]
   },
@@ -395,7 +390,7 @@
     "latest_request_summary": "The supplier has sent an invoice for a booking at Hotel Best Cap Salou and is forwarding it for the team's information.",
     "missing_or_conflicting": [],
     "rationale": "The email is a routine invoice sent by the supplier with no new requests or issues raised. It is informational and does not require any action from the Supply team.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C016"
     ]
   },
@@ -444,7 +439,7 @@
       "Attachment details not fully visible to confirm all conditions"
     ],
     "rationale": "The email provides estimated rates and conditions for a future winter season, which involves contract-related parameters such as allotment limits and invoicing adjustments. This requires action to update or note contract terms accordingly.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C039"
     ]
   },
@@ -516,7 +511,7 @@
       "No contract reference provided for Neptuno hotel"
     ],
     "rationale": "The email requests updating the minimum stay rules for Neptuno hotel but does not specify a contract reference, which is necessary to correctly apply the changes. Therefore, human review is needed to clarify the contract before proceeding.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C033"
     ]
   },
@@ -586,7 +581,7 @@
     "latest_request_summary": "Request to amend the 3rd and 4th guest reductions to be percentage-based instead of rate-based for Pickalbatros Jungle Aqua Park Resort Neverland.",
     "missing_or_conflicting": [],
     "rationale": "The email clearly requests a contract amendment regarding the discount structure for the 3rd and 4th guest reductions, which falls under contract amendments.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C038"
     ]
   },
@@ -738,15 +733,10 @@
   },
   {
     "id": "C068",
-    "disposition": "no_action",
+    "disposition": "duplicate",
     "categories": [],
-    "evidence": "\"If you haven’t already done so, we kindly encourage you to book your appointment with us to discuss current business, systems integration, and future growth opportunities across our portfolio of properties in Barbados, the Dominican Republic, and Mexico.\"",
-    "latest_request_summary": "The email invites the Supply team to book an appointment with Resort Marketing International at ITB Berlin 2026 to discuss business and growth opportunities.",
-    "missing_or_conflicting": [],
-    "rationale": "The email is a marketing invitation to schedule a meeting and does not contain any actionable requests related to contracts, bookings, stop sales, or special offers. Therefore, no action is required.",
-    "possible_duplicate_of": [
-      "C051"
-    ]
+    "duplicate_of": "C051",
+    "duplicate_reason": "The NEW email is essentially a polite follow-up or reminder of the earlier meeting request email with no changes to the operational content such as dates, properties, or contact details. It does not introduce any new booking references, invoice numbers, or different hotels. The core message and action requested (to book an appointment) remain the same. Differences are only in phrasing, greetings, and a reminder note, which do not constitute new work for the Supply team."
   },
   {
     "id": "C069",
@@ -771,7 +761,7 @@
       "Contract start date is 01/04/2026 but stop sales requested for 24/06/2026 which is after contract start date, yet the message says no action can be taken"
     ],
     "rationale": "The supplier indicates the contract starts from 01/04/2026, but the stop sales request is for 24/06/2026, which is after the contract start date. This is conflicting because the stop sales request is valid within the contract period, yet the supplier refuses action. This discrepancy requires human review to clarify whether the stop sales should be applied or not.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C028"
     ]
   },
@@ -861,7 +851,7 @@
     "latest_request_summary": "This is an automatic booking confirmation for a client reservation at OHTELS LA HACIENDA with no new action requested.",
     "missing_or_conflicting": [],
     "rationale": "The email is an automated booking confirmation with no request for action or changes. It is routine and informational only, so no action is required.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C077"
     ]
   },
@@ -873,7 +863,7 @@
     "latest_request_summary": "This is an automatic booking confirmation for a client reservation at OHTELS LA HACIENDA with no new action requested.",
     "missing_or_conflicting": [],
     "rationale": "The email is an automated booking confirmation with no request for action or changes. It is informational only and does not require any work from the Supply team.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C078",
       "C077"
     ]
@@ -995,7 +985,7 @@
     "latest_request_summary": "The email forwards an invoice from Hotel Best Cap Salou for a guest stay from 29/3/26 to 5/4/26, with no explicit request for action.",
     "missing_or_conflicting": [],
     "rationale": "The email only forwards an invoice without any request for action or clarification. This is a routine invoice notification and does not require any new work from the Supply team.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C037",
       "C016"
     ]
@@ -1008,7 +998,7 @@
     "latest_request_summary": "The supplier has sent an invoice for a booking at Hotel Best Cap Salou for the stay from 29/3/26 to 5/4/26, with a total amount of 773.92 Euros.",
     "missing_or_conflicting": [],
     "rationale": "The email contains a supplier invoice with no new requests or issues raised. It is a routine invoice transmission and does not require further action beyond acknowledgment.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C090",
       "C037",
       "C016"
@@ -1024,7 +1014,7 @@
     "latest_request_summary": "Request to issue and forward a new virtual credit card (VCC) for a specific booking reference due to the current one not working.",
     "missing_or_conflicting": [],
     "rationale": "The email clearly requests action to replace a non-working virtual credit card for an individual booking, which falls under contract_queries as it concerns a specific reservation.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C008"
     ]
   },
@@ -1053,7 +1043,7 @@
       "Clarification if the contract name or details are incorrect"
     ],
     "rationale": "The email contains a request to verify the existence and correctness of a contract in the system but lacks confirmation or clear details. This missing information is consequential for further action, so human review is required before proceeding.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C075"
     ]
   },
@@ -1156,7 +1146,7 @@
     "latest_request_summary": "Apply a new minimum stay of 4 nights for all categories at Catalonia Grand Costa Mujeres starting May 21, 2026, with specific room types maintaining the same minimum stay.",
     "missing_or_conflicting": [],
     "rationale": "The email clearly requests updating the minimum stay rules for a specific hotel and date, including exceptions for certain room categories. This is a contract-related update requiring action by the Supply team.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C096"
     ]
   },
@@ -1192,7 +1182,7 @@
     "latest_request_summary": "Apply a new minimum stay of 1 night for all categories at Catalonia Riviera Maya from May 7 to 31, 2026, except for specified privileged room types which maintain a 4-night minimum stay.",
     "missing_or_conflicting": [],
     "rationale": "The email clearly requests updating the minimum stay rules for a specific hotel and date range, with exceptions for certain room categories. This is a contract-related update requiring action by the Supply team.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C096",
       "C103"
     ]
@@ -1273,7 +1263,7 @@
     "latest_request_summary": "Apply a new minimum stay of 9 nights for all categories at Catalonia Grand Costa Mujeres on January 25, 2027, except for specified room types which maintain a 4-night minimum stay.",
     "missing_or_conflicting": [],
     "rationale": "The email requests a clear update to the minimum stay rules for a specific hotel and date, including exceptions for certain room categories. This is a contract-related update requiring action by the Supply team.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C096",
       "C103",
       "C106"
@@ -1367,7 +1357,7 @@
     "latest_request_summary": "Apply new minimum stay requirements for multiple Catalonia Hotels properties in Mexico with specific date ranges and exceptions for privileged room categories.",
     "missing_or_conflicting": [],
     "rationale": "The email clearly requests the application of minimum stay rules for several hotels with detailed date ranges and exceptions, which is a contract-related task.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C106",
       "C096",
       "C103"
@@ -1460,7 +1450,7 @@
     "latest_request_summary": "Apply new minimum stay requirements for multiple Catalonia Hotels properties in Mexico for specified date ranges, with exceptions for certain room categories.",
     "missing_or_conflicting": [],
     "rationale": "The email clearly requests updating minimum stay rules for several hotels and date ranges, including exceptions for specific room categories. This is a contract-related update requiring action by the Supply team.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C106",
       "C096",
       "C103"
@@ -1489,7 +1479,7 @@
     "latest_request_summary": "Investigate and resolve the error code 448 \"Request Cannot Be Found\" reported by SiteMinder for the Hotel Oasis Park Splash connection with LoveHolidays.",
     "missing_or_conflicting": [],
     "rationale": "The email reports a specific error from SiteMinder regarding the LoveHolidays connection for a hotel, requesting investigation of the error. This is a technical issue related to the channel/extranet connection, which falls under contracts category work.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C130"
     ]
   },
@@ -1548,7 +1538,7 @@
     "latest_request_summary": "Apply stop sales for all room categories at Grand Palladium Lady Hamilton from November 22 to 25, 2026, if minimum stay changes cannot be made.",
     "missing_or_conflicting": [],
     "rationale": "The email clearly requests a stop sales action for specified dates and all room categories at the hotel, with a fallback if minimum stay changes cannot be applied. This is a clear actionable request for the Supply team under the stop_sales category.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C067"
     ]
   },
@@ -1668,7 +1658,7 @@
     "latest_request_summary": "Confirmation that the 15% special offer for Iberostar Selection Sábila from 01/11/2026 to 20/12/2026 has been loaded as requested.",
     "missing_or_conflicting": [],
     "rationale": "The latest message confirms that the special offer has been loaded as requested, with no indication of errors or further action needed. Therefore, no new action is required.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C145"
     ]
   },
@@ -1702,7 +1692,7 @@
     "latest_request_summary": "Update the cancellation policy for specified Morocco hotels for 2027 as per the provided details.",
     "missing_or_conflicting": [],
     "rationale": "The latest message clearly requests the special offers team to update the cancellation policy for the Morocco hotels for 2027, which is a contract-related amendment to cancellation rules, thus categorized under contracts.",
-    "possible_duplicate_of": [
+    "verified_not_duplicate_of": [
       "C142"
     ]
   },

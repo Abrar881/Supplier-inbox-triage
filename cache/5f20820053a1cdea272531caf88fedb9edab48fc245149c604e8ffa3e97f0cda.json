@@ -1,0 +1,20 @@
+{
+  "output": {
+    "differences": [
+      "Different booking references: NEW email has Ref. 4549036; EARLIER email has multiple different references: 1955511A, 1882839A, 1932651A, 1930545A, 1815697A, 1815701A.",
+      "Different amounts: NEW email amount is 920,36 €; EARLIER email amounts are 883,56 €, 1.142,26 €, 1.997,96 €, 1.997,96 €, 1.194,00 €, 1.194,00 €.",
+      "Different dates: NEW email mentions dates 31.03.26-04.04.26; EARLIER email does not specify dates.",
+      "Different sender and recipient names: NEW email from Avery Bennett to Emerson; EARLIER email from inbox.gkklbsaz@example.test to Finley / Carla.",
+      "Different message content and request: NEW email requests a new VCC due to non-working VCC; EARLIER email reports multiple VCCs rejected and asks for comments."
+    ],
+    "reason": "The NEW email concerns a different booking reference, amount, and dates, and requests a new VCC for a specific client, whereas the EARLIER email lists multiple different references and amounts and asks about rejected VCCs. The operational content and requests differ significantly, indicating different work.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1374,
+    "output_tokens": 285
+  },
+  "latency_s": 5.789,
+  "cached": false
+}

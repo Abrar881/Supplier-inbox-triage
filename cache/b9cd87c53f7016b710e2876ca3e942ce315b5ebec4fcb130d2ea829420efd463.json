@@ -1,0 +1,20 @@
+{
+  "output": {
+    "differences": [
+      "Different date ranges and minimum stay requirements for multiple hotels: NEW email includes Catalonia Yucatan Beach, Catalonia Riviera Maya, Catalonia Grand Costa Mujeres, and Catalonia Playa Maroma with various date ranges and minimum nights, whereas EARLIER email only includes Catalonia Grand Costa Mujeres for May 15-17, 2026 with 4 nights minimum stay.",
+      "NEW email has updated and expanded minimum stay requirements for multiple hotels and dates, while EARLIER email has a single date range and hotel.",
+      "The NEW email includes additional hotels and date ranges not present in the EARLIER email.",
+      "The NEW email's minimum stay requirements vary by date and hotel, whereas the EARLIER email has a single fixed minimum stay.",
+      "The attachments (indicated by cid references) differ between the two emails."
+    ],
+    "reason": "The NEW email contains updated and expanded minimum stay requirements for multiple hotels and date ranges, which is operationally different from the EARLIER email that only specifies a single date range and hotel. This represents new work for the Supply team to update their system accordingly.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1201,
+    "output_tokens": 226
+  },
+  "latency_s": 3.987,
+  "cached": false
+}

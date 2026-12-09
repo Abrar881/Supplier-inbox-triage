@@ -1,0 +1,21 @@
+{
+  "output": {
+    "differences": [
+      "Different date ranges and minimum stay nights for Catalonia Riviera Maya: NEW email has July 10-11 (2 nights) and July 26-31 (2 nights), EARLIER email has no mention of Catalonia Riviera Maya.",
+      "Different date ranges and minimum stay nights for Catalonia Grand Costa Mujeres: NEW email has July 29 - August 15 (2 nights) and September 4 - October 31 (2 nights), EARLIER email has May 15-17 (4 nights).",
+      "NEW email includes Catalonia Playa Maroma with specific date ranges and minimum stays, EARLIER email does not mention this hotel.",
+      "Minimum stay nights differ: NEW email mostly 2 or 3 nights, EARLIER email 4 nights for the mentioned dates.",
+      "Dates in NEW email are in July to October 2026, EARLIER email dates are in May 2026.",
+      "Attachment content (implied by different date and category details) differs between emails."
+    ],
+    "reason": "The NEW email contains different date ranges, hotels, and minimum stay requirements compared to the EARLIER email, indicating new operational content and updated conditions.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1122,
+    "output_tokens": 239
+  },
+  "latency_s": 4.15,
+  "cached": false
+}

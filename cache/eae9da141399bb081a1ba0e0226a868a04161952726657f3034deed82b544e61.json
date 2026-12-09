@@ -1,0 +1,23 @@
+{
+  "output": {
+    "differences": [
+      "Hotel name differs: NEW email refers to 'FLORIDA', EARLIER email refers to 'Marina Suites'.",
+      "Dates for STOP SALES differ: NEW email from 24-06-2026 to 24-06-2026, EARLIER email from 25-12-2024 to 25-12-2024.",
+      "Dates for OPEN SALES differ: NEW email from 28-02-2026 to 28-02-2026, EARLIER email from 26-01-2025 to 27-01-2025.",
+      "Room types differ: NEW email states 'ALL' room types, EARLIER email specifies 'SUITE SELECT Flåm - Planta 9', 'Deluxe Suite', and 'Double Suite'.",
+      "Boards differ: NEW email states 'ALL' boards, EARLIER email states 'ALL' boards but with different room types.",
+      "Contract start date mentioned in NEW email is 1/04/2026, EARLIER email contract dates are 01 Nov '24 - 30 Apr '25.",
+      "The URLs for status summary differ: NEW email has 'fe6545368839', EARLIER email has '89edf72cee17'.",
+      "The NEW email includes a note that contract starts from 1/04/2026 and no action can be taken before that, which is not present in the EARLIER email."
+    ],
+    "reason": "The two emails refer to different hotels, different dates for stop and open sales, different room types, different contract periods, and different status summary URLs. The NEW email also includes a note about contract start date preventing action before 1/04/2026, which is new operational information. Therefore, the NEW email is not a duplicate of the EARLIER email.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 2515,
+    "output_tokens": 372
+  },
+  "latency_s": 7.398,
+  "cached": false
+}

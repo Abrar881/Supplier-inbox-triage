@@ -1,0 +1,19 @@
+{
+  "output": {
+    "differences": [
+      "Different hotel names: NEW email refers to 'Pickalbatros Jungle Aqua Park Resort Neverland', EARLIER email refers to 'Steigenberger Alcazar - DE'.",
+      "Different subjects reflecting different hotels.",
+      "Different operational requests: NEW email requests amendment of 3rd and 4th reduction to be percentage I/O rate, EARLIER email requests to make a hotel live.",
+      "Different dates: NEW email dated 18 Jan 2026, EARLIER email dated 08 Oct 2025."
+    ],
+    "reason": "The two emails concern different hotels and different operational requests, with different dates and subjects, indicating different work to be done.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 918,
+    "output_tokens": 138
+  },
+  "latency_s": 3.433,
+  "cached": false
+}

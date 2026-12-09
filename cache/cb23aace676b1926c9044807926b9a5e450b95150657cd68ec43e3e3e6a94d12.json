@@ -1,0 +1,20 @@
+{
+  "output": {
+    "differences": [
+      "The new email specifies a minimum stay of 9 nights on January 25, 2027, for all categories, whereas the earlier email specifies a minimum stay of 4 nights from May 15–17, 2026.",
+      "The dates for the minimum stay requirement differ: January 25, 2027 vs. May 15–17, 2026.",
+      "The minimum stay length differs: 9 nights vs. 4 nights.",
+      "The earlier email mentions the date range May 15–17, 2026, while the new email mentions a single date January 25, 2027.",
+      "The attachments (indicated by cid references) differ between the two emails."
+    ],
+    "reason": "The new email introduces a different minimum stay requirement with different dates and length, which is a consequential operational difference from the earlier email. Therefore, it is not a duplicate.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 998,
+    "output_tokens": 184
+  },
+  "latency_s": 3.834,
+  "cached": false
+}

@@ -1,0 +1,18 @@
+{
+  "output": {
+    "differences": [
+      "Contract start date is 1 May 2024 in NEW email vs Contract end date is 31 Oct 2024 in EARLIER email",
+      "Stop sales dates and room types differ: NEW email has One Bedroom apart. Pool View from 13/04/24 to 26/04/24; EARLIER email has multiple stop sales for Two Bedroom Apartment Sea View, Two Bedroom Apartment Pool View, and One Bedroom Apartment Sea View in December 2024 and January 2025",
+      "The stop sales periods and room types are different, indicating different operational content"
+    ],
+    "reason": "The NEW email and EARLIER email refer to different contract dates and different stop sales periods and room types for the same hotel, indicating different operational content and work for the team.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 1280,
+    "output_tokens": 163
+  },
+  "latency_s": 4.414,
+  "cached": false
+}

@@ -1,0 +1,21 @@
+{
+  "output": {
+    "differences": [
+      "Different client names: Charlie Griffin vs Charlie Sullivan",
+      "Different booking references: S26X005774 vs S26X005769",
+      "Different localizador codes: 2602GBZK6CH8 vs 2602GBY7X4AE",
+      "Different stay dates: 17/08/2026 - 24/08/2026 vs 03/05/2026 - 07/05/2026",
+      "Different number of rooms and occupants: 2 rooms (2+2) with 3 children (4,6) vs 1 room (1+1) with 1 child (9)",
+      "Different total price: 3755.12 Euros vs 351.75 Euros"
+    ],
+    "reason": "The two emails differ in multiple consequential details including client name, booking references, stay dates, number of rooms and occupants, and total price. These differences indicate distinct bookings and operational content.",
+    "is_duplicate": false
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 886,
+    "output_tokens": 194
+  },
+  "latency_s": 5.198,
+  "cached": false
+}
