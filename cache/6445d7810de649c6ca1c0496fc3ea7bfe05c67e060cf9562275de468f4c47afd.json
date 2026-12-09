@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Sam Foster requests signature on the agreement titled 'S27 Panoramica'.",
+    "evidence": "Sam Foster requests your signature on S27 Panoramica",
+    "missing_or_conflicting": [
+      "No details about the content or nature of the agreement 'S27 Panoramica' are provided"
+    ],
+    "rationale": "The email requests signing an agreement but does not specify the contract details or what action the Supply team should take beyond signing. Without further context or contract details, this requires human review to determine the appropriate next steps.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8827,
+    "output_tokens": 118
+  },
+  "latency_s": 2.126,
+  "cached": false
+}

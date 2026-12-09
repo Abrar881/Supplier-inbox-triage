@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier requests confirmation to activate Summer 2027 contract rates for Constantinou Bros hotels with a 5% increase over Summer 2026 rates, pending final contract signing.",
+    "evidence": "*In order for the above offer to be valid, a confirmation of its activation is required.*",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the Supply team to confirm activation of the Summer 2027 contract rates with specified terms before the final contracts are signed, which is actionable work related to contracts.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9473,
+    "output_tokens": 117
+  },
+  "latency_s": 1.923,
+  "cached": false
+}

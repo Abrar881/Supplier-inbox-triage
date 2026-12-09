@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Confirm whether the contract for The Manhattan at Times Square Hotel covers only unrenovated rooms.",
+    "evidence": "Please can you confirm if we have a contract for unrenovated rooms only?",
+    "missing_or_conflicting": [
+      "Current contract details for The Manhattan at Times Square Hotel regarding room renovation status"
+    ],
+    "rationale": "The email requests confirmation about the contract scope concerning room renovation status, which is a contract-related query requiring verification of contract details before further action.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8896,
+    "output_tokens": 107
+  },
+  "latency_s": 1.922,
+  "cached": false
+}

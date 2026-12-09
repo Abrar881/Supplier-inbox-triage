@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "SiteMinder Support requests the full XML logs (request and response) related to the push that triggered the error about a missing or inactive contract, to continue investigation.",
+    "evidence": "They have requested the full XML of the push, with both request and response, they are unable to replicate and investigate without them.",
+    "missing_or_conflicting": [
+      "Full XML request and response logs related to the error are missing"
+    ],
+    "rationale": "The email thread shows ongoing investigation into a connection issue caused by a reported missing or inactive contract, but the technical logs needed to diagnose the problem are not yet provided. The Supply team needs to review these logs to proceed, so human review is required to ensure the correct data is obtained before further action.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 10152,
+    "output_tokens": 160
+  },
+  "latency_s": 2.935,
+  "cached": false
+}

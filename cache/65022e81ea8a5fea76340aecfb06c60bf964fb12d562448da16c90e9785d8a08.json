@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Investigate why all bookings since 9 Feb are arriving as longstay when the package rate is cheaper, and confirm if the package rate is live and working correctly.",
+    "evidence": "Since 9 Feb all bkgs are arriving as longstay when PK is cheaper. Can you chk why. Is PK live and working correctly?",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests investigation into a pricing and rate availability issue affecting bookings, which is actionable work for the Supply team under contracts category as it concerns rate setup and functionality.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9057,
+    "output_tokens": 123
+  },
+  "latency_s": 2.009,
+  "cached": false
+}

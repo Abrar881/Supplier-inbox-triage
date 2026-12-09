@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Finley Lawson requests to load S27 copyovers including supplements and early booking discounts, with double checking required as Barcelo will not sign off on them, and asks for confirmation once loaded and live.",
+    "evidence": "Priority 1 pls\nPls load S27 copy overs as below\nCopyovers will not be checked or signed by Barcelo therefore double\nchecking required our end!  Final rates will be available August\nPls confirm back once loaded and live\nEstimates are on whole contract including supps, and EBDS can be copied over",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests loading of S27 copyovers for the whole contract including supplements and early booking discounts, which is contract-related work. There is no missing or conflicting information, so the disposition is tasks with the contracts category.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 10006,
+    "output_tokens": 183
+  },
+  "latency_s": 3.23,
+  "cached": false
+}

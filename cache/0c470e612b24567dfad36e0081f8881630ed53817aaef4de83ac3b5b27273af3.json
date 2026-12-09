@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The sender reports that multiple virtual credit cards (VCCs) have been rejected and requests investigation and explanation.",
+    "evidence": "\"we have tried to pass some VCC today and all of them have been rejected, can you please tell me something about it? The references are amount are the following:\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests investigation into rejected virtual cards for specific bookings, which is actionable work related to individual booking payment issues, categorized under contract_queries.",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9149,
+    "output_tokens": 115
+  },
+  "latency_s": 2.388,
+  "cached": false
+}

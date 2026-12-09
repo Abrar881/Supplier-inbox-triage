@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to add two new room types, JUNIOR SUITES and DELUXE ONE BEDROOM APARTMENTS, with specified allocations and rates for Lord Complex.",
+    "evidence": "Regarding Lord Complex please see the below new room types that need creating: JUNIOR SUITES (Max 3 pax) – Allocation 2 DELUXE ONE BEDROOM APARTMENTS (Max 3 pax) – Allocation 2",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests creation of new room types and loading of rates, which falls under contract management tasks.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9089,
+    "output_tokens": 128
+  },
+  "latency_s": 2.608,
+  "cached": false
+}

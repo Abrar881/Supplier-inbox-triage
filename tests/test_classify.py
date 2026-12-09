@@ -40,3 +40,25 @@ def test_truncated_flag_only_when_truncated(monkeypatch):
     monkeypatch.setattr(classify, "call_structured", fake({**BASE, "disposition": "tasks", "categories": []}))
     long_email = {**E, "body": "x" * 20000}
     assert classify.classify_email(long_email, None, "m")["truncated"] is True
+
+
+# --- Task 6: few-shot examples come from tune ids only -------------------------------------
+
+LABELS = [
+    {"id": "T1", "disposition": "tasks", "categories": ["stop_sales"], "rationale": "r"},
+    {"id": "T2", "disposition": "duplicate", "categories": [], "rationale": "r"},
+    {"id": "V1", "disposition": "no_action", "categories": [], "rationale": "r"},
+]
+
+
+def test_fewshot_rejects_eval_ids():
+    import pytest
+    from run import load_fewshot_examples
+    with pytest.raises(ValueError):
+        load_fewshot_examples({"tune": ["T1", "V1"], "eval": ["V1"]}, LABELS)
+
+
+def test_fewshot_uses_tune_only_and_skips_duplicates():
+    from run import load_fewshot_examples
+    examples = load_fewshot_examples({"tune": ["T1", "T2"], "eval": ["V1"]}, LABELS)
+    assert [e["id"] for e in examples] == ["T1"]

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to amend the 3rd and 4th guest reductions to be percentage-based instead of rate-based for Pickalbatros Jungle Aqua Park Resort Neverland.",
+    "evidence": "Appreciate your support to amend 3rd and 4th reduction to be percentage I/O rate for Pickalbatros Jungle Aqua Park Resort Neverland",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a contract amendment regarding the discount structure for the 3rd and 4th guest reductions, which falls under contract amendments.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8933,
+    "output_tokens": 122
+  },
+  "latency_s": 2.095,
+  "cached": false
+}

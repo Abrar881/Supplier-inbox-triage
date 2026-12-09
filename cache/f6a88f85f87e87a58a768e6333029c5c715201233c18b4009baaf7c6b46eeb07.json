@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests to apply a special offer with varying discounts for different stay periods, free extra beds for room-only bookings, and specific combinability and validity conditions.",
+    "evidence": "45% discount on our contracted NET rates for the period of stay: 08/09 - 30/09incl.  for All Room Types\n40% discount on our contracted NET rates for the period of stay:  01/10 - 09/10incl. for All Room Types\n\nThe above discounts are not valid to BB & HB Supplement.\n\nAdditionally, for all bookings ,in all room types on ROOM ONLY / SELF CATERING  : 2 extra persons will be FREE OF CHARGE .*MEAL SUPPLEMENT IS NOT FREE ,  ONLY THE BED*\n\nThe above offer is not cumulative with any Early Booking Discount or any other Special Offer.\nNo other Special Offer is valid for the above BW(This means that \"the Entire Previous Offer is Cancelled\"). Offer is not valid for groups.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the creation or update of a special offer with detailed discount rates, conditions on supplements, free extra beds, and combinability rules. This fits the special_offers category and requires action by the Supply team.",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9740,
+    "output_tokens": 278
+  },
+  "latency_s": 4.351,
+  "cached": false
+}

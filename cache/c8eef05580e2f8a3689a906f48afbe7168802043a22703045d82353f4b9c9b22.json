@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "Confirmation that the special offer for Blue Sea Hotel has been loaded as requested.",
+    "evidence": "We have Loaded the offer as per your email Below, Please find attached the offer Pdf .",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message confirms that the special offer has been loaded and provides an attachment for verification. There is no new request or issue raised, so no further action is needed.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9160,
+    "output_tokens": 94
+  },
+  "latency_s": 1.891,
+  "cached": false
+}

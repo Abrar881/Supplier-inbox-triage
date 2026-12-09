@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to modify the minimum stay to 2 days for all Mar-Bella Collection hotels for the period 13/08 to 15/09/2026, subject to stop sales.",
+    "evidence": "Herewith, we would like to inform you that we have to modify our Minimum Stay for our Free Sale Allotment contracts in all Mar-Bella Collection hotels within the following dates: 13/08-15/09/2026 (subject to stop sales) New Minimum Stay :02 days",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests an update to the minimum stay rules for multiple contracts covering the Mar-Bella Collection hotels for a specified date range. This is a contract-level change affecting allotments, so it is categorized under contracts and requires action by the Supply team.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8973,
+    "output_tokens": 177
+  },
+  "latency_s": 3.059,
+  "cached": false
+}

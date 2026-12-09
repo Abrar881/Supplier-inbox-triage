@@ -1,0 +1,105 @@
+{
+  "gold": "data/labelled_examples.json",
+  "ids": "data/split.json:eval",
+  "pred": "outputs/predictions_fewshot.json",
+  "validation": {
+    "missing": [],
+    "extra": [],
+    "duplicate_ids": [],
+    "invalid_disposition": [],
+    "invalid_category": [],
+    "categories_on_empty": [],
+    "error_records": [],
+    "malformed": 0,
+    "count": 0,
+    "extra_checked": true
+  },
+  "score": {
+    "n": 20,
+    "disposition_correct": 14,
+    "confusion": {
+      "human_review": {
+        "human_review": 3,
+        "no_action": 1,
+        "tasks": 1
+      },
+      "duplicate": {
+        "duplicate": 3
+      },
+      "tasks": {
+        "no_action": 4,
+        "tasks": 7
+      },
+      "no_action": {
+        "no_action": 1
+      }
+    },
+    "actionable_missed": {
+      "count": 5,
+      "of": 16,
+      "ids": [
+        "C016",
+        "C026",
+        "C037",
+        "C090",
+        "C091"
+      ]
+    },
+    "duplicate": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "human_review": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.6
+    },
+    "categories": {
+      "both_tasks_n": 7,
+      "exact_match": 7,
+      "exact_over_all_gold_tasks": {
+        "count": 7,
+        "of": 11
+      },
+      "per_category": {
+        "contract_queries": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contracts": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "special_offers": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "stop_sales": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  }
+}

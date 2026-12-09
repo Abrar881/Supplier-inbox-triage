@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Apply minimum stay restrictions of 2 nights for specified date ranges at four Catalonia hotels, while keeping 4 nights minimum for Romance and Romance Deluxe room types.",
+    "evidence": "After carefully analyzing our occupation, we ask you to please apply the following MINIMUM STAY for: CATALONIA RIVIERA MAYA JUNE 29- JULY 20 minimum 2 nights ... (Romance y Romance Deluxe, keep 4 nights)",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests updating contract terms to apply new minimum stay rules for multiple hotels and specific date ranges, with an exception for certain room types. This is a contract amendment task.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8976,
+    "output_tokens": 151
+  },
+  "latency_s": 2.393,
+  "cached": false
+}

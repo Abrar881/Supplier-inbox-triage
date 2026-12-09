@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email is a marketing message promoting Lesante Cape before summer, with no request for action.",
+    "evidence": "You are receiving this email because you opted in at our website",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a general marketing communication with no actionable requests or instructions for the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9026,
+    "output_tokens": 76
+  },
+  "latency_s": 1.531,
+  "cached": false
+}

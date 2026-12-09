@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier has sent an updated setup for Vincci EverEden hotel and requests confirmation when it is ready for mapping.",
+    "evidence": "Find attached the updated setup for Vincci EverEden hotel. Let us know when it is ready for mapping.",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains a clear request to load or update the hotel setup details, which is contract-related work. The supplier expects confirmation when the setup is ready for mapping, indicating actionable work for the Supply team under contracts.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9768,
+    "output_tokens": 117
+  },
+  "latency_s": 2.036,
+  "cached": false
+}

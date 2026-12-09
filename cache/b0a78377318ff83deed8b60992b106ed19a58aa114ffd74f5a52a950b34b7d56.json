@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to amend the names of two room types at AMC Royal Hotel, specifying old and new names along with occupancy details.",
+    "evidence": "Appreciate your support to amend rooms Name as a below for (AMC Royal Hotel); Room No. 6: Family Room Balcony/Terrace Pool View to Family Room Garden View; Room No. 7: Family Adjoining Rooms Balcony/Terrace to Family connected Garden View.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests renaming two room types with specified occupancy details, which is a contract-related task involving property content updates.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8974,
+    "output_tokens": 134
+  },
+  "latency_s": 2.371,
+  "cached": false
+}

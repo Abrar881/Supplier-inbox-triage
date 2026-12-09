@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier has sent an invoice for a booking at Hotel Best Cap Salou and is forwarding it for the team's information.",
+    "evidence": "Le enviamos su factura",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a routine invoice sent by the supplier with no new requests or issues raised. It is informational and does not require any action from the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9248,
+    "output_tokens": 88
+  },
+  "latency_s": 1.64,
+  "cached": false
+}

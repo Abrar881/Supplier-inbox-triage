@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests stop sales for two room types on 25-12-2024 and reopening sales for another room type on 26-01-2025, but notes that some room types are missing from the system.",
+    "evidence": "We Don't have below Room Type in our system?\n\n*SUITE SELECT Flåm - Planta *\n\n*Deluxe SuiteDouble Suite*",
+    "missing_or_conflicting": [
+      "Missing room types 'SUITE SELECT Flåm - Planta' and 'Deluxe SuiteDouble Suite' in system, preventing direct application of stop/open sales actions."
+    ],
+    "rationale": "The email contains a stop sales and reopen sales request for specific room types and dates, but the sender indicates that some room types are not present in the system. This missing information prevents immediate action and requires clarification or resolution before proceeding. Therefore, human review is needed to resolve the missing room types before applying the stop/open sales instructions.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales",
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9963,
+    "output_tokens": 208
+  },
+  "latency_s": 3.29,
+  "cached": false
+}

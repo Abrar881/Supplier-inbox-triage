@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to create a new room type 'JUNIORSUITE' for AELIUS HOTEL & SPA with specified occupancies for HB and AI rates, to enable mapping with primalres.",
+    "evidence": "we would like to add another one room type, only for bar rates for AELIUS HOTEL & SPA. NAME : JUNIORSUITE (1+0, 2+0, 2+1, 2+2,3+0)  for HB and AI.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests creation of a new room type with specific occupancies and rate plans, which is a contract-related task.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8794,
+    "output_tokens": 151
+  },
+  "latency_s": 2.439,
+  "cached": false
+}

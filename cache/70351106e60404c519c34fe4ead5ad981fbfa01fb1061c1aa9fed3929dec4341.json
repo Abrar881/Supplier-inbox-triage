@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Apply stop sales for all room categories at Grand Palladium Lady Hamilton from November 22 to 25, 2026, if minimum stay changes cannot be made.",
+    "evidence": "\"HOTEL\\nGRAND PALLADIUM LADY HAMILTON\\nACTION\\nDATE\\nROOM CATEGORY\\nSTOP SALES\\nNovember 22 till 25, 2026\\nALL\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a stop sales action for specified dates and all room categories at the hotel, with a fallback if minimum stay changes cannot be applied. This is a clear actionable request for the Supply team under the stop_sales category.",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9178,
+    "output_tokens": 154
+  },
+  "latency_s": 2.834,
+  "cached": false
+}

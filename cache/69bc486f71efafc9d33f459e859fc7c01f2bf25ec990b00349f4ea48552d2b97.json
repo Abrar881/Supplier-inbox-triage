@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Finley Lawson informs about upcoming direct contracting with Beach Mate, Oasis Lanz, and Flamingo via Siteminder and requests supplier templates and integration details.",
+    "evidence": "I will be signing these properties via Siteminder\nI have requested Supplier Templates and Integration details",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly indicates actionable work for the Supply team to prepare for direct contracting by providing supplier templates and integration details for the mentioned properties. This involves contract setup and channel/extranet technical integration, fitting the 'contracts' category.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9600,
+    "output_tokens": 122
+  },
+  "latency_s": 2.056,
+  "cached": false
+}

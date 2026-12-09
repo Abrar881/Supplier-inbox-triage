@@ -1,0 +1,23 @@
+{
+  "output": {
+    "latest_request_summary": "The email asks whether to apply a long stop sale for single rooms at Royal Jinene Beach & Spa from 16 July to 31 October 2026, along with a minimum stay of 5 nights for July and August.",
+    "evidence": "*Stop Sale for Singls Rooms*\\n*Stay **from :** 16 July **Till** 31 october 2026*",
+    "missing_or_conflicting": [
+      "Clarification needed on exact dates for minimum stay applicability (July-August only or entire period)",
+      "Confirmation if the stop sale applies only to single rooms or other room types as well"
+    ],
+    "rationale": "The latest message requests confirmation to apply a stop sale for single rooms over a specified period and a minimum stay rule. These are contract-related actions involving availability and booking rules, so the disposition is tasks with categories contracts and stop_sales. However, some details about the minimum stay period and stop sale scope are ambiguous, so human review is needed to clarify before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts",
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9273,
+    "output_tokens": 216
+  },
+  "latency_s": 3.621,
+  "cached": false
+}

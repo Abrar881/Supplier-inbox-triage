@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Apply the updated minimum stay requirements as attached for the property, despite the note 'No Contract'.",
+    "evidence": "Buenos días, Adjuntamos  nueva estancia mínima actualizada ( en azul)",
+    "missing_or_conflicting": [
+      "No contract reference provided for the minimum stay update"
+    ],
+    "rationale": "The email requests updating minimum stay rules with an attached detailed schedule, which is actionable contract-related work. However, the sender notes 'No Contract', which is missing critical information to identify the contract to update, requiring human review before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 10827,
+    "output_tokens": 122
+  },
+  "latency_s": 2.012,
+  "cached": false
+}

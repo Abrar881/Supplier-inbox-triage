@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "Confirmation that the stop sales request for the 2-bedroom type on 17/02/2022 at Hotel Regency Country Club has been received and actioned.",
+    "evidence": "Good morning, Received and actioned",
+    "missing_or_conflicting": [],
+    "rationale": "The latest substantive message confirms that the stop sales request has been received and actioned, so no further action is required.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9339,
+    "output_tokens": 90
+  },
+  "latency_s": 4.412,
+  "cached": false
+}

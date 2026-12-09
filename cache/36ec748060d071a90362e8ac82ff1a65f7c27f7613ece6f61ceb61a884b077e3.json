@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to load contract details for Hotel Festa Brava including cancellation charges and market restrictions.",
+    "evidence": "@LH Contracts <inbox.ckwsypjos@example.test> Please load\nThanks",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests loading the contract details for Hotel Festa Brava, including specific cancellation policies and market restrictions (only young market). This is a contract-related task involving contract loading and cancellation rules.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 11296,
+    "output_tokens": 100
+  },
+  "latency_s": 1.917,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to update the static content for departure transfer information for all resorts with revised wording including adding '-S' after the reference number and changing weekend office hours.",
+    "evidence": "Can I ask you to make these changes for all resorts please?",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating static content wording for departure transfers across all resorts, which is a contract-related content update task.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9151,
+    "output_tokens": 96
+  },
+  "latency_s": 1.928,
+  "cached": false
+}

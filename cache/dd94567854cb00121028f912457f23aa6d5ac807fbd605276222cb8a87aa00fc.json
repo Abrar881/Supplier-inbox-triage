@@ -1,0 +1,20 @@
+{
+  "output": {
+    "latest_request_summary": "Request to onboard the new property Rentalmar Pineda Suites with specified FIT rates, minimum stay rules, and an exclusive 10% early booking discount until 15/07.",
+    "evidence": "Adjunto tarifario FIT para el nuevo producto Rentalmar Pineda Suites (antiguo Pineda Park), como detalle con LH te ofrecemos en exclusiva un 10% de EB hasta el día 15/07, cuando llegue el 15/07 miramos si lo ampliamos más. La estancia mínima seria de 3 noches durante toda la temporada menos los meses de Julio y Agosto que la estancia mínima seria de 4 noches.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests loading a new property contract with FIT rates, minimum stay conditions, and an early booking special offer. The bank certificate supports contract setup. Therefore, tasks are needed for both contracts and special offers categories.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 10052,
+    "output_tokens": 200
+  },
+  "latency_s": 3.18,
+  "cached": false
+}

@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email forwards an invoice from Hotel Best Cap Salou for a guest stay from 29/3/26 to 5/4/26, with no explicit request for action.",
+    "evidence": "Le enviamos su factura",
+    "missing_or_conflicting": [],
+    "rationale": "The email only forwards an invoice without any request for action or clarification. This is a routine invoice notification and does not require any new work from the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9282,
+    "output_tokens": 101
+  },
+  "latency_s": 1.995,
+  "cached": false
+}

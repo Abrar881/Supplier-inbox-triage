@@ -13,6 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 from src.classify import classify_email
 from src.dedupe import find_candidates
 from src.llm import estimate_cost
+from src.prompts import build_fewshot_block
 
 DISPOSITIONS = ["tasks", "no_action", "duplicate", "human_review"]
 
@@ -99,6 +100,19 @@ def summarise(records: list[dict], model: str, wall_s: float) -> dict:
     }
 
 
+def load_fewshot_examples(split: dict, labels: list[dict]) -> list[dict]:
+    """Label records to show the model as worked examples: tune ids only, never eval.
+
+    Duplicate labels are skipped: the classifier cannot output "duplicate" (code decides it),
+    so showing one would teach a label it is not allowed to give.
+    """
+    leaked = set(split["tune"]) & set(split["eval"])
+    if leaked:
+        raise ValueError(f"few-shot would leak eval ids: {sorted(leaked)}")
+    by_id = {label["id"]: label for label in labels}
+    return [by_id[i] for i in split["tune"] if by_id[i]["disposition"] != "duplicate"]
+
+
 def main(argv=None) -> None:
     parser = argparse.ArgumentParser(description="Supplier email triage")
     parser.add_argument("--variant", choices=["baseline", "fewshot"], required=True)
@@ -109,10 +123,10 @@ def main(argv=None) -> None:
     parser.add_argument("--no-stage2", action="store_true", help="skip the LLM duplicate verifier")
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--limit", type=int, help="only the first N emails (smoke runs)")
+    parser.add_argument("--split", default="data/split.json", help="few-shot: tune/eval split")
+    parser.add_argument("--labels", default="data/labelled_examples.json", help="few-shot: gold labels")
     args = parser.parse_args(argv)
 
-    if args.variant == "fewshot":
-        parser.error("the fewshot variant arrives in Task 6")
     if not args.no_stage2:
         parser.error("Stage 2 arrives in Task 7; pass --no-stage2")
 
@@ -121,9 +135,21 @@ def main(argv=None) -> None:
     if args.limit:
         emails = emails[:args.limit]
 
+    fewshot_block = None
+    if args.variant == "fewshot":
+        with open(args.split, encoding="utf-8") as f:
+            split = json.load(f)
+        with open(args.labels, encoding="utf-8") as f:
+            labels = json.load(f)
+        examples = load_fewshot_examples(split, labels)
+        with open(args.emails, encoding="utf-8") as f:   # full file: examples may sit past --limit
+            emails_by_id = {e["id"]: e for e in json.load(f)}
+        fewshot_block = build_fewshot_block(examples, emails_by_id)
+        print(f"few-shot: {len(examples)} tune examples, {len(fewshot_block)} chars")
+
     start = time.perf_counter()
     records = run_pipeline(emails, args.variant, args.model, use_cache=not args.no_cache,
-                           stage2=not args.no_stage2, workers=args.workers, fewshot_block=None)
+                           stage2=not args.no_stage2, workers=args.workers, fewshot_block=fewshot_block)
     summary = summarise(records, args.model, time.perf_counter() - start)
     summary["variant"] = args.variant
 

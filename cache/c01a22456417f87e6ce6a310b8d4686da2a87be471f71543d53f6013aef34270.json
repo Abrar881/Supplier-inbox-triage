@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests an urgent stop sales for Hotel Oasis Park Splash from today until October 4, 2026, inclusive, for the entire season.",
+    "evidence": "Love Holidays must urgently halt all sales from today until October 4, 2026, inclusive, to prevent us from receiving bookings for dates when we have no availability.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a stop sales action for the specified hotel and dates to prevent bookings due to no availability. There is no missing or conflicting information, so the request can be processed as a stop sales task.",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9521,
+    "output_tokens": 134
+  },
+  "latency_s": 2.38,
+  "cached": false
+}

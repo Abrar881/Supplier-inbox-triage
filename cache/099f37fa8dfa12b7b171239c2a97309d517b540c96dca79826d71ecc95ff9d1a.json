@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Update the cancellation policy for specified Morocco hotels for 2027 as per the provided details.",
+    "evidence": "@SVC special offers <inbox.rlykjbrw@example.test> please update",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message clearly requests the special offers team to update the cancellation policy for the Morocco hotels for 2027, which is a contract-related amendment to cancellation rules, thus categorized under contracts.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9630,
+    "output_tokens": 102
+  },
+  "latency_s": 2.114,
+  "cached": false
+}

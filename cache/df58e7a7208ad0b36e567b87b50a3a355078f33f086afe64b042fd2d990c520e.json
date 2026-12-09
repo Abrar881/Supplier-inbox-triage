@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request for confirmation on when S23 rates will be loaded and for details about the new Junior Suite room type.",
+    "evidence": "Let us know when S23 rates loaded\nCarlos please send details of the Junior Suite new type of rooms",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests actionable work to load the S23 rates and to provide details about the new Junior Suite room type, which falls under contract-related tasks.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9306,
+    "output_tokens": 102
+  },
+  "latency_s": 1.967,
+  "cached": false
+}

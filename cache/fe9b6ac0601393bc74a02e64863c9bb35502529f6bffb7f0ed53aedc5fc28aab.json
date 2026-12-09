@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier reports that all their accounts cannot log in to the LoveHolidays extranet, receiving an error about unrecognized details or no current contracts, and requests urgent investigation.",
+    "evidence": "We are currently experiencing an issue when trying to log in to the *LoveHolidays extranet* across _all our accounts_. The following error message appears: *“Sorry, your details could not be recognized or you do not have any current contracts.”*",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests investigation of a system-wide extranet login issue affecting all accounts, which is a contract-related technical problem. There is no conflicting or missing information preventing action.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9009,
+    "output_tokens": 150
+  },
+  "latency_s": 2.486,
+  "cached": false
+}

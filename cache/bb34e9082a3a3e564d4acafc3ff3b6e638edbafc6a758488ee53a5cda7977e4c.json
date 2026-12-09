@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Review and note the estimated rates and conditions for Iberostar Waves Royal Andalus for Winter 26-27, including allotment limits and invoice adjustments.",
+    "evidence": "Please find the increases and conditions attached for Iberostar Waves Royal Andalus, Estimated W2627.\n- Estimated rates are without EBD.\n- Final invoices will be adjusted as per final signed rates not per these estimated rates.\n- Max 50% of allotment of contract A winter 25-26",
+    "missing_or_conflicting": [
+      "Attachment details not fully visible to confirm all conditions"
+    ],
+    "rationale": "The email provides estimated rates and conditions for a future winter season, which involves contract-related parameters such as allotment limits and invoicing adjustments. This requires action to update or note contract terms accordingly.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9254,
+    "output_tokens": 171
+  },
+  "latency_s": 2.716,
+  "cached": false
+}

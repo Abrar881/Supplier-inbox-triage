@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Finley Lawson asks whether the supplier will fix the mapping by adding the 1st child rate header or if the Supply team should fix their end by removing it, requiring a new full rate push.",
+    "evidence": "Please advise if you are going to fix the mapping by adding the 1st child rate header (ID number 66) or if you want us to fix our end as per Cara by just removing it so that the child uses the per person rate same as the adult rate in order to match your screen shot?",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message requests a decision on how to resolve a rate mapping issue involving the 1st child rate header, which requires action to either update the mapping or adjust the rates and receive a new full push. This is a contract-related technical issue.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 11776,
+    "output_tokens": 181
+  },
+  "latency_s": 3.018,
+  "cached": false
+}

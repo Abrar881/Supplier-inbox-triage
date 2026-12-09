@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests our invoicing details in writing to verify against their system and ensure correct invoice issuance.",
+    "evidence": "Kindly provide your invoicing details in writing so that we may verify them against our system.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests invoicing details for verification, which is a routine information provision and does not require substantive action or contract changes. This is a general request without new actionable work for the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8795,
+    "output_tokens": 104
+  },
+  "latency_s": 2.014,
+  "cached": false
+}

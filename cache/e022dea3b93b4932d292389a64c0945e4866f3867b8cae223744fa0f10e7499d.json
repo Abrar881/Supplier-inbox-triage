@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier requests to apply stop sales on specified dates in April and November and reopen sales on specified dates in April, July, and August for Port Vista Oro.",
+    "evidence": "Please note that our contract finishes on   *30/4/2026*  , so we could not take any action on email below.",
+    "missing_or_conflicting": [
+      "Contract end date is 30/4/2026 but stop sales requested for November dates",
+      "No guidance on handling reopening sales after contract end date"
+    ],
+    "rationale": "The supplier states the contract ends on 30/4/2026, so they cannot act on the requested stop sales for November dates, which are outside the contract period. This creates conflicting information about which dates to apply stop sales or reopen sales. Clarification is needed on how to handle the November stop sales and reopening sales after contract expiry before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9314,
+    "output_tokens": 190
+  },
+  "latency_s": 2.882,
+  "cached": false
+}

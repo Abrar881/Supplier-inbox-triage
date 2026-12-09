@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "The email requests confirmation whether the contract for hotel 'GHT Sa Riera' is loaded in the system, as the sender could not locate it.",
+    "evidence": "we tried to find the hotel with the name as below, but we could not locate this contract loaded in our system.",
+    "missing_or_conflicting": [
+      "Confirmation if the contract for GHT Sa Riera is loaded or not"
+    ],
+    "rationale": "The latest message asks for verification of contract existence for the specified hotel before any stop sales or minimum stay updates can be applied. This is a consequential missing fact that must be clarified before proceeding, so human review is required.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales",
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 12526,
+    "output_tokens": 144
+  },
+  "latency_s": 2.32,
+  "cached": false
+}

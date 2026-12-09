@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier sent an invoice for stays from 12/9/24 to 19/9/24 for review or processing.",
+    "evidence": "Le enviamos su factura",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains a supplier invoice with detailed booking and payment information but does not request any new action or changes. It is a routine invoice transmission for the Supply team to note or process as usual, so no new action is required.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9356,
+    "output_tokens": 103
+  },
+  "latency_s": 1.927,
+  "cached": false
+}

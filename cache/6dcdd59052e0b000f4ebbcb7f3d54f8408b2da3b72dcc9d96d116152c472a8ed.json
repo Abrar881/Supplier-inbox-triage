@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests contract extensions to enable tariff uploads for 2026 at Hotel Best Front Maritim and provides cancellation policies to be loaded into the system.",
+    "evidence": "Vamos a empezar con la carga de Tarifas para 2026 en el Hotel Best Front Maritim.\n\nPor favor, los que debáis alargar los contratos, por favor hacerlo y así nosotros podremos por nuestra parte prolongar mapeos para volcaros tarifas, cupos y estancias mínimas.\n\nOs adjuntamos las políticas de cancelación para que la podáis cargar en vuestro sistema.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests contract extensions and loading of cancellation policies, which are contract-related tasks. There is no conflicting or missing information, and the request is clear and actionable for the Supply team.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9424,
+    "output_tokens": 179
+  },
+  "latency_s": 2.826,
+  "cached": false
+}

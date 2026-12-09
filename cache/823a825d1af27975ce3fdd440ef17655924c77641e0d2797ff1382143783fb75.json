@@ -1,0 +1,20 @@
+{
+  "output": {
+    "latest_request_summary": "Request to reopen sales for specified room categories on certain dates and apply minimum stay requirements or stop sales if minimum stays cannot be applied.",
+    "evidence": "We kindly ask you to apply the following actions: HOTEL GRAND PALLADIUM VALLARTA ACTION DATES ROOM CATEGORY RE-OPEN February 17 till 19, 2026 DELUXE GARDEN VIEW February 17 till 19, 2026 CONNECTING SUITE June 08 till 09, 2026 DELUXE GARDEN VIEW June 08 till 09, 2026 CONNECTING SUITE In case you cannot change the minimum stays, please apply stop sales for the dates and categories indicated.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests reopening sales for specific room categories on given dates with a conditional instruction to apply minimum stay rules or stop sales if minimum stays cannot be applied. This involves availability management and minimum stay contract terms, so the disposition is tasks with categories stop_sales and contracts.",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales",
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9298,
+    "output_tokens": 219
+  },
+  "latency_s": 3.835,
+  "cached": false
+}

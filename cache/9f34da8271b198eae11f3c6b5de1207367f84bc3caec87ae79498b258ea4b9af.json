@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "Arina Beach requests partners to ensure compliance with distribution policies by not reselling the hotel on unauthorized third-party platforms and to review inventory settings accordingly.",
+    "evidence": "We strongly encourage you to review your inventory settings and distribution connections to ensure Arina Beach is not being resold in breach of our agreement.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a general reminder about distribution policy compliance and does not contain any new actionable requests or specific tasks for the Supply team. It is informational and advisory in nature, so no action is required.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9037,
+    "output_tokens": 123
+  },
+  "latency_s": 1.952,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier reports a problem with a credit card for booking reference 4548730 and requests investigation.",
+    "evidence": "We have a problem with acredit card again.\n\nBooking reference is 4548730 Alex Campbell Arrival date 25/02/2026\n\nCould you please look into it?",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests investigation of a credit card issue related to a specific booking, which is a contract query task.",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8944,
+    "output_tokens": 110
+  },
+  "latency_s": 1.956,
+  "cached": false
+}

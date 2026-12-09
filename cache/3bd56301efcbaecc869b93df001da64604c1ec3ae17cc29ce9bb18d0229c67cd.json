@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Please action the estimated rate increases and conditions for Iberostar Andalucia & Algarve for Summer 2027.",
+    "evidence": "Please find attached the increases and conditions for Iberoster Andalucia & Algarve. Estimated S27.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests action on estimated rates and conditions for the Iberostar properties for Summer 2027, which relates to contract terms and pricing. This is substantive work for the Supply team under contracts category.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9277,
+    "output_tokens": 107
+  },
+  "latency_s": 1.864,
+  "cached": false
+}

@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier requests review and feedback on new contracts for Flora Hotel Apartments W24/25 and Cynthiana Summer 25.",
+    "evidence": "Please find new contracts and revert.\n\nFLORA HOTEL APARTMENTS W24/25\n\nCYNTHIANA SUMMER 25",
+    "missing_or_conflicting": [
+      "No contract documents or details attached or included for review"
+    ],
+    "rationale": "The email requests action on new contracts but does not include the actual contract details or documents needed to proceed. Therefore, human review is required to obtain the missing contract information before any contracting work can be done.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8962,
+    "output_tokens": 135
+  },
+  "latency_s": 2.399,
+  "cached": false
+}

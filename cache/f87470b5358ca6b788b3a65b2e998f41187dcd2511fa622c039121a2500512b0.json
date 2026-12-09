@@ -1,0 +1,20 @@
+{
+  "output": {
+    "latest_request_summary": "Apply a minimum stay reduction to 3 nights for July and August 2026 and add special discounts for Wellness and RIB experiences for Collection Suites and Villas at Daios Cove.",
+    "evidence": "*Minimum Stay Reduction* The minimum stay requirement for July and August 2026 has been reduced to 3 nights.\n\n*Added Values* For bookings in the Collection Suites and Villas only, we are pleased to offer: - 15% discount on Wellness (KEPOS Spa) - 15% discount on RIB experiences (Golden Hour excursion), subject to availability",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests changes to minimum stay rules and the addition of special discounts for specific room categories, which falls under contract amendments and special offers respectively. Both categories apply as the minimum stay is a contract term and the discounts are promotional offers.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9289,
+    "output_tokens": 190
+  },
+  "latency_s": 4.535,
+  "cached": false
+}

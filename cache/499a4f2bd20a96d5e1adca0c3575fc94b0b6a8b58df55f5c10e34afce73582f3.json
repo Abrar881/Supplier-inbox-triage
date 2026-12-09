@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier requests preparation of the 2027 net tour operator contract including new room type SUPSVJ and updated conditions such as adults-only policy and family room allotment reduction.",
+    "evidence": "Please prepare the contract and send it for proofing.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests the Supply team to prepare a new contract with specified rates, conditions, and a new room type for 2027. This is actionable work related to contract loading and amendments.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9860,
+    "output_tokens": 111
+  },
+  "latency_s": 2.085,
+  "cached": false
+}

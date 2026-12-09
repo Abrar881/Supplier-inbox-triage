@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests to apply a new updated minimum stay policy for Neptuno hotel as per the attached document.",
+    "evidence": "Adjuntamos  nueva estancia mínima actualizada ( en azul)",
+    "missing_or_conflicting": [
+      "No contract reference provided for Neptuno hotel"
+    ],
+    "rationale": "The email requests updating the minimum stay rules for Neptuno hotel but does not specify a contract reference, which is necessary to correctly apply the changes. Therefore, human review is needed to clarify the contract before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 10975,
+    "output_tokens": 117
+  },
+  "latency_s": 2.001,
+  "cached": false
+}

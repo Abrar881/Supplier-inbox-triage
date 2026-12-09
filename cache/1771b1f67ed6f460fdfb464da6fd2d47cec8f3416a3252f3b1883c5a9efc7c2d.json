@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "This is an automatic booking confirmation for a client reservation at OHTELS LA HACIENDA with no new action requested.",
+    "evidence": "IMPORTANTE: NO RESPONDER A ESTE MAIL, ESTA CUENTA ES SOLO PARA ENVÍOS AUTOMÁTICOS Y SU RESPUESTA NO SERÁ LEIDA POR NINGUNO DE NUESTROS AGENTES",
+    "missing_or_conflicting": [],
+    "rationale": "The email is an automated booking confirmation with no request for action or changes. It is informational only and does not require any work from the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8919,
+    "output_tokens": 124
+  },
+  "latency_s": 2.367,
+  "cached": false
+}

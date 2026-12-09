@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier requests to apply a new special offer for TMK FLORA PARK with specified discount rates for HB and FB meal plans across different booking and travel windows, superseding previous offers.",
+    "evidence": "-10% discount for HB from S26 contract rates.\n-15% discount for FB from S26 contract rates.\n\n- NOT CUMULATIVE WITH OTHER OFFERS OR PROMOTIONS\n- THIS OFFER VOIDS ANY PREVIOUS OFFER IN FORCE\n- SUBJECT TO CANCELLATION AT ANY TIME.\n- REST OF CONDITIONS ACCORDING TO THE CONTRACT.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests loading a new special offer with detailed discount percentages and validity periods, which falls under the special_offers category. There is no conflicting or missing information, so the disposition is tasks.",
+    "disposition": "tasks",
+    "categories": [
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9172,
+    "output_tokens": 183
+  },
+  "latency_s": 3.114,
+  "cached": false
+}

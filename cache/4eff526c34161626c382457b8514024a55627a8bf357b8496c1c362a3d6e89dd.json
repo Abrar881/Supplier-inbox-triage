@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to stop sales for the All Inclusive board supplement on specified dates in July, August, and September 2026 at Barceló Hamilton Menorca.",
+    "evidence": "Please stop sale apply in supplement.\n*All inclusive*\n\n*July: 24, 28, 29, 30 and 31*\n\n*August: 04, 05, 11, 12, 13, 14, 15 and 16*\n\n*September: 08, 09 and 12*",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests a stop sale action for the All Inclusive board supplement on specific dates. This is a stop sales request related to availability management for a specific board type, so it falls under the stop_sales category.",
+    "disposition": "tasks",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9282,
+    "output_tokens": 177
+  },
+  "latency_s": 3.326,
+  "cached": false
+}

@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Request to send supplier information for prioritized Moon Dreams hotels to enable connection by the contracts team.",
+    "evidence": "Please send Supplier Info so @LH Contracts <inbox.ckwsypjos@example.test> can start connecting",
+    "missing_or_conflicting": [
+      "Supplier information details are missing or incomplete in the attachment"
+    ],
+    "rationale": "The email requests actionable work to provide supplier information for a list of hotels to enable connection by the contracts team. However, the attached worksheet for supplier information is incomplete or missing mandatory details, which are necessary to proceed. Therefore, human review is needed to obtain the missing supplier information before connection can start.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9172,
+    "output_tokens": 139
+  },
+  "latency_s": 2.515,
+  "cached": false
+}

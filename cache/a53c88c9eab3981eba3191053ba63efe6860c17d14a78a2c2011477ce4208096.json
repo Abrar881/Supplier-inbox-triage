@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Morgan Foster requests the Love Holidays extranet access link and login credentials for Koulouris Beach Hotel to review reservations and update availability.",
+    "evidence": "We urgently require the link to access the Love Holidays extranet, along with our login credentials, as we need to review reservations and update availability.",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests access credentials and link to the extranet, which is a contract-related technical issue requiring action by the Supply team to provide or resolve access.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8743,
+    "output_tokens": 114
+  },
+  "latency_s": 2.401,
+  "cached": false
+}

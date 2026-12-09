@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "The email informs about a name change for a specific booking at Olimpia Mediterraneo from Avery Griffin to Riley Griffin.",
+    "evidence": "Cambio de viajero de la reserva. Les informamos del cambio en el nombre del viajero para esta reserva. Antes: Avery Griffin Ahora: Riley Griffin",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests a change in the traveler name for an individual booking, which is a booking-specific amendment and falls under contract_queries. The request is clear and actionable.",
+    "disposition": "tasks",
+    "categories": [
+      "contract_queries"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8838,
+    "output_tokens": 116
+  },
+  "latency_s": 4.176,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to update the meal plan for SRNTY Sea Reef hotel to Ultra All Inclusive without changing rates, maintaining the same concept.",
+    "evidence": "Please we need to update the below hotels to be Ultra all Inclusive\n\nAll rates not changing Just we need change Mael Plan to be Ultra all Inclusive with the same concept\n\nSRNTY Sea Reef (X Serenity Alpha Beach)  - UK & DE",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests a change to the meal plan for a specific hotel contract without altering rates, which is a contract amendment task related to meal plans.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8999,
+    "output_tokens": 136
+  },
+  "latency_s": 2.378,
+  "cached": false
+}

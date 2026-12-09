@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Morgan from stopsales is asking what action is needed regarding the attached invoice from Hotel Best Benalmadena.",
+    "evidence": "Hi\n\nWhat action needed?\n\nPlease advice\n\nThanks\nMorgan",
+    "missing_or_conflicting": [
+      "No clear instruction or request from the supplier regarding the invoice or any action to be taken"
+    ],
+    "rationale": "The latest message is a query asking what action is required regarding the attached invoice. There is no clear actionable request or instruction from the supplier in the forwarded message. Therefore, this requires human review to determine the appropriate next steps.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9311,
+    "output_tokens": 129
+  },
+  "latency_s": 2.439,
+  "cached": false
+}

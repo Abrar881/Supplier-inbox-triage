@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Request to apply stop sales for specified dates and room types at Ramada Residences Costa Adeje, including dates beyond the contract end date.",
+    "evidence": "*Please Stop sale for 2 bedroom apartment:*\n\n26/12/2023 \t6/01/2024 (NEW)\n\n*Please Stop sale for 1 bedroom apartment:*\n\n26/12/2023 \t6/01/2024 (NEW)",
+    "missing_or_conflicting": [
+      "Stop sale dates include 26/12/2023 - 04/01/2024 which is after the contract end date of 31st October 2023"
+    ],
+    "rationale": "The email requests stop sales for specific dates and room types, which is clear actionable work for the Supply team under stop_sales. However, the contract end date is stated as 31 October 2023, but the stop sales include dates in late December 2023 and early January 2024, which is beyond the contract period. This conflict requires human review before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9332,
+    "output_tokens": 232
+  },
+  "latency_s": 4.0,
+  "cached": false
+}

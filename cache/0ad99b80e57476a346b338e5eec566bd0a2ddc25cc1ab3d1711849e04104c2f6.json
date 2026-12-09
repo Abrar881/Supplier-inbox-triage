@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier reports errors with synchronization tasks for certain hotels and asks if any mapping dates, contract IDs, or hotel codes were changed.",
+    "evidence": "We have the following task in error in the following hotels: Did you change the dates of the mapping, the contractID of any room or the Hotel Code of the task?",
+    "missing_or_conflicting": [
+      "Specific hotels or tasks affected are not listed",
+      "Details of the error or error messages are not provided"
+    ],
+    "rationale": "The email requests investigation into synchronization errors related to contract or mapping data but lacks specific details about which hotels or tasks are affected, requiring human review to clarify before action can be taken.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8819,
+    "output_tokens": 145
+  },
+  "latency_s": 2.54,
+  "cached": false
+}

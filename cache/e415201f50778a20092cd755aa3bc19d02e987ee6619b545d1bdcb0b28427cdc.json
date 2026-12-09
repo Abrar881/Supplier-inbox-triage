@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier requests to stop sale rooms at The Blue Sea Hotel for specific dates in September 2018, but the contract is still in progress.",
+    "evidence": "Contract is in progress",
+    "missing_or_conflicting": [
+      "Contract status is 'in progress', unclear if stop sale can be applied yet"
+    ],
+    "rationale": "The supplier requests a stop sale for specific dates, which is actionable work under stop_sales. However, the contract is still in progress, so it is unclear if the stop sale can be applied. This requires human review to clarify contract status before proceeding.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8813,
+    "output_tokens": 128
+  },
+  "latency_s": 5.152,
+  "cached": false
+}

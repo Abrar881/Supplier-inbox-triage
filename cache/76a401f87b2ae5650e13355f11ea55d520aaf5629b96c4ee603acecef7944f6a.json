@@ -1,0 +1,22 @@
+{
+  "output": {
+    "latest_request_summary": "Request to split contracts for Serry Beach hotel by currency and market restrictions, creating new contracts in Euro for DE, AU, NL markets while current USD contracts remain for UK, IE markets.",
+    "evidence": "In order to push our WE Bookings, we do appreciate to split our contracts for the below hotels. below to be valid for all west Europe business in Euro under the same conditions on our current contracts. * Serry Beach - Current live contracts in USD now restricted to UK, IE markets - new contracts in EURO and restricted to DE, AU, NL",
+    "missing_or_conflicting": [
+      "Confirmation if new contracts in Euro are already drafted or need creation",
+      "Clarification on whether the new contracts should exactly mirror current contract terms or require amendments"
+    ],
+    "rationale": "The email requests splitting contracts by currency and market restrictions, which involves contract amendments or new contract creation. However, it lacks clarity on whether new contracts exist or need to be created and if terms remain identical. Therefore, human review is needed before proceeding with contract work.",
+    "disposition": "human_review",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9463,
+    "output_tokens": 221
+  },
+  "latency_s": 3.415,
+  "cached": false
+}

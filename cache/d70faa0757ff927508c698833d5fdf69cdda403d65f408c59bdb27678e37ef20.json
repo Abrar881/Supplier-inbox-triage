@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The email invites the Supply team to book an appointment with Resort Marketing International at ITB Berlin 2026 to discuss business and growth opportunities.",
+    "evidence": "\"If you haven’t already done so, we kindly encourage you to book your appointment with us to discuss current business, systems integration, and future growth opportunities across our portfolio of properties in Barbados, the Dominican Republic, and Mexico.\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a marketing invitation to schedule a meeting and does not contain any actionable requests related to contracts, bookings, stop sales, or special offers. Therefore, no action is required.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9381,
+    "output_tokens": 138
+  },
+  "latency_s": 2.747,
+  "cached": false
+}

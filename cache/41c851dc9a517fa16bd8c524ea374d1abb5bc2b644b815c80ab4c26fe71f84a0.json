@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "Confirmation that stop sales will be requested before making the 2027 Hyatt Longhaul contracts live.",
+    "evidence": "Contracts will request ss before making anything live",
+    "missing_or_conflicting": [],
+    "rationale": "The latest message is a reassurance that stop sales checks will be done before activating the contracts, indicating no new action is required from the Supply team at this time.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9855,
+    "output_tokens": 86
+  },
+  "latency_s": 1.653,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to completely remove the hidden room type 'Luxury Maisonette with Independent Pool Balcony/Terrace (NEMAD8)' from the extranet.",
+    "evidence": "Please proceed with completely removing the following hidden room type from your extranet: Luxury Maisonette with Independent Pool Balcony/Terrace (NEMAD8)",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests removal of a specific room type from the extranet, which is a contract-related action involving room types. There is no missing or conflicting information.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9079,
+    "output_tokens": 122
+  },
+  "latency_s": 2.201,
+  "cached": false
+}

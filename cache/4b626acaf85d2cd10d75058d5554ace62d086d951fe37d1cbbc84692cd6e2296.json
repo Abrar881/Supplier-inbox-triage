@@ -1,0 +1,20 @@
+{
+  "output": {
+    "latest_request_summary": "Emerson Parker requests to amend the minimum stay from 7 days to 3 days and release period to 0 days for the Sun Beach Resort special offer to avoid losing bookings to OTS.",
+    "evidence": "Please check below our offer given to you 15/06/2026 and attached your Offer details.\n\nYou make a mistake; we always give minimum stay 3 days & Release period 0 days.\n\nWhere is our mistake, your Team should pass it to your system.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests amending the contract terms for minimum stay and release period to match the supplier's stated conditions. This is a contract amendment task related to special offers, as the minimum stay and release period are part of the offer conditions.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts",
+      "special_offers"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9987,
+    "output_tokens": 177
+  },
+  "latency_s": 3.046,
+  "cached": false
+}

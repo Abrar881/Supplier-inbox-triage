@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to amend the Gala Dinner terms for Parrotel Lagoon, specifying optional Christmas dinner, a $100 New Year dinner per person per night, and a 50% youth discount.",
+    "evidence": "Appreciate you support to amend Gala Dinner as follow: Parrotel Lagoon; Christmas Gala Dinner 24 Dec 2025: Optional. New Year Gala Dinner 31 Dec 2025: $100 P.P.P.N. 50% will be applied for Youth ages",
+    "missing_or_conflicting": [],
+    "rationale": "The email requests changes to contract terms related to Gala Dinner pricing and conditions, which falls under contract amendments. There is clear actionable work for the Supply team to update these contract details.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 8951,
+    "output_tokens": 157
+  },
+  "latency_s": 2.478,
+  "cached": false
+}

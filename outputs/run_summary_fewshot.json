@@ -1,0 +1,39 @@
+{
+  "model": "gpt-4.1-mini",
+  "n_records": 150,
+  "counts": {
+    "tasks": 82,
+    "no_action": 38,
+    "duplicate": 5,
+    "human_review": 25
+  },
+  "errors": 0,
+  "truncated": 0,
+  "llm_calls": 145,
+  "live_calls": 145,
+  "cached_calls": 0,
+  "live": {
+    "calls": 145,
+    "input_tokens": 1372625,
+    "output_tokens": 20811,
+    "latency_total_s": 389.876,
+    "latency_mean_s": 2.6887999999999996,
+    "latency_p95_s": 4.412
+  },
+  "replayed": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_total_s": 0,
+    "latency_mean_s": null,
+    "latency_p95_s": null,
+    "note": "usage/latency stored from the original live run, not spent in this run"
+  },
+  "total_input_tokens": 1372625,
+  "total_output_tokens": 20811,
+  "estimated_cost_usd_this_run": 0.5823476,
+  "estimated_cost_usd_full_fresh_run": 0.5823476,
+  "cost_note": "ESTIMATE: tokens x list price in src/llm.py PRICES (None if model not priced)",
+  "wall_clock_s": 106.299,
+  "variant": "fewshot"
+}

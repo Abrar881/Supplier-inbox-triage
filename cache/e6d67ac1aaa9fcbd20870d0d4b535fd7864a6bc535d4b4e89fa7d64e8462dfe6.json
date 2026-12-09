@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Request to copy over the contract terms for Aulus Hotels into 2027 with the same rollover rate rule as other Domes Resorts.",
+    "evidence": "\"Can we please copy over as below?\" and \"Same rule applies to all Domes Resorts: for S27 Roll over rate : s26 +5% & 1st ebd – Thanks Taylor\"",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests copying over contract terms for Aulus Hotels into the next season with specified rollover rate conditions, which is contract-related work.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9354,
+    "output_tokens": 126
+  },
+  "latency_s": 2.555,
+  "cached": false
+}

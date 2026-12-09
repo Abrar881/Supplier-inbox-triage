@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier has sent an invoice for a booking at Hotel Best Cap Salou for the stay from 29/3/26 to 5/4/26, with a total amount of 773.92 Euros.",
+    "evidence": "Le enviamos su factura",
+    "missing_or_conflicting": [],
+    "rationale": "The email contains a supplier invoice with no new requests or issues raised. It is a routine invoice transmission and does not require further action beyond acknowledgment.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9252,
+    "output_tokens": 105
+  },
+  "latency_s": 1.78,
+  "cached": false
+}

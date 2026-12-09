@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Supplier confirms no change to company details for 2026 and provides updated bank details.",
+    "evidence": "We would like to inform you that the Corfu Hellinis Hotel will not be changing company details for the season 2026 ... Kindly find attached our bank details",
+    "missing_or_conflicting": [],
+    "rationale": "The email provides updated bank details but states no change to company details for 2026. This is a supplier-wide finance update relevant to contracts, so it requires action to update bank details in the system.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9012,
+    "output_tokens": 118
+  },
+  "latency_s": 2.207,
+  "cached": false
+}

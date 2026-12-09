@@ -1,0 +1,17 @@
+{
+  "output": {
+    "latest_request_summary": "The supplier is asking if we will be attending the ITB event this year and proposing to arrange a meeting during the event.",
+    "evidence": "I am following up on our email below regarding ITB and would like to ask whether you will be attending this year. Both Mrs. Chaniotaki and I will be attending, and we would be very pleased to arrange a meeting with you.",
+    "missing_or_conflicting": [],
+    "rationale": "The email is a meeting request and does not contain any actionable work related to contracts, bookings, stop sales, or special offers. It is a general communication and does not require any action from the Supply team.",
+    "disposition": "no_action",
+    "categories": []
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9305,
+    "output_tokens": 143
+  },
+  "latency_s": 2.262,
+  "cached": false
+}

@@ -1,0 +1,19 @@
+{
+  "output": {
+    "latest_request_summary": "Apply new minimum stay requirements for multiple Catalonia Hotels properties in Mexico for specified date ranges, with exceptions for certain room categories.",
+    "evidence": "\"After carefully reviewing our occupancy rates, we kindly ask that you apply the following MINIMUM STAY requirement for the following:\" and the detailed date and category list.",
+    "missing_or_conflicting": [],
+    "rationale": "The email clearly requests updating minimum stay rules for several hotels and date ranges, including exceptions for specific room categories. This is a contract-related update requiring action by the Supply team.",
+    "disposition": "tasks",
+    "categories": [
+      "contracts"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9077,
+    "output_tokens": 120
+  },
+  "latency_s": 2.186,
+  "cached": false
+}

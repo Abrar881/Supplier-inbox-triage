@@ -1,0 +1,21 @@
+{
+  "output": {
+    "latest_request_summary": "The sender requests the stop sale attachment for Barceló Illetas Albatros to be provided.",
+    "evidence": "Hi ,\n\nCan you please provide us stop sale attechment ?\n\nPlease advise,",
+    "missing_or_conflicting": [
+      "Stop sale attachment is missing"
+    ],
+    "rationale": "The latest message is a clear request for the missing stop sale attachment. Without the attachment, the stop sale cannot be processed. Therefore, human review is needed to obtain the missing attachment before any action can be taken.",
+    "disposition": "human_review",
+    "categories": [
+      "stop_sales"
+    ]
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 9759,
+    "output_tokens": 120
+  },
+  "latency_s": 2.47,
+  "cached": false
+}
