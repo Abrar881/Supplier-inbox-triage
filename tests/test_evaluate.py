@@ -69,3 +69,58 @@ def test_render_markdown_shows_counts_and_denominators():
     md = render_markdown(report)
     assert "2/4 (50.0%)" in md
     assert "n/a" in md        # a 0/0 rate is shown as n/a, not a crash
+
+
+# ---- review fixes ----
+import json as _json
+import pytest
+from evaluate import main, load_ids
+
+
+def _write(path, data):
+    path.write_text(_json.dumps(data), encoding="utf-8")
+    return str(path)
+
+
+def test_human_review_may_omit_categories():
+    v = validate([{"id": "C3", "disposition": "human_review"}], {"C3"})
+    assert v["count"] == 0
+
+
+def test_ids_spec_pointing_at_a_dict_without_key_is_an_error(tmp_path):
+    spec = _write(tmp_path / "split.json", {"tune": ["C1"], "eval": ["C2"]})
+    with pytest.raises(ValueError):
+        load_ids(spec)
+
+
+def test_cli_without_emails_checks_missing_against_scored_gold(tmp_path, capsys):
+    gold = _write(tmp_path / "gold.json", G)
+    pred = _write(tmp_path / "pred.json", [P("C99", "tasks"), P("C1", "tasks", ["stop_sales"])])
+    ids = _write(tmp_path / "ids.json", ["C1", "C2"])
+    main(["--pred", pred, "--gold", gold, "--ids", ids, "--out", str(tmp_path / "out" / "r")])
+    report = _json.loads((tmp_path / "out" / "r.json").read_text(encoding="utf-8"))
+    assert report["validation"]["missing"] == ["C2"]
+    assert report["validation"]["extra_checked"] is False     # needs --emails
+    assert "not checked" in capsys.readouterr().out
+
+
+def test_cli_with_emails_reports_extra_ids(tmp_path, capsys):
+    gold = _write(tmp_path / "gold.json", G)
+    emails = _write(tmp_path / "emails.json", [{"id": i} for i in ("C1", "C2", "C3", "C4")])
+    pred = _write(tmp_path / "pred.json", [P("C99", "tasks")])
+    main(["--pred", pred, "--gold", gold, "--emails", emails, "--out", str(tmp_path / "r")])
+    report = _json.loads((tmp_path / "r.json").read_text(encoding="utf-8"))
+    assert report["validation"]["extra"] == ["C99"]
+    assert report["validation"]["missing"] == ["C1", "C2", "C3", "C4"]
+
+
+def test_cli_compare_validates_both_files(tmp_path, capsys):
+    gold = _write(tmp_path / "gold.json", G)
+    a = _write(tmp_path / "a.json", [P("C1", "tasks", ["stop_sales"]), P("C1", "tasks")])
+    b = _write(tmp_path / "b.json", [P("C1", "maybe")])
+    main(["--compare", a, b, "--gold", gold, "--ids", _write(tmp_path / "ids.json", ["C1"]),
+          "--out", str(tmp_path / "c")])
+    report = _json.loads((tmp_path / "c.json").read_text(encoding="utf-8"))
+    assert report["validation_a"]["duplicate_ids"] == ["C1"]
+    assert report["validation_b"]["invalid_disposition"] == ["C1"]
+    assert "Validation: A" in capsys.readouterr().out

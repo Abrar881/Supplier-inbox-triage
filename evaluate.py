@@ -39,7 +39,15 @@ def load_ids(spec):
     if sep and left.endswith(".json"):        # so a Windows drive "C:" is not mistaken for a key
         path, key = left, right
     data = load_json(path)
-    return set(data[key] if key else data)
+    if isinstance(data, dict):
+        if key is None:
+            raise ValueError(f"{path} holds an object; name a key, e.g. {path}:eval")
+        if key not in data:
+            raise ValueError(f"{path} has no key {key!r} (keys: {', '.join(data)})")
+        data = data[key]
+    elif key is not None:
+        raise ValueError(f"{path} holds a list, so ':{key}' makes no sense")
+    return set(data)
 
 
 # ---------- validation ----------
@@ -57,8 +65,13 @@ def has_valid_categories(p):
     return len(set(cats)) == len(cats)        # the schema says categories is a set
 
 
-def validate(preds, expected_ids):
-    """List every problem in a predictions file. Never raises on bad records."""
+def validate(preds, expected_ids, check_extra=True):
+    """List every problem in a predictions file. Never raises on bad records.
+
+    expected_ids: ids that must be predicted (None = don't check missing/extra).
+    check_extra=False: only check missing, e.g. when expected_ids is just the
+    gold ids and the file legitimately predicts other emails too.
+    """
     seen = set()
     problems = {"duplicate_ids": [], "invalid_disposition": [], "invalid_category": [],
                 "categories_on_empty": [], "error_records": []}
@@ -76,7 +89,9 @@ def validate(preds, expected_ids):
         disposition = p.get("disposition")
         if not (isinstance(disposition, str) and disposition in DISPOSITIONS):
             problems["invalid_disposition"].append(pid)
-        if not has_valid_categories(p):
+        if disposition == "human_review" and "categories" not in p:
+            pass                               # brief: optional for human_review
+        elif not has_valid_categories(p):
             problems["invalid_category"].append(pid)
         elif disposition in EMPTY_CATEGORY_DISPOSITIONS and p["categories"]:
             problems["categories_on_empty"].append(pid)
@@ -86,11 +101,13 @@ def validate(preds, expected_ids):
     result = {"missing": [], "extra": []}
     if expected_ids is not None:
         result["missing"] = sorted(expected_ids - seen)
-        result["extra"] = sorted(seen - expected_ids)
+        if check_extra:
+            result["extra"] = sorted(seen - expected_ids)
     for key, ids in problems.items():
         result[key] = sorted(ids)
     result["malformed"] = malformed
-    result["count"] = malformed + sum(len(v) for k, v in result.items() if isinstance(v, list))
+    result["count"] = malformed + sum(len(v) for v in result.values() if isinstance(v, list))
+    result["extra_checked"] = expected_ids is not None and check_extra
     return result
 
 
@@ -234,8 +251,10 @@ def ratio_lines(name, m):
             f"- {name} recall: {fmt(m['tp'], m['tp'] + m['fn'])}"]
 
 
-def render_validation(v):
-    lines = ["## Validation", "", f"- Total problems: {v['count']}"]
+def render_validation(v, title="Validation"):
+    lines = [f"## {title}", "", f"- Total problems: {v['count']}"]
+    if not v.get("extra_checked", True):
+        lines.append("- extra ids: not checked (pass --emails data/emails.json to check)")
     for key in ("missing", "extra", "duplicate_ids", "invalid_disposition",
                 "invalid_category", "categories_on_empty", "error_records"):
         if v[key]:
@@ -289,6 +308,9 @@ def render_markdown(report):
             lines.append(f"- {key}: `{report[key]}`")
     if "validation" in report:
         lines += [""] + render_validation(report["validation"])
+    for side in ("a", "b"):
+        if f"validation_{side}" in report:
+            lines += [""] + render_validation(report[f"validation_{side}"], f"Validation: {side.upper()}")
     if "score" in report:
         lines += [""] + render_score(report["score"], "Scores")
     if "score_a" in report:
@@ -323,16 +345,25 @@ def main(argv=None):
     if bool(args.pred) == bool(args.compare):
         parser.error("give exactly one of --pred or --compare")
 
-    gold, ids = load_json(args.gold), load_ids(args.ids)
+    gold = load_json(args.gold)
+    try:
+        ids = load_ids(args.ids)
+    except ValueError as e:
+        parser.error(str(e))
+    if args.emails:                            # every email must be predicted, nothing else
+        expected, check_extra = {e["id"] for e in load_json(args.emails)}, True
+    else:                                      # at least every scored gold id must be predicted
+        expected, check_extra = {g["id"] for g in in_scope(gold, ids)}, False
     report = {"gold": args.gold, "ids": args.ids}
     if args.pred:
         preds = load_predictions(parser, args.pred)
-        expected = {e["id"] for e in load_json(args.emails)} if args.emails else None
-        report.update(pred=args.pred, validation=validate(preds, expected),
+        report.update(pred=args.pred, validation=validate(preds, expected, check_extra),
                       score=score(preds, gold, ids))
     else:
         preds_a, preds_b = (load_predictions(parser, p) for p in args.compare)
         report.update(a=args.compare[0], b=args.compare[1],
+                      validation_a=validate(preds_a, expected, check_extra),
+                      validation_b=validate(preds_b, expected, check_extra),
                       score_a=score(preds_a, gold, ids), score_b=score(preds_b, gold, ids),
                       compare=compare(preds_a, preds_b, gold, ids))
 
