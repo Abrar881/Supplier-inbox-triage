@@ -129,7 +129,7 @@ The brief allows extra fields. The evaluator ignores them, and each one makes a 
 
 ## 10. Time spent
 
-[ABRAR: fill in, e.g. "about X hours over 6 days: setup and data exploration X h, pipeline X h, evaluation and write-up X h". More than the suggested 2 hours, because I was learning the tooling as I went.]
+About **3.5 hours of build time**: code, runs, evaluation and write-up. Commit timestamps run 22:33 → 01:56 on 8–9 Dec. Before that, I spent some untracked time reading the brief, exploring the data and designing the approach. With a strict 2-hour cap I would have stopped after the baseline, evaluator and one comparison, and listed the Stage 2 duplicate verifier as future work.
 
 ## 11. Approach and AI tool use
 
