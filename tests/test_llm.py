@@ -167,3 +167,12 @@ def test_real_client_has_sdk_retries_off(tmp_path, monkeypatch):
 
 def test_cache_key_includes_schema_name():
     assert llm.cache_key("m", MSG, SCHEMA, "a") != llm.cache_key("m", MSG, SCHEMA, "b")
+
+
+def test_cache_file_with_null_output_is_a_miss(tmp_path, monkeypatch):
+    monkeypatch.setattr(llm, "CACHE_DIR", str(tmp_path))
+    key = llm.cache_key("m", MSG, SCHEMA, "t")
+    (tmp_path / f"{key}.json").write_text('{"output": null}', encoding="utf-8")
+    c, calls = fake_client(json.dumps({"x": 1}))
+    r = llm.call_structured(MSG, SCHEMA, "t", "m", client=c)
+    assert r["output"] == {"x": 1} and calls["n"] == 1

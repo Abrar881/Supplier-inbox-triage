@@ -119,3 +119,12 @@ def test_summary_path_follows_predictions_name():
     assert run.summary_path_for("outputs/predictions_baseline.json") == os.path.join("outputs", "run_summary_baseline.json")
     assert run.summary_path_for("outputs/predictions_fewshot_stage2.json") == os.path.join("outputs", "run_summary_fewshot_stage2.json")
     assert run.summary_path_for("x.json") == os.path.join(".", "run_summary_x.json")
+
+
+def test_unexpected_exception_becomes_human_review_not_crash(monkeypatch):
+    def boom(*a, **k):
+        raise KeyError("categories")
+    monkeypatch.setattr(run, "classify_email", boom)
+    recs = run.run_pipeline([mail("C1", BODY)], "baseline", "m", True, stage2=False, workers=1, fewshot_block=None)
+    assert recs[0]["id"] == "C1" and recs[0]["disposition"] == "human_review" and recs[0]["categories"] == []
+    assert recs[0]["error"].startswith("pipeline: KeyError")

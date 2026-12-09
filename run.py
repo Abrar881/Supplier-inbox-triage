@@ -68,7 +68,11 @@ def run_pipeline(emails: list[dict], variant: str, model: str, use_cache: bool, 
                                   emails_by_id, fewshot_block, model, use_cache, stage2)
                    for i in to_triage}
         for i, future in futures.items():
-            records[i] = future.result()
+            try:
+                records[i] = future.result()
+            except Exception as e:                        # a bug or bad cache file must not lose the run
+                records[i] = {"id": emails[i]["id"], "disposition": "human_review", "categories": [],
+                              "error": f"pipeline: {type(e).__name__}: {e}"}
     return records
 
 

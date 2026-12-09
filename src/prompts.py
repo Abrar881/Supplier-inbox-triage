@@ -3,6 +3,7 @@
 The rules are copied near-verbatim from the brief ("Applied AI Engineer.pdf") so the model
 works from the same definitions the labels were made with.
 """
+import re
 import json
 
 DISPOSITIONS = ["tasks", "no_action", "duplicate", "human_review"]
@@ -62,9 +63,12 @@ OUTPUT FIELDS
 - disposition and categories: your decision."""
 
 
+_EMAIL_TAG = re.compile(r"<\s*(/?)\s*email(\s[^>]*)?\s*>", re.IGNORECASE)   # <email>, </EMAIL>, < /email >, <Email x=1>
+
+
 def _neutralise(text: str) -> str:
-    """Stop email content from closing or opening our <email> delimiter."""
-    return text.replace("</email>", "[/email]").replace("<email>", "[email]")
+    """Stop email content from closing or opening our <email> delimiter, whatever the case or spacing."""
+    return _EMAIL_TAG.sub(lambda m: f"[{m.group(1)}email]", text)
 
 
 def format_email(email: dict, max_chars: int = MAX_EMAIL_CHARS) -> tuple[str, bool]:

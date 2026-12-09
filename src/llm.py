@@ -61,7 +61,7 @@ def _read_cache(key: str) -> dict | None:
             hit = json.load(f)
     except (OSError, ValueError):
         return None
-    return hit if isinstance(hit, dict) and "output" in hit else None
+    return hit if isinstance(hit, dict) and isinstance(hit.get("output"), dict) else None
 
 
 def _write_cache(key: str, result: dict) -> None:
